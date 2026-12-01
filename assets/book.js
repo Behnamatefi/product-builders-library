@@ -1,13 +1,13 @@
 /* ============================================================================
    book.js — shared runtime for The Product Builder's Library
    ----------------------------------------------------------------------------
-   One file drives all 60 book pages. Each page ships only its DATA object
+   One file drives every book page. Each page ships only its DATA object
    (content) + a thin shell; this script renders the hero, sticky nav, the
    library navigation header, the interactive knowledge graph, the 5-stage
    ladder, quotes, media, and footer — all from DATA.
 
    Entry point:  Book.mount(DATA)   (called by every book page)
-   Depends on:   window.LIBRARY     (assets/library.js — the 60-book manifest)
+   Depends on:   window.LIBRARY     (assets/library.js — the book manifest)
    ========================================================================== */
 (function () {
   'use strict';
@@ -77,6 +77,15 @@
   function renderShell(m) {
     var kboxes = (m.kboxes || []).map(kbox).join('');
     var dek = m.dek || UI.dekFallback;
+    var hasQuotes = DATA.quotes.length > 0;
+    var hasMedia = DATA.media.length > 0;
+    var section = 3;
+    var library = window.LIBRARY || [];
+    var groupCount = new Set(library.map(function (entry) { return entry.groupNum; })).size;
+    var sourceLinks = '<div class="golist" id="goHost"></div>';
+    var practice = m.discussion
+      ? { en: 'Discuss the book', fa: 'دربارهٔ کتاب گفت‌وگو کن' }
+      : UI.sections.apply;
 
     var html =
     /* ── MASTHEAD (centered logo → home) ── */
@@ -110,9 +119,10 @@
         + tocLink('tldr', UI.sections.tldr)
         + tocLink('graph', UI.sections.graph)
         + tocLink('stages', UI.sections.stages)
-        + tocLink('quotes', UI.sections.quotes)
-        + tocLink('media', { en: 'Watch &amp; explore', fa: 'تماشا و منابع' })
-        + tocLink('apply', UI.sections.apply)
+        + (hasQuotes ? tocLink('quotes', UI.sections.quotes) : '')
+        + (hasMedia ? tocLink('media', { en: 'Watch &amp; explore', fa: 'تماشا و منابع' }) : '')
+        + tocLink('apply', practice)
+        + (hasMedia ? '' : tocLink('method', { en: 'Sources', fa: 'منابع' }))
       + '</nav>'
       + '<div class="navctl">'
         + '<button class="langbtn" id="langBtn" aria-label="Switch language">' + IC.globe
@@ -127,7 +137,8 @@
     + '<div class="liboverlay" id="libOverlay" role="dialog" aria-modal="true" aria-label="All books"><div class="libsheet">'
       + '<div class="lhead"><div>'
         + '<h3><span data-only="en">The Product Builder’s Library</span><span data-only="fa">کتابخانهٔ سازندهٔ محصول</span></h3>'
-        + '<p><span data-only="en">60 books · 18 skill groups — jump to any page</span><span data-only="fa">۶۰ کتاب · ۱۸ گروهِ مهارت — به هر صفحه برو</span></p>'
+        + '<p>' + L({ en: library.length + ' books · ' + groupCount + ' groups',
+          fa: faDigits(library.length) + ' کتاب · ' + faDigits(groupCount) + ' گروه' }) + '</p>'
       + '</div><button class="libclose" id="libClose" aria-label="Close">' + IC.close + '</button></div>'
       + '<div class="libgrid" id="libGrid"></div>'
     + '</div></div>'
@@ -167,26 +178,28 @@
       + '<p class="sub" data-only="fa">یک کتاب در پنج عمق. از خیلی ساده شروع کن و تا حرفه‌ای بالا برو. روی هر پله بزن تا بپری.</p>'
       + '<div class="ladder" id="ladderHost"></div><div id="stageHost"></div>'
 
-      + h2('quotes', 4, { en: ' Lines worth keeping', fa: ' جمله‌هایی که ارزشِ نگه‌داشتن دارند' })
+      + (hasQuotes ? h2('quotes', ++section, { en: ' Lines worth keeping', fa: ' جمله‌هایی که ارزشِ نگه‌داشتن دارند' })
       + '<p class="sub" data-only="en">Verbatim quotes from the book, translated alongside.</p>'
       + '<p class="sub" data-only="fa">جمله‌های مستقیم از کتاب، همراه با ترجمه.</p>'
-      + '<div class="qgrid" id="quoteHost"></div>'
+      + '<div class="qgrid" id="quoteHost"></div>' : '')
 
-      + h2('media', 5, { en: ' Watch &amp; explore', fa: ' تماشا و منابع' })
+      + (hasMedia ? h2('media', ++section, { en: ' Watch &amp; explore', fa: ' تماشا و منابع' })
       + '<p class="sub" data-only="en">Special resources found online — each with what it covers and who it’s best for.</p>'
       + '<p class="sub" data-only="fa">منابعِ ویژه‌ای که آنلاین پیدا شد — هرکدام با اینکه چه می‌گوید و به چه دردی می‌خورد.</p>'
       + '<div class="mgrid" id="mediaHost"></div>'
       + '<div class="card" style="margin-top:16px"><div style="font-weight:800;font-size:13.5px;margin-bottom:4px">'
         + '<span data-only="en">Go straight to the source</span><span data-only="fa">مستقیم سراغِ منبع برو</span></div>'
-        + '<div class="golist" id="goHost"></div></div>'
+        + sourceLinks + '</div>' : '')
 
-      + h2('apply', 6, { en: ' Apply it this week', fa: ' این هفته امتحانش کن' })
+      + (m.discussion
+        ? h2('apply', ++section, practice)
+        : h2('apply', ++section, { en: ' Apply it this week', fa: ' این هفته امتحانش کن' })
       + '<p class="sub" data-only="en">Four small moves that turn the idea into a habit.</p>'
-      + '<p class="sub" data-only="fa">چهار حرکتِ کوچک که این ایده را به عادت تبدیل می‌کنند.</p>'
+      + '<p class="sub" data-only="fa">چهار حرکتِ کوچک که این ایده را به عادت تبدیل می‌کنند.</p>')
       + '<div class="rec" id="recHost"></div>'
 
-      + h2('method', 7, { en: ' Sources &amp; notes', fa: ' منابع و توضیح' })
-      + '<div class="card method" id="methodHost"></div>'
+      + h2('method', ++section, { en: ' Sources &amp; notes', fa: ' منابع و توضیح' })
+      + '<div class="card method"><div id="methodHost"></div>' + (hasMedia ? '' : sourceLinks) + '</div>'
 
       /* ── credit footer ── */
       + '<div class="credit">'
@@ -381,7 +394,7 @@
       col.innerHTML = '<div class="ph"><span class="pdot" style="background:var(' + p.varc + ')"></span>'
         + '<span class="pnum">' + (LANG === 'fa' ? 'بخشِ ' : 'PART ') + num(i + 1) + '</span></div>'
         + '<h4>' + TX(p.name) + '</h4>'
-        + '<div class="ptag" style="color:var(' + p.varc + ')">' + TX(p.tag) + '</div>'
+        + (p.tag ? '<div class="ptag" style="color:var(' + p.varc + ')">' + TX(p.tag) + '</div>' : '')
         + '<p class="pgist">' + TX(p.gist) + '</p>' + chaps;
       host.appendChild(col);
     });
@@ -580,7 +593,7 @@
       drawRelations(n);
       var d = n.data, pv = n.kind === 'core' ? '--core' : n.varc;
       var kicker = n.kind === 'core' ? (LANG === 'fa' ? 'ایدهٔ مرکزی' : 'Core idea')
-        : n.kind === 'part' ? (LANG === 'fa' ? 'بخش' : 'Part') + ' · ' + TX(d.tag)
+        : n.kind === 'part' ? (LANG === 'fa' ? 'بخش' : 'Part') + (d.tag ? ' · ' + TX(d.tag) : '')
           : (LANG === 'fa' ? 'ایدهٔ' : 'Idea') + ' ' + num(d.n);
       var prLab = (n.kind === 'chap') ? (LANG === 'fa' ? 'اصل' : 'Principle') : (LANG === 'fa' ? 'ایدهٔ اصلی' : 'Big idea');
       var html = '<div class="dkick"><i style="background:var(' + pv + ')"></i>' + (LANG === 'fa' ? faText(kicker) : kicker) + '</div>'
@@ -676,10 +689,10 @@
     host.innerHTML = ''
       + '<div class="stagecard">'
       + '<div class="shead"><span class="badge">' + TX(s.badge) + '</span><h3>' + TX(s.title) + '</h3></div>'
-      + '<div class="tagline">' + TX(s.tagline) + '</div>'
+      + (s.tagline ? '<div class="tagline">' + TX(s.tagline) + '</div>' : '')
       + '<div class="sbody">' + TX(s.body) + '</div>'
       + '<div class="exbox"><div class="exk">' + exLabel + '</div><div class="ext">' + TX(s.example) + '</div></div>'
-      + '<div class="gainrow"><span class="gi">✓</span><span>' + TX(s.gain) + '</span></div>'
+      + (s.gain ? '<div class="gainrow"><span class="gi">✓</span><span>' + TX(s.gain) + '</span></div>' : '')
       + '<div class="stagenav">'
         + '<button id="stPrev" ' + (curStage === 0 ? 'disabled' : '') + '>' + prev + '</button>'
         + '<button id="stNext" ' + (curStage === DATA.stages.length - 1 ? 'disabled' : '') + '>' + next + '</button>'

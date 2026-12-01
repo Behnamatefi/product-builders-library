@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zero to One — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "zero-to-one",
+    "folder": "13 - Starting a Company",
+    "groupNum": 13,
+    "group": {
+      "en": "Starting a Company",
+      "fa": "راه‌اندازیِ شرکت"
+    },
+    "author": {
+      "en": "Peter Thiel with Blake Masters",
+      "fa": "پیتر تیل با همکاری بلیک مسترز"
+    },
+    "eyebrow_author": {
+      "en": "Peter Thiel with Blake Masters",
+      "fa": "پیتر تیل با همکاری بلیک مسترز"
+    },
+    "book": {
+      "en": "Zero to One",
+      "fa": "صفر تا یک"
+    },
+    "hero_title": {
+      "en": "Zero to One",
+      "fa": "صفر تا یک"
+    },
+    "dek": {
+      "en": "Thiel and Masters argue that startups create durable value by discovering overlooked opportunities, winning a focused market and building capabilities that help the business keep its lead.",
+      "fa": "تیل و مسترز معتقدند استارتاپ‌ها با کشف فرصت‌های نادیده، تسلط بر بازاری متمرکز و ساختن توانمندی‌هایی برای حفظ پیشتازی، ارزش پایدار می‌سازند."
+    },
+    "published": {
+      "en": "2014",
+      "fa": "۲۰۱۴"
+    },
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "Thiel and Masters argue that startups create durable value by discovering overlooked opportunities, winning a focused market and building capabilities that help the business keep its lead.",
+      "fa": "تیل و مسترز معتقدند استارتاپ‌ها با کشف فرصت‌های نادیده، تسلط بر بازاری متمرکز و ساختن توانمندی‌هایی برای حفظ پیشتازی، ارزش پایدار می‌سازند."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Express the new capability in terms of what a customer can now do.",
+      "fa": "قابلیت تازه را از دید کاری توضیح دهید که مشتری حالا می‌تواند انجام دهد."
+    }
+  },
+  "tldr": [
+    {
+      "en": "Thiel and Masters argue that startups create durable value by discovering overlooked opportunities, winning a focused market and building capabilities that help the business keep its lead.",
+      "fa": "تیل و مسترز معتقدند استارتاپ‌ها با کشف فرصت‌های نادیده، تسلط بر بازاری متمرکز و ساختن توانمندی‌هایی برای حفظ پیشتازی، ارزش پایدار می‌سازند."
+    },
+    {
+      "en": "Going from zero to one means making something newly possible. The book calls the replication of practices that already work horizontal progress.",
+      "fa": "رفتن از صفر به یک یعنی ممکن‌کردن کاری که پیش‌تر ممکن نبود. کتاب تکثیر رویه‌هایی را که از قبل جواب می‌دهند پیشرفت افقی می‌نامد."
+    },
+    {
+      "en": "A promising initial market includes reachable customers with a shared need. Establishing a strong position there can give a startup a base for adjacent markets.",
+      "fa": "بازار اولیهٔ امیدبخش مشتریانی در دسترس دارد که نیاز مشترکی دارند. جایگاهی قوی در آن می‌تواند پایگاهی برای ورود به بازارهای مجاور باشد."
+    },
+    {
+      "en": "Venture returns can be dominated by a few exceptional outcomes. The book uses that concentration to argue for careful choices about where to commit scarce time and capital.",
+      "fa": "چند نتیجهٔ استثنایی ممکن است بیشتر بازده سرمایه‌گذاری خطرپذیر را بسازند. کتاب از این تمرکز نتیجه می‌گیرد که باید با دقت انتخاب کرد زمان و سرمایهٔ محدود صرف کجا شوند."
+    },
+    {
+      "en": "The authors treat distribution as a core startup problem. Appropriate sales effort depends on customer economics and the value of each deal.",
+      "fa": "نویسندگان توزیع را یکی از مسائل اصلی استارتاپ می‌دانند. حجم تلاش فروش باید با منطق اقتصادی مشتری و ارزش هر معامله متناسب باشد."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "Find an original opportunity",
+        "fa": "یافتن فرصتی تازه"
+      },
+      "gist": {
+        "en": "Going from zero to one means making something newly possible. The book calls the replication of practices that already work horizontal progress.",
+        "fa": "رفتن از صفر به یک یعنی ممکن‌کردن کاری که پیش‌تر ممکن نبود. کتاب تکثیر رویه‌هایی را که از قبل جواب می‌دهند پیشرفت افقی می‌نامد."
+      },
+      "more": {
+        "en": "The authors use disagreement as a way to surface an important possibility that conventional wisdom may hide. Evidence makes such an insight useful.",
+        "fa": "نویسندگان از مخالفت با نظر رایج برای دیدن امکان مهمی استفاده می‌کنند که شاید باور عمومی پنهانش کند. شواهد است که این بینش را قابل‌استفاده می‌کند."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Define the market you can win",
+        "fa": "تعریف بازاری که می‌توانید به دست آورید"
+      },
+      "gist": {
+        "en": "In the authors’ argument, a business that solves a problem uniquely can capture a portion of the value it creates. Close substitutes tend to limit that ability.",
+        "fa": "در استدلال نویسندگان، کسب‌وکاری که مسئله‌ای را به‌شیوه‌ای منحصربه‌فرد حل کند می‌تواند بخشی از ارزش ایجادشده را برای خود نگه دارد. جایگزین‌های نزدیک معمولاً این امکان را محدود می‌کنند."
+      },
+      "more": {
+        "en": "A promising initial market includes reachable customers with a shared need. Establishing a strong position there can give a startup a base for adjacent markets.",
+        "fa": "بازار اولیهٔ امیدبخش مشتریانی در دسترس دارد که نیاز مشترکی دارند. جایگاهی قوی در آن می‌تواند پایگاهی برای ورود به بازارهای مجاور باشد."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Make the lead durable",
+        "fa": "پایدارکردن پیشتازی"
+      },
+      "gist": {
+        "en": "The authors focus on the company that makes the last decisive improvement in a market and captures cash flows long after its initial rise.",
+        "fa": "نویسندگان به شرکتی توجه دارند که آخرین بهبود تعیین‌کننده را در بازار ایجاد می‌کند و مدت‌ها پس از رشد اولیه از آن جریان نقدی به دست می‌آورد."
+      },
+      "more": {
+        "en": "Proprietary technology, network effects, scale economies and brand are recurring sources of a durable market position in the book.",
+        "fa": "فناوری اختصاصی، اثر شبکه‌ای، صرفه‌های مقیاس و برند در کتاب از منابع رایج جایگاه پایدار در بازارند."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "Build a company that can deliver",
+        "fa": "ساختن شرکتی که بتواند محصول را به دست مشتری برساند"
+      },
+      "gist": {
+        "en": "The authors treat distribution as a core startup problem. Appropriate sales effort depends on customer economics and the value of each deal.",
+        "fa": "نویسندگان توزیع را یکی از مسائل اصلی استارتاپ می‌دانند. حجم تلاش فروش باید با منطق اقتصادی مشتری و ارزش هر معامله متناسب باشد."
+      },
+      "more": {
+        "en": "The book highlights the need to align ownership, day-to-day control and board authority early. Friction between those roles can be hard to repair later.",
+        "fa": "کتاب بر هماهنگ‌کردن مالکیت، اختیار ادارهٔ روزمره و قدرت تصمیم‌گیری هیئت‌مدیره از ابتدا تأکید دارد. رفع اصطکاک میان این نقش‌ها در آینده دشوار می‌شود."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "Vertical progress",
+        "fa": "پیشرفت عمودی"
+      },
+      "glabel": {
+        "en": "Vertical progress",
+        "fa": "پیشرفت عمودی"
+      },
+      "principle": {
+        "en": "Going from zero to one means making something newly possible. The book calls the replication of practices that already work horizontal progress.",
+        "fa": "رفتن از صفر به یک یعنی ممکن‌کردن کاری که پیش‌تر ممکن نبود. کتاب تکثیر رویه‌هایی را که از قبل جواب می‌دهند پیشرفت افقی می‌نامد."
+      },
+      "tip": {
+        "en": "Name the task your product newly enables and watch a customer attempt it with current tools.",
+        "fa": "کاری را مشخص کنید که محصولتان تازه ممکن می‌کند و ببینید مشتری چگونه با ابزارهای فعلی برای انجامش تلاش می‌کند."
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "The contrarian question",
+        "fa": "پرسش خلاف باور رایج"
+      },
+      "glabel": {
+        "en": "The contrarian question",
+        "fa": "پرسش خلاف باور رایج"
+      },
+      "principle": {
+        "en": "The authors use disagreement as a way to surface an important possibility that conventional wisdom may hide. Evidence makes such an insight useful.",
+        "fa": "نویسندگان از مخالفت با نظر رایج برای دیدن امکان مهمی استفاده می‌کنند که شاید باور عمومی پنهانش کند. شواهد است که این بینش را قابل‌استفاده می‌کند."
+      },
+      "tip": {
+        "en": "Write one widely held assumption about your buyer and identify an observation that could overturn it.",
+        "fa": "یک فرض رایج دربارهٔ خریدار بنویسید و مشاهده‌ای مشخص کنید که بتواند آن را زیر سؤال ببرد."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Secrets worth finding",
+        "fa": "رازهای ارزشمند برای کشف"
+      },
+      "glabel": {
+        "en": "Secrets worth finding",
+        "fa": "رازهای ارزشمند برای کشف"
+      },
+      "principle": {
+        "en": "The book uses secrets for consequential truths that are still discoverable. Overlooked information about what people need can underlie a new business.",
+        "fa": "کتاب «راز» را به واقعیتی مهم می‌گوید که هنوز کشف‌شدنی است. اطلاعات نادیده‌مانده دربارهٔ نیاز مردم می‌تواند پایهٔ کسب‌وکاری تازه شود."
+      },
+      "tip": {
+        "en": "Investigate why a group of small labs still schedules specialist equipment by phone.",
+        "fa": "بررسی کنید چرا گروهی از آزمایشگاه‌های کوچک هنوز برای رزرو تجهیزات تخصصی تلفن می‌زنند."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Creative monopoly",
+        "fa": "انحصار خلاقانه"
+      },
+      "glabel": {
+        "en": "Creative monopoly",
+        "fa": "انحصار خلاقانه"
+      },
+      "principle": {
+        "en": "In the authors’ argument, a business that solves a problem uniquely can capture a portion of the value it creates. Close substitutes tend to limit that ability.",
+        "fa": "در استدلال نویسندگان، کسب‌وکاری که مسئله‌ای را به‌شیوه‌ای منحصربه‌فرد حل کند می‌تواند بخشی از ارزش ایجادشده را برای خود نگه دارد. جایگزین‌های نزدیک معمولاً این امکان را محدود می‌کنند."
+      },
+      "tip": {
+        "en": "List every practical substitute for your lab tool and ask buyers which one they would use if yours disappeared.",
+        "fa": "همهٔ جایگزین‌های عملی ابزار آزمایشگاهی‌تان را بنویسید و بپرسید اگر محصولتان حذف شود مشتریان به کدام رو می‌آورند."
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Start with a small market",
+        "fa": "آغاز از بازاری کوچک"
+      },
+      "glabel": {
+        "en": "Start with a small…",
+        "fa": "آغاز از بازاری کوچک"
+      },
+      "principle": {
+        "en": "A promising initial market includes reachable customers with a shared need. Establishing a strong position there can give a startup a base for adjacent markets.",
+        "fa": "بازار اولیهٔ امیدبخش مشتریانی در دسترس دارد که نیاز مشترکی دارند. جایگاهی قوی در آن می‌تواند پایگاهی برای ورود به بازارهای مجاور باشد."
+      },
+      "tip": {
+        "en": "Start with independent labs in one city that need certified cold-storage scheduling and map the closest adjacent group.",
+        "fa": "از آزمایشگاه‌های مستقل یک شهر که به رزرو سردخانهٔ دارای گواهی نیاز دارند شروع کنید و نزدیک‌ترین گروه مجاور را مشخص کنید."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Breakthrough performance",
+        "fa": "جهش در عملکرد"
+      },
+      "glabel": {
+        "en": "Breakthrough…",
+        "fa": "جهش در عملکرد"
+      },
+      "principle": {
+        "en": "The book uses an order-of-magnitude improvement to express how compelling proprietary technology should feel on a dimension customers value.",
+        "fa": "کتاب با ایدهٔ بهبود در حد یک مرتبهٔ بزرگی نشان می‌دهد فناوری اختصاصی باید در چیزی که مشتری برایش ارزش قائل است تا چه اندازه چشمگیر باشد."
+      },
+      "tip": {
+        "en": "Time how long a lab takes to secure a booking and test whether your product cuts the wait from days to hours.",
+        "fa": "زمان لازم برای قطعی‌کردن رزرو را اندازه بگیرید و بررسی کنید محصولتان انتظار را از چند روز به چند ساعت می‌رساند یا نه."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Last-mover advantage",
+        "fa": "مزیت آخرین حرکت"
+      },
+      "glabel": {
+        "en": "Last-mover advantage",
+        "fa": "مزیت آخرین حرکت"
+      },
+      "principle": {
+        "en": "The authors focus on the company that makes the last decisive improvement in a market and captures cash flows long after its initial rise.",
+        "fa": "نویسندگان به شرکتی توجه دارند که آخرین بهبود تعیین‌کننده را در بازار ایجاد می‌کند و مدت‌ها پس از رشد اولیه از آن جریان نقدی به دست می‌آورد."
+      },
+      "tip": {
+        "en": "Write what must be true for buyers to renew a lab product five years after a competitor launches.",
+        "fa": "بنویسید چه شرایطی لازم است تا مشتریان پنج سال پس از عرضهٔ محصول رقیب همچنان قرارداد ابزار آزمایشگاهی شما را تمدید کنند."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Sources of durability",
+        "fa": "سرچشمه‌های دوام"
+      },
+      "glabel": {
+        "en": "Sources of durability",
+        "fa": "سرچشمه‌های دوام"
+      },
+      "principle": {
+        "en": "Proprietary technology, network effects, scale economies and brand are recurring sources of a durable market position in the book.",
+        "fa": "فناوری اختصاصی، اثر شبکه‌ای، صرفه‌های مقیاس و برند در کتاب از منابع رایج جایگاه پایدار در بازارند."
+      },
+      "tip": {
+        "en": "Test whether each newly connected lab increases booking options for existing members.",
+        "fa": "بسنجید اضافه‌شدن هر آزمایشگاه آیا گزینه‌های رزرو اعضای فعلی را بیشتر می‌کند یا نه."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Power-law outcomes",
+        "fa": "نتایج تابع قانون توانی"
+      },
+      "glabel": {
+        "en": "Power-law outcomes",
+        "fa": "نتایج تابع قانون توانی"
+      },
+      "principle": {
+        "en": "Venture returns can be dominated by a few exceptional outcomes. The book uses that concentration to argue for careful choices about where to commit scarce time and capital.",
+        "fa": "چند نتیجهٔ استثنایی ممکن است بیشتر بازده سرمایه‌گذاری خطرپذیر را بسازند. کتاب از این تمرکز نتیجه می‌گیرد که باید با دقت انتخاب کرد زمان و سرمایهٔ محدود صرف کجا شوند."
+      },
+      "tip": {
+        "en": "Compare three expansion opportunities and estimate which could become material even after adjusting for risk.",
+        "fa": "سه فرصت توسعه را مقایسه کنید و برآورد کنید با درنظرگرفتن ریسک، کدام می‌تواند سهم بزرگی از نتیجه بسازد."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Distribution is part of the design",
+        "fa": "توزیع بخشی از طراحی است"
+      },
+      "glabel": {
+        "en": "Distribution is part…",
+        "fa": "توزیع بخشی از طراحی است"
+      },
+      "principle": {
+        "en": "The authors treat distribution as a core startup problem. Appropriate sales effort depends on customer economics and the value of each deal.",
+        "fa": "نویسندگان توزیع را یکی از مسائل اصلی استارتاپ می‌دانند. حجم تلاش فروش باید با منطق اقتصادی مشتری و ارزش هر معامله متناسب باشد."
+      },
+      "tip": {
+        "en": "Compare time and cost per signed account for lab-association referrals and direct institutional sales.",
+        "fa": "زمان و هزینهٔ جذب هر قرارداد را برای معرفی از طریق انجمن آزمایشگاه‌ها و فروش مستقیم سازمانی مقایسه کنید."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "Founding alignment",
+        "fa": "هم‌سویی در زمان تأسیس"
+      },
+      "glabel": {
+        "en": "Founding alignment",
+        "fa": "هم‌سویی در زمان تأسیس"
+      },
+      "principle": {
+        "en": "The book highlights the need to align ownership, day-to-day control and board authority early. Friction between those roles can be hard to repair later.",
+        "fa": "کتاب بر هماهنگ‌کردن مالکیت، اختیار ادارهٔ روزمره و قدرت تصمیم‌گیری هیئت‌مدیره از ابتدا تأکید دارد. رفع اصطکاک میان این نقش‌ها در آینده دشوار می‌شود."
+      },
+      "tip": {
+        "en": "Have cofounders put responsibilities, equity and board decisions in writing before accepting outside money.",
+        "fa": "پیش از جذب سرمایهٔ بیرونی، از هم‌بنیان‌گذاران بخواهید مسئولیت‌ها، سهام و تصمیم‌های در اختیار هیئت‌مدیره را مکتوب کنند."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Seven questions",
+        "fa": "هفت پرسش"
+      },
+      "glabel": {
+        "en": "Seven questions",
+        "fa": "هفت پرسش"
+      },
+      "principle": {
+        "en": "The book’s clean-technology discussion tests ventures on engineering, timing, market position, people, distribution, durability and a distinctive insight.",
+        "fa": "کتاب در بحث فناوری پاک، کسب‌وکارها را با هفت معیار می‌سنجد که شامل این مواردند مهندسی، زمان‌بندی، جایگاه بازار، افراد، توزیع، دوام و بینشی متمایز."
+      },
+      "tip": {
+        "en": "Score your weakest two answers and choose experiments that would make those answers more credible.",
+        "fa": "دو پاسخ ضعیف‌تر را مشخص کنید و آزمایش‌هایی انتخاب کنید که بتوانند آن پاسخ‌ها را معتبرتر کنند."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Main idea",
+      "fa": "ایدهٔ اصلی"
+    },
+    "principle": {
+      "en": "Thiel and Masters argue that startups create durable value by discovering overlooked opportunities, winning a focused market and building capabilities that help the business keep its lead.",
+      "fa": "تیل و مسترز معتقدند استارتاپ‌ها با کشف فرصت‌های نادیده، تسلط بر بازاری متمرکز و ساختن توانمندی‌هایی برای حفظ پیشتازی، ارزش پایدار می‌سازند."
+    },
+    "example": {
+      "en": "A lab can reserve unused cold-storage space across institutions in a single workflow.",
+      "fa": "آزمایشگاه می‌تواند در یک فرایند واحد، فضای خالی سردخانه را بین چند مؤسسه رزرو کند."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Describe what becomes possible",
+        "fa": "شرح امکان تازه"
+      },
+      "body": {
+        "en": "Express the new capability in terms of what a customer can now do.",
+        "fa": "قابلیت تازه را از دید کاری توضیح دهید که مشتری حالا می‌تواند انجام دهد."
+      },
+      "example": {
+        "en": "A lab can reserve unused cold-storage space across institutions in a single workflow.",
+        "fa": "آزمایشگاه می‌تواند در یک فرایند واحد، فضای خالی سردخانه را بین چند مؤسسه رزرو کند."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Test the overlooked insight",
+        "fa": "آزمون بینش نادیده‌مانده"
+      },
+      "body": {
+        "en": "Look for observed behavior that supports your claim and ask what would disprove it.",
+        "fa": "رفتار قابل‌مشاهده‌ای پیدا کنید که ادعایتان را تقویت کند و بپرسید چه چیزی می‌تواند آن را رد کند."
+      },
+      "example": {
+        "en": "Compare delayed research schedules with data on unused storage and find out whether demand and idle capacity overlap.",
+        "fa": "زمان‌بندی پژوهش‌های عقب‌افتاده را با دادهٔ فضای خالی مقایسه کنید و ببینید تقاضا و ظرفیت بلااستفاده هم‌زمان رخ می‌دهند یا نه."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Win a defined niche",
+        "fa": "به‌دست‌آوردن بخشی مشخص از بازار"
+      },
+      "body": {
+        "en": "Set a tight market boundary, verify that buyers share the problem and choose a first channel you can test.",
+        "fa": "مرز بازار را محدود کنید، بررسی کنید خریداران مسئله‌ای مشترک دارند و کانال اولیه‌ای قابل‌آزمون انتخاب کنید."
+      },
+      "example": {
+        "en": "Recruit regional lab managers through one association and measure repeated reservations.",
+        "fa": "از طریق یک انجمن مدیران آزمایشگاه‌های منطقه را جذب کنید و رزروهای تکراری را بسنجید."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Connect position to economics",
+        "fa": "پیوند جایگاه با منطق اقتصادی"
+      },
+      "body": {
+        "en": "Show how acquisition, renewal and a defense against imitation could support cash flow over time.",
+        "fa": "نشان دهید جذب مشتری، تمدید و مانع تقلید چطور می‌توانند با گذشت زمان جریان نقدی را حفظ کنند."
+      },
+      "example": {
+        "en": "Track subscription renewal alongside the number of unique storage partners and acquisition cost per lab.",
+        "fa": "تمدید اشتراک را در کنار تعداد شرکای متمایز سردخانه و هزینهٔ جذب هر آزمایشگاه دنبال کنید."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Stress-test the thesis",
+        "fa": "به‌چالش‌کشیدن فرض اصلی"
+      },
+      "body": {
+        "en": "Take the seven questions into a decision review. Find the weakest assumption and try to overturn it before expanding.",
+        "fa": "هفت پرسش را به جلسهٔ تصمیم‌گیری ببرید. ضعیف‌ترین فرض را پیدا کنید و پیش از توسعه تلاش کنید آن را رد کنید."
+      },
+      "example": {
+        "en": "Test whether the lab network keeps working when a large equipment vendor offers a free booking portal.",
+        "fa": "بسنجید اگر فروشنده‌ای بزرگ سامانهٔ رزرو رایگان عرضه کند، شبکهٔ آزمایشگاه‌ها همچنان کار می‌کند یا نه."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9780804139298",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Secrets worth finding",
+        "fa": "رازهای ارزشمند برای کشف"
+      },
+      "d": {
+        "en": "Investigate why a group of small labs still schedules specialist equipment by phone.",
+        "fa": "بررسی کنید چرا گروهی از آزمایشگاه‌های کوچک هنوز برای رزرو تجهیزات تخصصی تلفن می‌زنند."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Breakthrough performance",
+        "fa": "جهش در عملکرد"
+      },
+      "d": {
+        "en": "Time how long a lab takes to secure a booking and test whether your product cuts the wait from days to hours.",
+        "fa": "زمان لازم برای قطعی‌کردن رزرو را اندازه بگیرید و بررسی کنید محصولتان انتظار را از چند روز به چند ساعت می‌رساند یا نه."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Power-law outcomes",
+        "fa": "نتایج تابع قانون توانی"
+      },
+      "d": {
+        "en": "Compare three expansion opportunities and estimate which could become material even after adjusting for risk.",
+        "fa": "سه فرصت توسعه را مقایسه کنید و برآورد کنید با درنظرگرفتن ریسک، کدام می‌تواند سهم بزرگی از نتیجه بسازد."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Seven questions",
+        "fa": "هفت پرسش"
+      },
+      "d": {
+        "en": "Score your weakest two answers and choose experiments that would make those answers more credible.",
+        "fa": "دو پاسخ ضعیف‌تر را مشخص کنید و آزمایش‌هایی انتخاب کنید که بتوانند آن پاسخ‌ها را معتبرتر کنند."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial guide to selected ideas. The applications and examples illustrate ways to use them.",
+    "fa": "این راهنما به ایده‌هایی منتخب از کتاب می‌پردازد. کاربردها و مثال‌ها راه‌هایی برای استفاده از آن‌ها نشان می‌دهند."
+  },
+  "flow": {
+    "en": [
+      "Find an original opportunity",
+      "Define the market you can win",
+      "Make the lead durable",
+      "Build a company that can deliver"
+    ],
+    "fa": [
+      "یافتن فرصتی تازه",
+      "تعریف بازاری که می‌توانید به دست آورید",
+      "پایدارکردن پیشتازی",
+      "ساختن شرکتی که بتواند محصول را به دست مشتری برساند"
+    ]
+  }
+});
+</script>
+</body>
+</html>

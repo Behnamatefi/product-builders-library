@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>High Growth Handbook — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "high-growth-handbook",
+    "folder": "05 - Managing",
+    "groupNum": 5,
+    "group": {
+      "en": "Managing",
+      "fa": "مدیریت"
+    },
+    "author": {
+      "en": "Elad Gil",
+      "fa": "الاد گیل"
+    },
+    "eyebrow_author": {
+      "en": "Elad Gil",
+      "fa": "الاد گیل"
+    },
+    "book": {
+      "en": "High Growth Handbook",
+      "fa": "راهنمای رشد سریع"
+    },
+    "hero_title": {
+      "en": "High Growth Handbook",
+      "fa": "راهنمای رشد سریع"
+    },
+    "dek": {
+      "en": "Elad Gil’s playbook follows the shift from a founder-led startup to a large organization, covering executive hiring, boards, operating structure, product management, fundraising and acquisitions.",
+      "fa": "راهنمای الاد گیل گذار از استارتاپی با محوریت بنیان‌گذار به سازمانی بزرگ را دنبال می‌کند و به استخدام مدیران، هیئت‌مدیره، ساختار عملیاتی، مدیریت محصول، جذب سرمایه و خرید شرکت‌ها می‌پردازد."
+    },
+    "published": {
+      "en": "2018",
+      "fa": "۲۰۱۸"
+    },
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "Elad Gil’s playbook follows the shift from a founder-led startup to a large organization, covering executive hiring, boards, operating structure, product management, fundraising and acquisitions.",
+      "fa": "راهنمای الاد گیل گذار از استارتاپی با محوریت بنیان‌گذار به سازمانی بزرگ را دنبال می‌کند و به استخدام مدیران، هیئت‌مدیره، ساختار عملیاتی، مدیریت محصول، جذب سرمایه و خرید شرکت‌ها می‌پردازد."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Compare where the founder adds unique value with where founder approval delays repeatable work.",
+      "fa": "ببینید بنیان‌گذار کجا ارزش ویژه‌ای ایجاد می‌کند و کجا تأیید او انجام کار تکراری را عقب می‌اندازد."
+    }
+  },
+  "tldr": [
+    {
+      "en": "Elad Gil’s playbook follows the shift from a founder-led startup to a large organization, covering executive hiring, boards, operating structure, product management, fundraising and acquisitions.",
+      "fa": "راهنمای الاد گیل گذار از استارتاپی با محوریت بنیان‌گذار به سازمانی بزرگ را دنبال می‌کند و به استخدام مدیران، هیئت‌مدیره، ساختار عملیاتی، مدیریت محصول، جذب سرمایه و خرید شرکت‌ها می‌پردازد."
+    },
+    {
+      "en": "As headcount grows, the CEO spends more time setting direction, communicating repeatedly and hiring leaders who can own whole functions.",
+      "fa": "با افزایش تعداد کارکنان، مدیرعامل بیشتر وقتش را صرف تعیین جهت، انتقال مداوم پیام و استخدام مدیرانی می‌کند که بتوانند مسئولیت یک واحد کامل را به عهده بگیرند."
+    },
+    {
+      "en": "A candidate’s skills need to fit the problems ahead and the company’s available resources. Success with a mature team provides only part of the evidence.",
+      "fa": "مهارت نامزد باید با مسائل پیش رو و منابع فعلی شرکت متناسب باشد. موفقیت با تیمی بالغ فقط بخشی از شواهد لازم را فراهم می‌کند."
+    },
+    {
+      "en": "Gil examines how product roles and processes change as the business and the number of teams grow. Shared prioritization becomes especially important as teams pursue different opportunities.",
+      "fa": "گیل بررسی می‌کند نقش‌ها و فرایندهای محصول با رشد کسب‌وکار و افزایش تیم‌ها چگونه عوض می‌شوند. وقتی تیم‌ها فرصت‌های متفاوتی را دنبال می‌کنند، اولویت‌گذاری مشترک اهمیت بیشتری پیدا می‌کند."
+    },
+    {
+      "en": "Round size, dilution, investor rights and the flexibility to take future financing matter alongside the headline valuation.",
+      "fa": "اندازهٔ دور، کاهش سهم سهام‌داران فعلی، حقوق سرمایه‌گذار و انعطاف برای تأمین مالی بعدی در کنار رقم ارزش‌گذاری اهمیت دارند."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "CEO and board",
+        "fa": "مدیرعامل و هیئت‌مدیره"
+      },
+      "gist": {
+        "en": "As headcount grows, the CEO spends more time setting direction, communicating repeatedly and hiring leaders who can own whole functions.",
+        "fa": "با افزایش تعداد کارکنان، مدیرعامل بیشتر وقتش را صرف تعیین جهت، انتقال مداوم پیام و استخدام مدیرانی می‌کند که بتوانند مسئولیت یک واحد کامل را به عهده بگیرند."
+      },
+      "more": {
+        "en": "Gil treats board selection as a durable governance decision. Investor directors and independent directors can offer different kinds of experience and help.",
+        "fa": "گیل انتخاب اعضای هیئت‌مدیره را تصمیمی بلندمدت در حاکمیت شرکتی می‌داند. نمایندگان سرمایه‌گذاران و اعضای مستقل تجربه و کمک‌های متفاوتی می‌آورند."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Recruiting and executives",
+        "fa": "جذب نیرو و تیم اجرایی"
+      },
+      "gist": {
+        "en": "A growing recruiting function needs a defined process, clear ownership and visibility into where candidates leave the funnel.",
+        "fa": "تیم جذب نیروی درحال‌رشد به فرایندی مشخص، مسئولیت‌های روشن و دیدی دقیق از مرحلهٔ ریزش داوطلبان نیاز دارد."
+      },
+      "more": {
+        "en": "A candidate’s skills need to fit the problems ahead and the company’s available resources. Success with a mature team provides only part of the evidence.",
+        "fa": "مهارت نامزد باید با مسائل پیش رو و منابع فعلی شرکت متناسب باشد. موفقیت با تیمی بالغ فقط بخشی از شواهد لازم را فراهم می‌کند."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Scale the operating model",
+        "fa": "گسترش مدل عملیاتی"
+      },
+      "gist": {
+        "en": "Hypergrowth changes which handoffs and reporting lines become bottlenecks. A reorganization should solve a specific operating problem and clarify the new ownership.",
+        "fa": "رشد سریع تعیین می‌کند کدام تحویل کار یا رابطهٔ گزارش‌دهی به گلوگاه تبدیل می‌شود. بازطراحی ساختار باید مسئله‌ای مشخص را حل کند و مسئولیت‌های تازه را روشن سازد."
+      },
+      "more": {
+        "en": "As informal founder contact fades, norms travel through hiring, rewards, stories and decisions leaders repeat in public.",
+        "fa": "با کمترشدن ارتباط غیررسمی با بنیان‌گذار، هنجارها از راه استخدام، پاداش، روایت‌ها و تصمیم‌هایی منتقل می‌شوند که مدیران علنی و مکرر می‌گیرند."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "Capital and acquisitions",
+        "fa": "سرمایه و خرید شرکت‌ها"
+      },
+      "gist": {
+        "en": "Round size, dilution, investor rights and the flexibility to take future financing matter alongside the headline valuation.",
+        "fa": "اندازهٔ دور، کاهش سهم سهام‌داران فعلی، حقوق سرمایه‌گذار و انعطاف برای تأمین مالی بعدی در کنار رقم ارزش‌گذاری اهمیت دارند."
+      },
+      "more": {
+        "en": "A company preparing for public markets needs reliable financial reporting and leadership capacity for the obligations of being public.",
+        "fa": "شرکتی که برای ورود به بازار عمومی آماده می‌شود به گزارشگری مالی قابل‌اتکا و توان مدیریتی برای ایفای تعهدات شرکت بورسی نیاز دارد."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "The CEO’s changing work",
+        "fa": "تغییر وظایف مدیرعامل"
+      },
+      "glabel": {
+        "en": "The CEO’s changing work",
+        "fa": "تغییر وظایف مدیرعامل"
+      },
+      "principle": {
+        "en": "As headcount grows, the CEO spends more time setting direction, communicating repeatedly and hiring leaders who can own whole functions.",
+        "fa": "با افزایش تعداد کارکنان، مدیرعامل بیشتر وقتش را صرف تعیین جهت، انتقال مداوم پیام و استخدام مدیرانی می‌کند که بتوانند مسئولیت یک واحد کامل را به عهده بگیرند."
+      },
+      "tip": {
+        "en": "Review the founder’s calendar and assign recurring operational approvals to a named executive.",
+        "fa": "تقویم بنیان‌گذار را مرور کنید و تأییدهای عملیاتی تکراری را به مدیری مشخص بسپارید."
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "Board composition",
+        "fa": "ترکیب هیئت‌مدیره"
+      },
+      "glabel": {
+        "en": "Board composition",
+        "fa": "ترکیب هیئت‌مدیره"
+      },
+      "principle": {
+        "en": "Gil treats board selection as a durable governance decision. Investor directors and independent directors can offer different kinds of experience and help.",
+        "fa": "گیل انتخاب اعضای هیئت‌مدیره را تصمیمی بلندمدت در حاکمیت شرکتی می‌داند. نمایندگان سرمایه‌گذاران و اعضای مستقل تجربه و کمک‌های متفاوتی می‌آورند."
+      },
+      "tip": {
+        "en": "List the board’s current skills and check a candidate’s references with founders from ordinary and difficult periods.",
+        "fa": "مهارت‌های فعلی هیئت‌مدیره را فهرست کنید و دربارهٔ نامزد موردنظر با بنیان‌گذارانی حرف بزنید که هم در دوره‌های عادی و هم در دوره‌های دشوار با او کار کرده‌اند."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Make board time count",
+        "fa": "استفادهٔ بهتر از وقت هیئت‌مدیره"
+      },
+      "glabel": {
+        "en": "Make board time count",
+        "fa": "استفادهٔ بهتر از وقت…"
+      },
+      "principle": {
+        "en": "Regular communication gives directors context between meetings, freeing meeting time for challenges and decisions that benefit from their involvement.",
+        "fa": "ارتباط منظم بین جلسه‌ها، اعضا را در جریان وضعیت قرار می‌دهد و وقت جلسه را برای چالش‌ها و تصمیم‌هایی آزاد می‌کند که مشارکتشان در آن مفید است."
+      },
+      "tip": {
+        "en": "Circulate operating metrics in advance and reserve discussion for the two largest decisions.",
+        "fa": "معیارهای عملیاتی را از قبل بفرستید و زمان گفت‌وگو را به دو تصمیم مهم‌تر اختصاص دهید."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Hiring at volume",
+        "fa": "استخدام در مقیاس بالا"
+      },
+      "glabel": {
+        "en": "Hiring at volume",
+        "fa": "استخدام در مقیاس بالا"
+      },
+      "principle": {
+        "en": "A growing recruiting function needs a defined process, clear ownership and visibility into where candidates leave the funnel.",
+        "fa": "تیم جذب نیروی درحال‌رشد به فرایندی مشخص، مسئولیت‌های روشن و دیدی دقیق از مرحلهٔ ریزش داوطلبان نیاز دارد."
+      },
+      "tip": {
+        "en": "Instrument application, interview, offer and acceptance rates by role before increasing sourcing spend.",
+        "fa": "پیش از افزایش هزینهٔ جذب، نرخ درخواست، مصاحبه، پیشنهاد و پذیرش را به تفکیک نقش ثبت کنید."
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Executive fit for the stage",
+        "fa": "تناسب مدیر اجرایی با مرحلهٔ رشد"
+      },
+      "glabel": {
+        "en": "Executive fit for the…",
+        "fa": "تناسب مدیر اجرایی با…"
+      },
+      "principle": {
+        "en": "A candidate’s skills need to fit the problems ahead and the company’s available resources. Success with a mature team provides only part of the evidence.",
+        "fa": "مهارت نامزد باید با مسائل پیش رو و منابع فعلی شرکت متناسب باشد. موفقیت با تیمی بالغ فقط بخشی از شواهد لازم را فراهم می‌کند."
+      },
+      "tip": {
+        "en": "Ask a VP candidate how they built a function with limited support and verify the account with former peers.",
+        "fa": "از نامزد معاونت بپرسید با امکانات محدود چطور یک واحد را ساخته و روایتش را با همکاران پیشین بررسی کنید."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Executive onboarding",
+        "fa": "تسهیل شروع کار مدیر اجرایی"
+      },
+      "glabel": {
+        "en": "Executive onboarding",
+        "fa": "تسهیل شروع کار مدیر…"
+      },
+      "principle": {
+        "en": "New leaders need context about the team, current priorities and the CEO’s expectations before making consequential changes.",
+        "fa": "مدیر تازه پیش از تغییرات مهم باید تیم، اولویت‌های فعلی و انتظارهای مدیرعامل را بشناسد."
+      },
+      "tip": {
+        "en": "Set thirty-day listening meetings, early milestones and a weekly CEO check-in.",
+        "fa": "برای سی روز اول جلسه‌های شنیدن نظر اعضای تیم، نتایج موردانتظار و گفت‌وگوی هفتگی با مدیرعامل تعیین کنید."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Reorganizations",
+        "fa": "بازطراحی ساختار سازمانی"
+      },
+      "glabel": {
+        "en": "Reorganizations",
+        "fa": "بازطراحی ساختار سازمانی"
+      },
+      "principle": {
+        "en": "Hypergrowth changes which handoffs and reporting lines become bottlenecks. A reorganization should solve a specific operating problem and clarify the new ownership.",
+        "fa": "رشد سریع تعیین می‌کند کدام تحویل کار یا رابطهٔ گزارش‌دهی به گلوگاه تبدیل می‌شود. بازطراحی ساختار باید مسئله‌ای مشخص را حل کند و مسئولیت‌های تازه را روشن سازد."
+      },
+      "tip": {
+        "en": "Map where a release stalls between teams, then assign one accountable owner for each handoff.",
+        "fa": "معلوم کنید انتشار محصول کجا بین تیم‌ها متوقف می‌شود و برای هر تحویل کار یک مسئول تعیین کنید."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Culture during growth",
+        "fa": "فرهنگ در دورهٔ رشد"
+      },
+      "glabel": {
+        "en": "Culture during growth",
+        "fa": "فرهنگ در دورهٔ رشد"
+      },
+      "principle": {
+        "en": "As informal founder contact fades, norms travel through hiring, rewards, stories and decisions leaders repeat in public.",
+        "fa": "با کمترشدن ارتباط غیررسمی با بنیان‌گذار، هنجارها از راه استخدام، پاداش، روایت‌ها و تصمیم‌هایی منتقل می‌شوند که مدیران علنی و مکرر می‌گیرند."
+      },
+      "tip": {
+        "en": "Publish two recent decisions that demonstrate a stated value and explain the trade-offs involved.",
+        "fa": "دو تصمیم تازه را منتشر کنید که یکی از ارزش‌های اعلام‌شده را نشان می‌دهند و بده‌بستان‌هایشان را توضیح دهید."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Product management",
+        "fa": "مدیریت محصول"
+      },
+      "glabel": {
+        "en": "Product management",
+        "fa": "مدیریت محصول"
+      },
+      "principle": {
+        "en": "Gil examines how product roles and processes change as the business and the number of teams grow. Shared prioritization becomes especially important as teams pursue different opportunities.",
+        "fa": "گیل بررسی می‌کند نقش‌ها و فرایندهای محصول با رشد کسب‌وکار و افزایش تیم‌ها چگونه عوض می‌شوند. وقتی تیم‌ها فرصت‌های متفاوتی را دنبال می‌کنند، اولویت‌گذاری مشترک اهمیت بیشتری پیدا می‌کند."
+      },
+      "tip": {
+        "en": "Give product teams explicit outcome ownership and review their competing roadmap bets together each quarter.",
+        "fa": "مسئولیت نتیجه را برای هر تیم محصول مشخص کنید و هر فصل طرح‌های رقیب در نقشهٔ راه را با هم مرور کنید."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Late-stage financing",
+        "fa": "تأمین مالی مراحل پایانی رشد"
+      },
+      "glabel": {
+        "en": "Late-stage financing",
+        "fa": "تأمین مالی مراحل…"
+      },
+      "principle": {
+        "en": "Round size, dilution, investor rights and the flexibility to take future financing matter alongside the headline valuation.",
+        "fa": "اندازهٔ دور، کاهش سهم سهام‌داران فعلی، حقوق سرمایه‌گذار و انعطاف برای تأمین مالی بعدی در کنار رقم ارزش‌گذاری اهمیت دارند."
+      },
+      "tip": {
+        "en": "Model founder ownership and the payout at several exit prices under two proposed term sheets.",
+        "fa": "سهم بنیان‌گذار و دریافتی او را در چند قیمت خروج برای دو برگهٔ شرایط پیشنهادی محاسبه کنید."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "Preparing for an IPO",
+        "fa": "آمادگی برای عرضهٔ اولیه"
+      },
+      "glabel": {
+        "en": "Preparing for an IPO",
+        "fa": "آمادگی برای عرضهٔ اولیه"
+      },
+      "principle": {
+        "en": "A company preparing for public markets needs reliable financial reporting and leadership capacity for the obligations of being public.",
+        "fa": "شرکتی که برای ورود به بازار عمومی آماده می‌شود به گزارشگری مالی قابل‌اتکا و توان مدیریتی برای ایفای تعهدات شرکت بورسی نیاز دارد."
+      },
+      "tip": {
+        "en": "Test whether finance can close on schedule and explain variances consistently across quarters.",
+        "fa": "بررسی کنید آیا تیم مالی می‌تواند حساب‌ها را به‌موقع ببندد و اختلاف نتایج با برنامه را در چند فصل پی‌درپی توضیح دهد."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Acquisition thesis and integration",
+        "fa": "منطق خرید و ادغام"
+      },
+      "glabel": {
+        "en": "Acquisition thesis…",
+        "fa": "منطق خرید و ادغام"
+      },
+      "principle": {
+        "en": "An acquisition can add a team, technology, product or market access. The rationale determines what diligence and post-close integration should protect.",
+        "fa": "خرید شرکت می‌تواند تیم، فناوری، محصول یا دسترسی به بازار اضافه کند. دلیل خرید مشخص می‌کند در بررسی پیش از معامله و ادغام پس از آن باید مراقب چه چیزی بود."
+      },
+      "tip": {
+        "en": "Write the reason for buying a small integrations team and give retention and handover an owner before closing.",
+        "fa": "دلیل خرید یک تیم کوچک اتصال نرم‌افزارها را بنویسید و پیش از نهایی‌شدن معامله مسئول حفظ نیروها و انتقال کار را تعیین کنید."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Main idea",
+      "fa": "ایدهٔ اصلی"
+    },
+    "principle": {
+      "en": "Elad Gil’s playbook follows the shift from a founder-led startup to a large organization, covering executive hiring, boards, operating structure, product management, fundraising and acquisitions.",
+      "fa": "راهنمای الاد گیل گذار از استارتاپی با محوریت بنیان‌گذار به سازمانی بزرگ را دنبال می‌کند و به استخدام مدیران، هیئت‌مدیره، ساختار عملیاتی، مدیریت محصول، جذب سرمایه و خرید شرکت‌ها می‌پردازد."
+    },
+    "example": {
+      "en": "Route routine pricing exceptions through sales leadership and keep decisions about pricing strategy with the CEO.",
+      "fa": "استثناهای معمول قیمت را به مدیر فروش بسپارید و تصمیم‌های راهبرد قیمت را نزد مدیرعامل نگه دارید."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Spot the transition",
+        "fa": "تشخیص مرحلهٔ گذار"
+      },
+      "body": {
+        "en": "Compare where the founder adds unique value with where founder approval delays repeatable work.",
+        "fa": "ببینید بنیان‌گذار کجا ارزش ویژه‌ای ایجاد می‌کند و کجا تأیید او انجام کار تکراری را عقب می‌اندازد."
+      },
+      "example": {
+        "en": "Route routine pricing exceptions through sales leadership and keep decisions about pricing strategy with the CEO.",
+        "fa": "استثناهای معمول قیمت را به مدیر فروش بسپارید و تصمیم‌های راهبرد قیمت را نزد مدیرعامل نگه دارید."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Hire for the next year",
+        "fa": "استخدام متناسب با سال آینده"
+      },
+      "body": {
+        "en": "Define an executive mandate with near-term goals, resources and handoffs before narrowing the shortlist.",
+        "fa": "پیش از محدودکردن فهرست نامزدها، مأموریت مدیر اجرایی را با اهداف نزدیک، منابع و نقاط تحویل کار روشن کنید."
+      },
+      "example": {
+        "en": "Ask a sales VP candidate to map the first two quarters of building a repeatable motion.",
+        "fa": "از نامزد معاونت فروش بخواهید مسیر دو فصل اول برای ساختن فرایندی تکرارپذیر را ترسیم کند."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Repair a bottleneck",
+        "fa": "رفع گلوگاه"
+      },
+      "body": {
+        "en": "Adjust a reporting line or cross-team decision right around a real delay and validate it with a delivery measure.",
+        "fa": "برای رفع تأخیری واقعی، خط گزارش‌دهی یا اختیار تصمیم بین تیم‌ها را تغییر دهید و اثرش را با معیار تحویل بسنجید."
+      },
+      "example": {
+        "en": "Combine onboarding roles under one owner and track days until the first customer transaction.",
+        "fa": "نقش‌های راه‌اندازی مشتری را زیر نظر یک مسئول جمع کنید و روزهای مانده تا اولین تراکنش مشتری را بسنجید."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Use the board",
+        "fa": "استفاده از ظرفیت هیئت‌مدیره"
+      },
+      "body": {
+        "en": "Express a trade-off in a short board memo that includes operating data, alternatives and a decision deadline.",
+        "fa": "یک بده‌بستان را در یادداشتی کوتاه برای هیئت‌مدیره با دادهٔ عملیاتی، گزینه‌ها و مهلت تصمیم شرح دهید."
+      },
+      "example": {
+        "en": "Show how moving into a second country would affect recruiting, runway and focus over the next year.",
+        "fa": "نشان دهید ورود به کشور دوم در سال آینده چه اثری بر جذب نیرو، مدت دوام نقدینگی و تمرکز دارد."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Review build, buy or finance",
+        "fa": "بررسی ساخت، خرید و تأمین مالی"
+      },
+      "body": {
+        "en": "Compare the operating plan, capital needs and execution risks across strategic moves.",
+        "fa": "برنامهٔ عملیاتی، نیاز سرمایه‌ای و ریسک اجرای گزینه‌های راهبردی را مقایسه کنید."
+      },
+      "example": {
+        "en": "For an integrations capability, compare an internal hire plan, partnership and acquisition, including the cost of integrating the team.",
+        "fa": "برای ساخت توانایی اتصال نرم‌افزارها، استخدام داخلی، همکاری و خرید را کنار هم بگذارید و هزینهٔ ادغام تیم را هم حساب کنید."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://growth.eladgil.com/table-of-contents/",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Make board time count",
+        "fa": "استفادهٔ بهتر از وقت هیئت‌مدیره"
+      },
+      "d": {
+        "en": "Circulate operating metrics in advance and reserve discussion for the two largest decisions.",
+        "fa": "معیارهای عملیاتی را از قبل بفرستید و زمان گفت‌وگو را به دو تصمیم مهم‌تر اختصاص دهید."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Executive onboarding",
+        "fa": "تسهیل شروع کار مدیر اجرایی"
+      },
+      "d": {
+        "en": "Set thirty-day listening meetings, early milestones and a weekly CEO check-in.",
+        "fa": "برای سی روز اول جلسه‌های شنیدن نظر اعضای تیم، نتایج موردانتظار و گفت‌وگوی هفتگی با مدیرعامل تعیین کنید."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Product management",
+        "fa": "مدیریت محصول"
+      },
+      "d": {
+        "en": "Give product teams explicit outcome ownership and review their competing roadmap bets together each quarter.",
+        "fa": "مسئولیت نتیجه را برای هر تیم محصول مشخص کنید و هر فصل طرح‌های رقیب در نقشهٔ راه را با هم مرور کنید."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Acquisition thesis and integration",
+        "fa": "منطق خرید و ادغام"
+      },
+      "d": {
+        "en": "Write the reason for buying a small integrations team and give retention and handover an owner before closing.",
+        "fa": "دلیل خرید یک تیم کوچک اتصال نرم‌افزارها را بنویسید و پیش از نهایی‌شدن معامله مسئول حفظ نیروها و انتقال کار را تعیین کنید."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial guide to selected ideas. The applications and examples illustrate ways to use them.",
+    "fa": "این راهنما به ایده‌هایی منتخب از کتاب می‌پردازد. کاربردها و مثال‌ها راه‌هایی برای استفاده از آن‌ها نشان می‌دهند."
+  },
+  "flow": {
+    "en": [
+      "CEO and board",
+      "Recruiting and executives",
+      "Scale the operating model",
+      "Capital and acquisitions"
+    ],
+    "fa": [
+      "مدیرعامل و هیئت‌مدیره",
+      "جذب نیرو و تیم اجرایی",
+      "گسترش مدل عملیاتی",
+      "سرمایه و خرید شرکت‌ها"
+    ]
+  }
+});
+</script>
+</body>
+</html>

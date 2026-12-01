@@ -382,6 +382,8 @@
     }
 
     function onDown(e) {
+      // The host also contains search, details, and zoom controls.
+      if (!svg.contains(e.target)) return;
       pts[e.pointerId] = { x: e.clientX, y: e.clientY, id: e.pointerId };
       nPts++;
 
@@ -459,6 +461,7 @@
     }
 
     function onUp(e) {
+      if (!pts[e.pointerId]) return;
       var wasTap = !moved && tapId === e.pointerId && !pinch;
       var tapNode = dragNode;
 
@@ -494,6 +497,7 @@
        not pointerup. Without it the node stayed glued to the finger and the
        rAF loop span forever. */
     function onCancel(e) {
+      if (!pts[e.pointerId]) return;
       if (pinch && (e.pointerId === pinch.i1 || e.pointerId === pinch.i2)) pinch = null;
       if (dragId === e.pointerId) endDrag(false);
       if (panId === e.pointerId) { panId = null; svg.style.cursor = ''; }
@@ -531,7 +535,7 @@
 
     /* ── wheel ────────────────────────────────────────────────────────────── */
     function onWheel(e) {
-      if (e.target.closest && e.target.closest('.detail')) return;  /* card scrolls */
+      if (!svg.contains(e.target)) return;
       /* macOS trackpad pinch arrives as a wheel with ctrlKey — always ours, and
          it must be prevented or the browser page-zooms. A plain wheel is only
          ours once the map has been engaged by a click; otherwise it is never

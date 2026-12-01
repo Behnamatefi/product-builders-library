@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Innovator’s Dilemma — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "the-innovators-dilemma",
+    "folder": "03 - Strategy",
+    "groupNum": 3,
+    "group": {
+      "en": "Strategy",
+      "fa": "استراتژی"
+    },
+    "author": {
+      "en": "Clayton M. Christensen",
+      "fa": "کلیتون ام. کریستنسن"
+    },
+    "eyebrow_author": {
+      "en": "Clayton M. Christensen",
+      "fa": "کلیتون ام. کریستنسن"
+    },
+    "book": {
+      "en": "The Innovator’s Dilemma",
+      "fa": "معضل نوآور"
+    },
+    "hero_title": {
+      "en": "The Innovator’s Dilemma",
+      "fa": "معضل نوآور"
+    },
+    "dek": {
+      "en": "Christensen uses cases including disk drives and excavators to show why well-managed incumbents overlook emerging markets, and how to give a disruptive business room to discover its customers.",
+      "fa": "کریستنسن با نمونه‌هایی از صنعت دیسک سخت و ماشین‌آلات حفاری توضیح می‌دهد چرا شرکت‌های جاافتاده و خوش‌مدیریت بازارهای نوپا را نادیده می‌گیرند و چگونه می‌توان به یک کسب‌وکار برهم‌زننده فرصت داد تا مشتریانش را پیدا کند."
+    },
+    "published": {
+      "en": "1997",
+      "fa": "۱۹۹۷"
+    },
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "Christensen uses cases including disk drives and excavators to show why well-managed incumbents overlook emerging markets, and how to give a disruptive business room to discover its customers.",
+      "fa": "کریستنسن با نمونه‌هایی از صنعت دیسک سخت و ماشین‌آلات حفاری توضیح می‌دهد چرا شرکت‌های جاافتاده و خوش‌مدیریت بازارهای نوپا را نادیده می‌گیرند و چگونه می‌توان به یک کسب‌وکار برهم‌زننده فرصت داد تا مشتریانش را پیدا کند."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Identify the two customer groups that make the same technology look promising or inadequate.",
+      "fa": "دو گروه مشتری را پیدا کنید که یک فناوری برای یکی امیدبخش و برای دیگری ناکافی است."
+    }
+  },
+  "tldr": [
+    {
+      "en": "Christensen uses cases including disk drives and excavators to show why well-managed incumbents overlook emerging markets, and how to give a disruptive business room to discover its customers.",
+      "fa": "کریستنسن با نمونه‌هایی از صنعت دیسک سخت و ماشین‌آلات حفاری توضیح می‌دهد چرا شرکت‌های جاافتاده و خوش‌مدیریت بازارهای نوپا را نادیده می‌گیرند و چگونه می‌توان به یک کسب‌وکار برهم‌زننده فرصت داد تا مشتریانش را پیدا کند."
+    },
+    {
+      "en": "Established customers reward improvements on familiar performance dimensions. Even major technical advances can sustain the existing market when they serve the same buyers and priorities.",
+      "fa": "مشتریان فعلی برای بهترشدن ویژگی‌هایی ارزش قائل‌اند که از قبل برایشان مهم بوده‌اند. حتی یک جهش فنی بزرگ می‌تواند در خدمت بازار موجود باشد اگر همچنان به همان خریداران و اولویت‌ها پاسخ دهد."
+    },
+    {
+      "en": "Funding follows projects with clear demand, healthy margins and credible internal sponsors. A nascent category often struggles to meet those criteria.",
+      "fa": "بودجه معمولاً به طرح‌هایی می‌رسد که تقاضایشان روشن است، حاشیهٔ سود خوبی دارند و از حمایت مدیران برخوردارند. یک دستهٔ نوپا به‌سختی این معیارها را برآورده می‌کند."
+    },
+    {
+      "en": "Because early uses are uncertain, teams need resources for multiple attempts as they discover a workable market.",
+      "fa": "چون کاربردهای اولیه نامعلوم‌اند، تیم‌ها به بودجه‌ای برای چند دور آزمون نیاز دارند تا بازاری پیدا کنند که در عمل جواب بدهد."
+    },
+    {
+      "en": "The disk-drive cases show how an earlier trade-off such as lower capacity can become acceptable as a new form factor improves and reaches other segments.",
+      "fa": "نمونه‌های دیسک سخت نشان می‌دهند که با بهبود یک قالب تازه و ورود آن به بخش‌های دیگر، محدودیتی اولیه مثل ظرفیت کمتر می‌تواند پذیرفتنی شود."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "Two paths of improvement",
+        "fa": "دو مسیر بهبود"
+      },
+      "gist": {
+        "en": "Established customers reward improvements on familiar performance dimensions. Even major technical advances can sustain the existing market when they serve the same buyers and priorities.",
+        "fa": "مشتریان فعلی برای بهترشدن ویژگی‌هایی ارزش قائل‌اند که از قبل برایشان مهم بوده‌اند. حتی یک جهش فنی بزرگ می‌تواند در خدمت بازار موجود باشد اگر همچنان به همان خریداران و اولویت‌ها پاسخ دهد."
+      },
+      "more": {
+        "en": "A disruptive offering can start out worse on familiar metrics while offering a combination of simplicity, convenience or lower cost that appeals in another use case.",
+        "fa": "محصول برهم‌زننده ممکن است ابتدا در معیارهای رایج ضعیف‌تر باشد، اما برای کاری دیگر ترکیب جذابی از سادگی، راحتی یا هزینهٔ کمتر ارائه دهد."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Why leaders overlook entrants",
+        "fa": "چرا پیشتازان تازه‌واردها را دست‌کم می‌گیرند"
+      },
+      "gist": {
+        "en": "A company learns which performance measures and margins matter from the customers, suppliers and distribution channels it already serves.",
+        "fa": "شرکت از مشتریان، تأمین‌کنندگان و کانال‌های توزیع فعلی‌اش می‌آموزد چه معیارهای عملکردی و چه حاشیهٔ سودی اهمیت دارند."
+      },
+      "more": {
+        "en": "Funding follows projects with clear demand, healthy margins and credible internal sponsors. A nascent category often struggles to meet those criteria.",
+        "fa": "بودجه معمولاً به طرح‌هایی می‌رسد که تقاضایشان روشن است، حاشیهٔ سود خوبی دارند و از حمایت مدیران برخوردارند. یک دستهٔ نوپا به‌سختی این معیارها را برآورده می‌کند."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Operating at the edge",
+        "fa": "فعالیت در حاشیهٔ بازار"
+      },
+      "gist": {
+        "en": "Early applications are often unclear. Customer behavior in actual use gives teams clues that forecasts for an established category can miss.",
+        "fa": "کاربردهای اولیه اغلب مبهم‌اند. رفتار واقعی مشتری سرنخ‌هایی به تیم می‌دهد که ممکن است در پیش‌بینی‌های مبتنی بر دسته‌های جاافتاده دیده نشوند."
+      },
+      "more": {
+        "en": "A small independent unit can find opportunity in initial customers and orders that would barely register for the parent business.",
+        "fa": "واحد کوچک و مستقل می‌تواند در همان سفارش‌ها و مشتریان اولیه‌ای فرصتی ببیند که برای کسب‌وکار مادر تقریباً به چشم نمی‌آیند."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "Tracking the trajectory",
+        "fa": "ردگیری مسیر تحول"
+      },
+      "gist": {
+        "en": "The disk-drive cases show how an earlier trade-off such as lower capacity can become acceptable as a new form factor improves and reaches other segments.",
+        "fa": "نمونه‌های دیسک سخت نشان می‌دهند که با بهبود یک قالب تازه و ورود آن به بخش‌های دیگر، محدودیتی اولیه مثل ظرفیت کمتر می‌تواند پذیرفتنی شود."
+      },
+      "more": {
+        "en": "Early users can suggest a market where the product’s unusual strengths matter today. Expanding to established segments depends on reaching their minimum requirements.",
+        "fa": "کاربران اولیه بازاری را نشان می‌دهند که ویژگی‌های متمایز محصول همین امروز در آن ارزش دارد. ورود به بخش‌های جاافتاده به رسیدن به حداقل الزامات آن‌ها بستگی دارد."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "Sustaining innovation",
+        "fa": "نوآوری تداوم‌بخش"
+      },
+      "glabel": {
+        "en": "Sustaining innovation",
+        "fa": "نوآوری تداوم‌بخش"
+      },
+      "principle": {
+        "en": "Established customers reward improvements on familiar performance dimensions. Even major technical advances can sustain the existing market when they serve the same buyers and priorities.",
+        "fa": "مشتریان فعلی برای بهترشدن ویژگی‌هایی ارزش قائل‌اند که از قبل برایشان مهم بوده‌اند. حتی یک جهش فنی بزرگ می‌تواند در خدمت بازار موجود باشد اگر همچنان به همان خریداران و اولویت‌ها پاسخ دهد."
+      },
+      "tip": {
+        "en": "Classify a faster enterprise reporting engine by the buyers and outcomes it serves.",
+        "fa": "مشخص کنید موتور سریع‌تر گزارش‌گیری سازمانی به کدام خریداران خدمت می‌کند و چه نتیجه‌ای برایشان دارد."
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "A foothold for disruption",
+        "fa": "جای پای نوآوری برهم‌زننده"
+      },
+      "glabel": {
+        "en": "A foothold for…",
+        "fa": "جای پای نوآوری…"
+      },
+      "principle": {
+        "en": "A disruptive offering can start out worse on familiar metrics while offering a combination of simplicity, convenience or lower cost that appeals in another use case.",
+        "fa": "محصول برهم‌زننده ممکن است ابتدا در معیارهای رایج ضعیف‌تر باشد، اما برای کاری دیگر ترکیب جذابی از سادگی، راحتی یا هزینهٔ کمتر ارائه دهد."
+      },
+      "tip": {
+        "en": "Ask independent shops why a phone-based scanner works for inventory even when it misses features found on a warehouse scanner.",
+        "fa": "از فروشگاه‌های مستقل بپرسید چرا برای انبارگردانی از اسکنر موبایلی استفاده می‌کنند، با اینکه بعضی امکانات اسکنر انبار را ندارد."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Performance oversupply",
+        "fa": "عملکرد فراتر از نیاز"
+      },
+      "glabel": {
+        "en": "Performance oversupply",
+        "fa": "عملکرد فراتر از نیاز"
+      },
+      "principle": {
+        "en": "Technical performance can improve faster than customer requirements. As simpler products become good enough for more buyers, the basis of comparison can shift.",
+        "fa": "عملکرد فنی گاهی سریع‌تر از نیاز مشتریان بهتر می‌شود. وقتی محصولات ساده‌تر برای خریداران بیشتری کفایت کنند، معیار انتخاب هم ممکن است عوض شود."
+      },
+      "tip": {
+        "en": "Plot delivered scan accuracy and the minimum each customer segment actually requires.",
+        "fa": "دقت واقعی اسکن و حداقل دقت موردنیاز هر گروه از مشتریان را روی یک نمودار رسم کنید."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Value networks",
+        "fa": "شبکه‌های ارزش"
+      },
+      "glabel": {
+        "en": "Value networks",
+        "fa": "شبکه‌های ارزش"
+      },
+      "principle": {
+        "en": "A company learns which performance measures and margins matter from the customers, suppliers and distribution channels it already serves.",
+        "fa": "شرکت از مشتریان، تأمین‌کنندگان و کانال‌های توزیع فعلی‌اش می‌آموزد چه معیارهای عملکردی و چه حاشیهٔ سودی اهمیت دارند."
+      },
+      "tip": {
+        "en": "Compare what a reseller rewards with what a self-serve buyer values before pricing a lighter product.",
+        "fa": "پیش از قیمت‌گذاری نسخهٔ سبک‌تر، مقایسه کنید واسطه به چه چیزی بها می‌دهد و خریدار مستقیم چه می‌خواهد."
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Resource allocation",
+        "fa": "تخصیص منابع"
+      },
+      "glabel": {
+        "en": "Resource allocation",
+        "fa": "تخصیص منابع"
+      },
+      "principle": {
+        "en": "Funding follows projects with clear demand, healthy margins and credible internal sponsors. A nascent category often struggles to meet those criteria.",
+        "fa": "بودجه معمولاً به طرح‌هایی می‌رسد که تقاضایشان روشن است، حاشیهٔ سود خوبی دارند و از حمایت مدیران برخوردارند. یک دستهٔ نوپا به‌سختی این معیارها را برآورده می‌کند."
+      },
+      "tip": {
+        "en": "Review which proposals got funded last quarter and identify the assumptions that disadvantaged small markets.",
+        "fa": "طرح‌های تأییدشدهٔ فصل گذشته را مرور کنید و ببینید کدام فرض‌ها به زیان بازارهای کوچک تمام شده‌اند."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Growth expectations",
+        "fa": "انتظار رشد"
+      },
+      "glabel": {
+        "en": "Growth expectations",
+        "fa": "انتظار رشد"
+      },
+      "principle": {
+        "en": "A market big enough to transform a small entrant may contribute too little to a large company’s growth target. Size changes which opportunities look worthwhile.",
+        "fa": "بازاری که می‌تواند یک تازه‌وارد کوچک را متحول کند، شاید سهم ناچیزی در تحقق هدف رشد یک شرکت بزرگ داشته باشد. اندازهٔ شرکت روی جذابیت فرصت اثر می‌گذارد."
+      },
+      "tip": {
+        "en": "Calculate what a $1 million market means to a five-person team and to a division with a $100 million target.",
+        "fa": "حساب کنید یک بازار یک‌میلیون‌دلاری برای تیمی پنج‌نفره و برای واحدی با هدف صد میلیون دلار چه اهمیتی دارد."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Early markets emerge through use",
+        "fa": "بازارهای اولیه در عمل شکل می‌گیرند"
+      },
+      "glabel": {
+        "en": "Early markets emerge…",
+        "fa": "بازارهای اولیه در عمل…"
+      },
+      "principle": {
+        "en": "Early applications are often unclear. Customer behavior in actual use gives teams clues that forecasts for an established category can miss.",
+        "fa": "کاربردهای اولیه اغلب مبهم‌اند. رفتار واقعی مشتری سرنخ‌هایی به تیم می‌دهد که ممکن است در پیش‌بینی‌های مبتنی بر دسته‌های جاافتاده دیده نشوند."
+      },
+      "tip": {
+        "en": "Place ten prototypes with likely adopters and record the tasks they choose to perform.",
+        "fa": "ده نمونهٔ اولیه در اختیار مشتاقان احتمالی بگذارید و کارهایی را ثبت کنید که خودشان با محصول انجام می‌دهند."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Organizational autonomy",
+        "fa": "استقلال سازمانی"
+      },
+      "glabel": {
+        "en": "Organizational autonomy",
+        "fa": "استقلال سازمانی"
+      },
+      "principle": {
+        "en": "A small independent unit can find opportunity in initial customers and orders that would barely register for the parent business.",
+        "fa": "واحد کوچک و مستقل می‌تواند در همان سفارش‌ها و مشتریان اولیه‌ای فرصتی ببیند که برای کسب‌وکار مادر تقریباً به چشم نمی‌آیند."
+      },
+      "tip": {
+        "en": "Give the pilot its own spending authority and judge it on repeat orders from the target niche.",
+        "fa": "برای تیم آزمایشی اختیار هزینه‌کرد تعیین کنید و آن را با سفارش‌های تکراری بخش هدف بسنجید."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Discovery budget",
+        "fa": "بودجهٔ یادگیری"
+      },
+      "glabel": {
+        "en": "Discovery budget",
+        "fa": "بودجهٔ یادگیری"
+      },
+      "principle": {
+        "en": "Because early uses are uncertain, teams need resources for multiple attempts as they discover a workable market.",
+        "fa": "چون کاربردهای اولیه نامعلوم‌اند، تیم‌ها به بودجه‌ای برای چند دور آزمون نیاز دارند تا بازاری پیدا کنند که در عمل جواب بدهد."
+      },
+      "tip": {
+        "en": "Fund three short pilots and release the next tranche after each team reports what buyers actually did.",
+        "fa": "برای سه اجرای آزمایشی کوتاه بودجه بگذارید و بخش بعدی بودجه را پس از گزارش رفتار واقعی خریداران آزاد کنید."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Performance trajectories",
+        "fa": "مسیر تغییر عملکرد"
+      },
+      "glabel": {
+        "en": "Performance…",
+        "fa": "مسیر تغییر عملکرد"
+      },
+      "principle": {
+        "en": "The disk-drive cases show how an earlier trade-off such as lower capacity can become acceptable as a new form factor improves and reaches other segments.",
+        "fa": "نمونه‌های دیسک سخت نشان می‌دهند که با بهبود یک قالب تازه و ورود آن به بخش‌های دیگر، محدودیتی اولیه مثل ظرفیت کمتر می‌تواند پذیرفتنی شود."
+      },
+      "tip": {
+        "en": "Track quarterly improvements in capacity for a compact device and compare them with the demands of the next customer segment.",
+        "fa": "بهبود فصلی ظرفیت یک دستگاه کوچک را دنبال کنید و با نیاز بخش بعدی مشتریان بسنجید."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "Move with a reason",
+        "fa": "ورود به بخش بعدی با شواهد"
+      },
+      "glabel": {
+        "en": "Move with a reason",
+        "fa": "ورود به بخش بعدی با…"
+      },
+      "principle": {
+        "en": "Early users can suggest a market where the product’s unusual strengths matter today. Expanding to established segments depends on reaching their minimum requirements.",
+        "fa": "کاربران اولیه بازاری را نشان می‌دهند که ویژگی‌های متمایز محصول همین امروز در آن ارزش دارد. ورود به بخش‌های جاافتاده به رسیدن به حداقل الزامات آن‌ها بستگی دارد."
+      },
+      "tip": {
+        "en": "Choose a first market that buys for portability, then set the reliability threshold for entering the next one.",
+        "fa": "بازار اولیه‌ای انتخاب کنید که قابلیت حمل برایش مهم باشد و سپس آستانهٔ اطمینان‌پذیری ورود به بازار بعدی را تعیین کنید."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Protect the economics",
+        "fa": "حفظ منطق اقتصادی محصول"
+      },
+      "glabel": {
+        "en": "Protect the economics",
+        "fa": "حفظ منطق اقتصادی محصول"
+      },
+      "principle": {
+        "en": "The processes and margin requirements that work in the core business can undermine a small, low-cost model by raising its cost base.",
+        "fa": "فرایندها و الزامات حاشیهٔ سود کسب‌وکار اصلی می‌توانند با بالا بردن پایهٔ هزینه، مدل کوچک و کم‌هزینه را تضعیف کنند."
+      },
+      "tip": {
+        "en": "Calculate the pilot’s margins with its own sales and support costs before requiring the parent’s enterprise processes.",
+        "fa": "پیش از اعمال فرایندهای فروش سازمان مادر، حاشیهٔ سود طرح آزمایشی را با هزینه‌های فروش و پشتیبانی خودش حساب کنید."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Main idea",
+      "fa": "ایدهٔ اصلی"
+    },
+    "principle": {
+      "en": "Christensen uses cases including disk drives and excavators to show why well-managed incumbents overlook emerging markets, and how to give a disruptive business room to discover its customers.",
+      "fa": "کریستنسن با نمونه‌هایی از صنعت دیسک سخت و ماشین‌آلات حفاری توضیح می‌دهد چرا شرکت‌های جاافتاده و خوش‌مدیریت بازارهای نوپا را نادیده می‌گیرند و چگونه می‌توان به یک کسب‌وکار برهم‌زننده فرصت داد تا مشتریانش را پیدا کند."
+    },
+    "example": {
+      "en": "A portable scanner helps small shops even though warehouse teams need faster scans.",
+      "fa": "اسکنر همراه به فروشگاه‌های کوچک کمک می‌کند، درحالی‌که انبارهای بزرگ سرعت بیشتری می‌خواهند."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Explain the dilemma",
+        "fa": "توضیح معضل"
+      },
+      "body": {
+        "en": "Identify the two customer groups that make the same technology look promising or inadequate.",
+        "fa": "دو گروه مشتری را پیدا کنید که یک فناوری برای یکی امیدبخش و برای دیگری ناکافی است."
+      },
+      "example": {
+        "en": "A portable scanner helps small shops even though warehouse teams need faster scans.",
+        "fa": "اسکنر همراه به فروشگاه‌های کوچک کمک می‌کند، درحالی‌که انبارهای بزرگ سرعت بیشتری می‌خواهند."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Find the foothold",
+        "fa": "پیدا کردن بازار اولیه"
+      },
+      "body": {
+        "en": "Observe buyers or underserved users who would trade established performance for the entrant’s strengths.",
+        "fa": "خریداران یا کاربرانی را مشاهده کنید که حاضرند در برابر مزیت تازه‌وارد از بخشی از عملکرد رایج چشم‌پوشی کنند."
+      },
+      "example": {
+        "en": "Watch a shop owner use a phone to count returns between customer visits.",
+        "fa": "ببینید صاحب فروشگاه چطور بین مراجعهٔ مشتریان، مرجوعی‌ها را با گوشی می‌شمارد."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Measure the crossover",
+        "fa": "سنجش نقطهٔ تلاقی"
+      },
+      "body": {
+        "en": "Estimate the gap between an entrant’s improvement rate and the next segment’s threshold.",
+        "fa": "بسنجید با نرخ بهبود فعلی، تازه‌وارد چقدر تا حداقل نیاز بخش بعدی فاصله دارد."
+      },
+      "example": {
+        "en": "Model when phone scan accuracy could reach the threshold for small distribution centers.",
+        "fa": "برآورد کنید اسکن با گوشی چه زمانی به دقت موردنیاز مراکز توزیع کوچک می‌رسد."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Design the venture",
+        "fa": "طراحی واحد نوپا"
+      },
+      "body": {
+        "en": "Set the team’s decision rights, costs and learning goals around the initial opportunity.",
+        "fa": "اختیار تصمیم‌گیری، هزینه‌ها و اهداف یادگیری تیم را متناسب با فرصت اولیه تعیین کنید."
+      },
+      "example": {
+        "en": "Fund a separate team to test direct sales with shops and measure weekly repeat use.",
+        "fa": "به تیمی مستقل بودجه بدهید تا فروش مستقیم به فروشگاه‌ها را آزمایش کند و استفادهٔ تکراری هفتگی را بسنجد."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Review competing paths",
+        "fa": "بازبینی مسیرهای رقیب"
+      },
+      "body": {
+        "en": "Keep investing in the core where customers still pay for higher performance and use separate gates for the emerging model.",
+        "fa": "تا وقتی مشتریان کسب‌وکار اصلی برای عملکرد بالاتر پول می‌دهند، روی آن سرمایه‌گذاری کنید و برای مدل نوپا معیارهای جداگانه بگذارید."
+      },
+      "example": {
+        "en": "Fund warehouse accuracy improvements and expand the shop pilot once renewal and support costs meet targets.",
+        "fa": "برای افزایش دقت در انبار بودجه بگذارید و وقتی تمدید قرارداد و هزینهٔ پشتیبانی به هدف رسید، طرح فروشگاه‌ها را گسترش دهید."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://www.christenseninstitute.org/book/the-innovators-dilemma/",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Performance oversupply",
+        "fa": "عملکرد فراتر از نیاز"
+      },
+      "d": {
+        "en": "Plot delivered scan accuracy and the minimum each customer segment actually requires.",
+        "fa": "دقت واقعی اسکن و حداقل دقت موردنیاز هر گروه از مشتریان را روی یک نمودار رسم کنید."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Growth expectations",
+        "fa": "انتظار رشد"
+      },
+      "d": {
+        "en": "Calculate what a $1 million market means to a five-person team and to a division with a $100 million target.",
+        "fa": "حساب کنید یک بازار یک‌میلیون‌دلاری برای تیمی پنج‌نفره و برای واحدی با هدف صد میلیون دلار چه اهمیتی دارد."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Discovery budget",
+        "fa": "بودجهٔ یادگیری"
+      },
+      "d": {
+        "en": "Fund three short pilots and release the next tranche after each team reports what buyers actually did.",
+        "fa": "برای سه اجرای آزمایشی کوتاه بودجه بگذارید و بخش بعدی بودجه را پس از گزارش رفتار واقعی خریداران آزاد کنید."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Protect the economics",
+        "fa": "حفظ منطق اقتصادی محصول"
+      },
+      "d": {
+        "en": "Calculate the pilot’s margins with its own sales and support costs before requiring the parent’s enterprise processes.",
+        "fa": "پیش از اعمال فرایندهای فروش سازمان مادر، حاشیهٔ سود طرح آزمایشی را با هزینه‌های فروش و پشتیبانی خودش حساب کنید."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial guide to selected ideas. The applications and examples illustrate ways to use them.",
+    "fa": "این راهنما به ایده‌هایی منتخب از کتاب می‌پردازد. کاربردها و مثال‌ها راه‌هایی برای استفاده از آن‌ها نشان می‌دهند."
+  },
+  "flow": {
+    "en": [
+      "Two paths of improvement",
+      "Why leaders overlook entrants",
+      "Operating at the edge",
+      "Tracking the trajectory"
+    ],
+    "fa": [
+      "دو مسیر بهبود",
+      "چرا پیشتازان تازه‌واردها را دست‌کم می‌گیرند",
+      "فعالیت در حاشیهٔ بازار",
+      "ردگیری مسیر تحول"
+    ]
+  }
+});
+</script>
+</body>
+</html>

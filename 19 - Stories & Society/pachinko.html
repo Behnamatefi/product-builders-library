@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pachinko — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "pachinko",
+    "folder": "19 - Stories & Society",
+    "groupNum": 19,
+    "group": {
+      "en": "Stories & Society",
+      "fa": "داستان و جامعه"
+    },
+    "author": {
+      "en": "Min Jin Lee",
+      "fa": "مین جین لی"
+    },
+    "eyebrow_author": {
+      "en": "Min Jin Lee",
+      "fa": "مین جین لی"
+    },
+    "book": {
+      "en": "Pachinko",
+      "fa": "پاچینکو"
+    },
+    "hero_title": {
+      "en": "Pachinko",
+      "fa": "پاچینکو"
+    },
+    "dek": {
+      "en": "Starting in Japanese-occupied Korea, Min Jin Lee follows four generations of Sunja’s family through migration, war, work, and discrimination. The novel asks what belonging can mean when a family’s home and its place in society keep shifting.",
+      "fa": "مین جین لی از کرهٔ تحت اشغال ژاپن آغاز می‌کند و چهار نسل از خانوادهٔ سانجا را در مهاجرت، جنگ، کار و تبعیض دنبال می‌کند. رمان می‌پرسد تعلق چه معنایی دارد وقتی خانه و جایگاه اجتماعی خانواده مدام تغییر می‌کند."
+    },
+    "published": {
+      "en": "2017",
+      "fa": "۲۰۱۷"
+    },
+    "discussion": true,
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "Starting in Japanese-occupied Korea, Min Jin Lee follows four generations of Sunja’s family through migration, war, work, and discrimination. The novel asks what belonging can mean when a family’s home and its place in society keep shifting.",
+      "fa": "مین جین لی از کرهٔ تحت اشغال ژاپن آغاز می‌کند و چهار نسل از خانوادهٔ سانجا را در مهاجرت، جنگ، کار و تبعیض دنبال می‌کند. رمان می‌پرسد تعلق چه معنایی دارد وقتی خانه و جایگاه اجتماعی خانواده مدام تغییر می‌کند."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Follow the decision that takes Sunja from a Korean boardinghouse to a new household in Osaka.",
+      "fa": "تصمیمی را دنبال کنید که سانجا را از مسافرخانه‌ای در کره به خانه‌ای تازه در اوساکا می‌برد."
+    }
+  },
+  "tldr": [
+    {
+      "en": "Starting in Japanese-occupied Korea, Min Jin Lee follows four generations of Sunja’s family through migration, war, work, and discrimination. The novel asks what belonging can mean when a family’s home and its place in society keep shifting.",
+      "fa": "مین جین لی از کرهٔ تحت اشغال ژاپن آغاز می‌کند و چهار نسل از خانوادهٔ سانجا را در مهاجرت، جنگ، کار و تبعیض دنبال می‌کند. رمان می‌پرسد تعلق چه معنایی دارد وقتی خانه و جایگاه اجتماعی خانواده مدام تغییر می‌کند."
+    },
+    {
+      "en": "Sunja grows up in a boardinghouse near Busan. The labor that keeps guests fed and beds ready gives the novel a practical starting point for understanding the family’s resilience.",
+      "fa": "سانجا در مسافرخانه‌ای نزدیک بوسان بزرگ می‌شود. کارهایی که برای غذا و جای خواب مهمان‌ها لازم است، از همان ابتدا نشان می‌دهد خانواده چگونه روی پای خودش می‌ایستد."
+    },
+    {
+      "en": "The relationship between Sunja and Kyunghee grows through shared domestic work, child care, and practical help. Their cooperation sustains the family through periods of insecurity.",
+      "fa": "رابطهٔ سانجا و کیونگ‌هی با تقسیم کار خانه، رسیدگی به بچه‌ها و کمک‌های روزمره شکل می‌گیرد. همکاری‌شان خانواده را در دوره‌های بی‌ثباتی سرپا نگه می‌دارد."
+    },
+    {
+      "en": "Solomon’s education and professional ambitions initially seem to widen the family’s options. His experiences put the promise of individual mobility alongside the social force of ancestry.",
+      "fa": "تحصیلات و بلندپروازی شغلی سولومون در نگاه اول گزینه‌های خانواده را بیشتر می‌کند. تجربه‌اش نشان می‌دهد در کنار امکان پیشرفت فردی، تبار همچنان بر جایگاه آدم اثر دارد."
+    },
+    {
+      "en": "Colonial rule, war, and the postwar economy reach the family through moves, shortages, and changes of work. Large events become legible through decisions made at home.",
+      "fa": "استعمار، جنگ و اقتصاد پس از جنگ از راه جابه‌جایی، کمبود و تغییر شغل به زندگی خانواده راه پیدا می‌کنند. می‌شود اثر رویدادهای بزرگ را در تصمیم‌هایی دید که در خانه گرفته می‌شوند."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "Sunja’s early choices",
+        "fa": "انتخاب‌های نخست سانجا"
+      },
+      "gist": {
+        "en": "Sunja grows up in a boardinghouse near Busan. The labor that keeps guests fed and beds ready gives the novel a practical starting point for understanding the family’s resilience.",
+        "fa": "سانجا در مسافرخانه‌ای نزدیک بوسان بزرگ می‌شود. کارهایی که برای غذا و جای خواب مهمان‌ها لازم است، از همان ابتدا نشان می‌دهد خانواده چگونه روی پای خودش می‌ایستد."
+      },
+      "more": {
+        "en": "A wealthy fish broker can offer financial protection when Sunja discovers she is pregnant. His existing marriage makes the terms of that security matter to her.",
+        "fa": "وقتی سانجا می‌فهمد باردار است، یک تاجر ثروتمند ماهی می‌تواند امنیت مالی برایش فراهم کند. هانسو همسر دارد و برای سانجا مهم است که این امنیت را با پذیرفتن چه شرایطی به دست می‌آورد."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Keeping a household afloat",
+        "fa": "سرپا نگه‌داشتن خانه"
+      },
+      "gist": {
+        "en": "Sunja sells kimchi to help support the household. The work turns skills learned at home into earnings and makes the cost of feeding a family visible.",
+        "fa": "سانجا برای تأمین خرج خانه کیمچی می‌فروشد. مهارتی که در خانه یاد گرفته منبع درآمد می‌شود و هزینهٔ سیرکردن خانواده را به چشم می‌آورد."
+      },
+      "more": {
+        "en": "The relationship between Sunja and Kyunghee grows through shared domestic work, child care, and practical help. Their cooperation sustains the family through periods of insecurity.",
+        "fa": "رابطهٔ سانجا و کیونگ‌هی با تقسیم کار خانه، رسیدگی به بچه‌ها و کمک‌های روزمره شکل می‌گیرد. همکاری‌شان خانواده را در دوره‌های بی‌ثباتی سرپا نگه می‌دارد."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Growing up between identities",
+        "fa": "بزرگ‌شدن میان هویت‌ها"
+      },
+      "gist": {
+        "en": "Noa’s academic ambition gives him a path forward in a society where Korean origins can expose him to humiliation. His efforts show the personal strain of trying to be accepted on unequal terms.",
+        "fa": "درس‌خواندن برای نوآ راهی به آینده باز می‌کند، در جامعه‌ای که تبار کره‌ای‌اش می‌تواند مایهٔ تحقیر شود. تلاشش فشار پذیرفته‌شدن در شرایط نابرابر را نشان می‌دهد."
+      },
+      "more": {
+        "en": "Mozasu finds work and income in pachinko, an industry with a social stigma. The opportunity helps explain how excluded people can build livelihoods in a sector many others look down on.",
+        "fa": "موزاسو در صنعت پاچینکو کار می‌کند و درآمد به دست می‌آورد، صنعتی که وجههٔ اجتماعی خوبی ندارد. مسیرش نشان می‌دهد افراد طردشده چگونه می‌توانند در حرفه‌ای که دیگران به آن به دیدهٔ تحقیر نگاه می‌کنند، زندگی خود را بسازند."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "Reading the generations together",
+        "fa": "خواندن سرگذشت نسل‌ها در کنار هم"
+      },
+      "gist": {
+        "en": "Colonial rule, war, and the postwar economy reach the family through moves, shortages, and changes of work. Large events become legible through decisions made at home.",
+        "fa": "استعمار، جنگ و اقتصاد پس از جنگ از راه جابه‌جایی، کمبود و تغییر شغل به زندگی خانواده راه پیدا می‌کنند. می‌شود اثر رویدادهای بزرگ را در تصمیم‌هایی دید که در خانه گرفته می‌شوند."
+      },
+      "more": {
+        "en": "Pachinko gives the novel a real workplace and a possible image of constrained chance. Players make decisions within rules and odds they have very limited power to influence.",
+        "fa": "پاچینکو در رمان هم محل کار است و هم می‌شود آن را تصویری از بخت در چارچوب قواعد دانست. بازیکنان در شرایطی تصمیم می‌گیرند که اختیار کمی در تعیین قواعد و احتمال برد دارند."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "The boardinghouse",
+        "fa": "مسافرخانه"
+      },
+      "glabel": {
+        "en": "The boardinghouse",
+        "fa": "مسافرخانه"
+      },
+      "principle": {
+        "en": "Sunja grows up in a boardinghouse near Busan. The labor that keeps guests fed and beds ready gives the novel a practical starting point for understanding the family’s resilience.",
+        "fa": "سانجا در مسافرخانه‌ای نزدیک بوسان بزرگ می‌شود. کارهایی که برای غذا و جای خواب مهمان‌ها لازم است، از همان ابتدا نشان می‌دهد خانواده چگونه روی پای خودش می‌ایستد."
+      },
+      "example": {
+        "en": "List two tasks that keep the boardinghouse going. Who gets credit for doing them?",
+        "fa": "دو کار را نام ببرید که مسافرخانه را سرپا نگه می‌دارند. زحمت چه کسی به چشم می‌آید؟"
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "Hansu’s offer",
+        "fa": "پیشنهاد هانسو"
+      },
+      "glabel": {
+        "en": "Hansu’s offer",
+        "fa": "پیشنهاد هانسو"
+      },
+      "principle": {
+        "en": "A wealthy fish broker can offer financial protection when Sunja discovers she is pregnant. His existing marriage makes the terms of that security matter to her.",
+        "fa": "وقتی سانجا می‌فهمد باردار است، یک تاجر ثروتمند ماهی می‌تواند امنیت مالی برایش فراهم کند. هانسو همسر دارد و برای سانجا مهم است که این امنیت را با پذیرفتن چه شرایطی به دست می‌آورد."
+      },
+      "example": {
+        "en": "Put money, public standing, and independence on a page. Describe how accepting the offer could change each one for Sunja.",
+        "fa": "پول، جایگاه اجتماعی و استقلال را روی کاغذ بنویسید. بگویید پذیرش پیشنهاد چه تغییری در هر کدام برای سانجا ایجاد می‌کند."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Isak and the move to Osaka",
+        "fa": "ایساک و مهاجرت به اوساکا"
+      },
+      "glabel": {
+        "en": "Isak and the move to…",
+        "fa": "ایساک و مهاجرت به…"
+      },
+      "principle": {
+        "en": "Isak offers to marry Sunja, and the two leave Korea for Osaka. The move opens a route forward while placing Sunja in a city where Korean migrants face discrimination.",
+        "fa": "ایساک به سانجا پیشنهاد ازدواج می‌دهد و آن دو از کره به اوساکا می‌روند. مهاجرت راه تازه‌ای پیش روی سانجا می‌گذارد و او را به شهری می‌برد که مهاجران کره‌ای در آن با تبعیض روبه‌رو هستند."
+      },
+      "example": {
+        "en": "Name one source of security the move offers and one kind of support Sunja must rebuild in Osaka.",
+        "fa": "یک پشتوانه را که مهاجرت برای سانجا فراهم می‌کند و یک نوع حمایت را که باید در اوساکا از نو پیدا کند نام ببرید."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Selling kimchi",
+        "fa": "فروش کیمچی"
+      },
+      "glabel": {
+        "en": "Selling kimchi",
+        "fa": "فروش کیمچی"
+      },
+      "principle": {
+        "en": "Sunja sells kimchi to help support the household. The work turns skills learned at home into earnings and makes the cost of feeding a family visible.",
+        "fa": "سانجا برای تأمین خرج خانه کیمچی می‌فروشد. مهارتی که در خانه یاد گرفته منبع درآمد می‌شود و هزینهٔ سیرکردن خانواده را به چشم می‌آورد."
+      },
+      "example": {
+        "en": "Follow a batch of kimchi from ingredients to the customer. At which step could the family lose money?",
+        "fa": "یک نوبت آماده‌کردن کیمچی را از تهیهٔ مواد تا فروش دنبال کنید. خانواده در کدام مرحله ممکن است ضرر کند؟"
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Sunja and Kyunghee",
+        "fa": "سانجا و کیونگ‌هی"
+      },
+      "glabel": {
+        "en": "Sunja and Kyunghee",
+        "fa": "سانجا و کیونگ‌هی"
+      },
+      "principle": {
+        "en": "The relationship between Sunja and Kyunghee grows through shared domestic work, child care, and practical help. Their cooperation sustains the family through periods of insecurity.",
+        "fa": "رابطهٔ سانجا و کیونگ‌هی با تقسیم کار خانه، رسیدگی به بچه‌ها و کمک‌های روزمره شکل می‌گیرد. همکاری‌شان خانواده را در دوره‌های بی‌ثباتی سرپا نگه می‌دارد."
+      },
+      "example": {
+        "en": "Pick a scene in which one woman’s work makes another person’s choice possible.",
+        "fa": "صحنه‌ای پیدا کنید که کار یکی از زنان امکان تصمیم‌گیری را برای شخص دیگری فراهم می‌کند."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Faith and obligation",
+        "fa": "ایمان و مسئولیت"
+      },
+      "glabel": {
+        "en": "Faith and obligation",
+        "fa": "ایمان و مسئولیت"
+      },
+      "principle": {
+        "en": "Isak’s Christian faith shapes his offer to Sunja and his sense of duty. Care enters the family through concrete obligations whose consequences reach beyond his private beliefs.",
+        "fa": "ایمان مسیحی ایساک بر پیشنهادش به سانجا و برداشتش از وظیفه اثر می‌گذارد. او در عمل مسئولیت‌هایی می‌پذیرد که اثرشان از باور شخصی خودش فراتر می‌رود."
+      },
+      "example": {
+        "en": "Pick one obligation Isak takes on. Who benefits immediately, and who will have to carry part of it later?",
+        "fa": "یکی از مسئولیت‌هایی را که ایساک می‌پذیرد انتخاب کنید. همان موقع به سود چه کسی است و بعدها سهمی از آن بر دوش چه کسی می‌افتد؟"
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Noa and school",
+        "fa": "نوآ و مدرسه"
+      },
+      "glabel": {
+        "en": "Noa and school",
+        "fa": "نوآ و مدرسه"
+      },
+      "principle": {
+        "en": "Noa’s academic ambition gives him a path forward in a society where Korean origins can expose him to humiliation. His efforts show the personal strain of trying to be accepted on unequal terms.",
+        "fa": "درس‌خواندن برای نوآ راهی به آینده باز می‌کند، در جامعه‌ای که تبار کره‌ای‌اش می‌تواند مایهٔ تحقیر شود. تلاشش فشار پذیرفته‌شدن در شرایط نابرابر را نشان می‌دهد."
+      },
+      "example": {
+        "en": "Find a moment at school when Noa must decide how much about his background to reveal.",
+        "fa": "در مدرسه لحظه‌ای پیدا کنید که نوآ باید تصمیم بگیرد چه اندازه از پیشینه‌اش را آشکار کند."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Mozasu’s working life",
+        "fa": "زندگی کاری موزاسو"
+      },
+      "glabel": {
+        "en": "Mozasu’s working life",
+        "fa": "زندگی کاری موزاسو"
+      },
+      "principle": {
+        "en": "Mozasu finds work and income in pachinko, an industry with a social stigma. The opportunity helps explain how excluded people can build livelihoods in a sector many others look down on.",
+        "fa": "موزاسو در صنعت پاچینکو کار می‌کند و درآمد به دست می‌آورد، صنعتی که وجههٔ اجتماعی خوبی ندارد. مسیرش نشان می‌دهد افراد طردشده چگونه می‌توانند در حرفه‌ای که دیگران به آن به دیدهٔ تحقیر نگاه می‌کنند، زندگی خود را بسازند."
+      },
+      "example": {
+        "en": "Identify what the job offers Mozasu and how its reputation could affect his family in a different setting.",
+        "fa": "مشخص کنید این کار چه امکانی به موزاسو می‌دهد و اعتبار اجتماعی آن در موقعیتی دیگر چه اثری بر خانواده‌اش می‌گذارد."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Solomon’s credentials",
+        "fa": "مدارک و موقعیت سولومون"
+      },
+      "glabel": {
+        "en": "Solomon’s credentials",
+        "fa": "مدارک و موقعیت سولومون"
+      },
+      "principle": {
+        "en": "Solomon’s education and professional ambitions initially seem to widen the family’s options. His experiences put the promise of individual mobility alongside the social force of ancestry.",
+        "fa": "تحصیلات و بلندپروازی شغلی سولومون در نگاه اول گزینه‌های خانواده را بیشتر می‌کند. تجربه‌اش نشان می‌دهد در کنار امکان پیشرفت فردی، تبار همچنان بر جایگاه آدم اثر دارد."
+      },
+      "example": {
+        "en": "Write two accounts of Solomon’s prospects, one based on his résumé and one based on what a hiring gatekeeper could assume about him.",
+        "fa": "دو توصیف از آیندهٔ شغلی سولومون بنویسید. یکی را بر پایهٔ سوابقش و دیگری را بر پایهٔ پیش‌داوری احتمالی مسئول استخدام بنویسید."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "History enters through daily life",
+        "fa": "تاریخ در دل زندگی روزمره"
+      },
+      "glabel": {
+        "en": "History enters…",
+        "fa": "تاریخ در دل زندگی…"
+      },
+      "principle": {
+        "en": "Colonial rule, war, and the postwar economy reach the family through moves, shortages, and changes of work. Large events become legible through decisions made at home.",
+        "fa": "استعمار، جنگ و اقتصاد پس از جنگ از راه جابه‌جایی، کمبود و تغییر شغل به زندگی خانواده راه پیدا می‌کنند. می‌شود اثر رویدادهای بزرگ را در تصمیم‌هایی دید که در خانه گرفته می‌شوند."
+      },
+      "example": {
+        "en": "Pair one public event with a choice about food, housing, or work. What connects the two in the novel?",
+        "fa": "یکی از رویدادهای عمومی را کنار تصمیمی دربارهٔ غذا، خانه یا کار بگذارید. در رمان چه چیزی این دو را به هم وصل می‌کند؟"
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "Chance and the rules of the game",
+        "fa": "بخت و قواعد بازی"
+      },
+      "glabel": {
+        "en": "Chance and the rules…",
+        "fa": "بخت و قواعد بازی"
+      },
+      "principle": {
+        "en": "Pachinko gives the novel a real workplace and a possible image of constrained chance. Players make decisions within rules and odds they have very limited power to influence.",
+        "fa": "پاچینکو در رمان هم محل کار است و هم می‌شود آن را تصویری از بخت در چارچوب قواعد دانست. بازیکنان در شرایطی تصمیم می‌گیرند که اختیار کمی در تعیین قواعد و احتمال برد دارند."
+      },
+      "example": {
+        "en": "Pick a family decision and identify who sets the conditions, what the character controls, and what remains uncertain.",
+        "fa": "تصمیمی خانوادگی را انتخاب کنید و مشخص کنید چه کسی شرایط را تعیین می‌کند، شخصیت بر چه چیزی اختیار دارد و چه چیزی نامعلوم می‌ماند."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Belonging across places",
+        "fa": "تعلق به چند جا"
+      },
+      "glabel": {
+        "en": "Belonging across places",
+        "fa": "تعلق به چند جا"
+      },
+      "principle": {
+        "en": "Children and grandchildren grow up with connections to Korea and Japan that differ from Sunja’s. The generational structure makes belonging a question each character meets in new circumstances.",
+        "fa": "فرزندان و نوه‌ها با پیوندهایی به کره و ژاپن بزرگ می‌شوند که با پیوندهای سانجا فرق دارد. روایت چندنسلی باعث می‌شود هر شخصیت در شرایط تازه‌ای با پرسش تعلق روبه‌رو شود."
+      },
+      "example": {
+        "en": "Choose two generations and give each a different answer to where home is. Find a scene that supports each answer.",
+        "fa": "دو نسل را انتخاب کنید و از زبان هر کدام جواب متفاوتی به پرسش «خانه کجاست؟» بدهید. برای هر پاسخ صحنه‌ای پیدا کنید."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Reading lenses",
+      "fa": "زاویه‌های خواندن"
+    },
+    "principle": {
+      "en": "Starting in Japanese-occupied Korea, Min Jin Lee follows four generations of Sunja’s family through migration, war, work, and discrimination. The novel asks what belonging can mean when a family’s home and its place in society keep shifting.",
+      "fa": "مین جین لی از کرهٔ تحت اشغال ژاپن آغاز می‌کند و چهار نسل از خانوادهٔ سانجا را در مهاجرت، جنگ، کار و تبعیض دنبال می‌کند. رمان می‌پرسد تعلق چه معنایی دارد وقتی خانه و جایگاه اجتماعی خانواده مدام تغییر می‌کند."
+    },
+    "example": {
+      "en": "Write down the two offers Sunja receives and the most immediate consequence of each.",
+      "fa": "دو پیشنهادی را که سانجا دریافت می‌کند بنویسید و نزدیک‌ترین پیامد هر کدام را مشخص کنید."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Start with Sunja",
+        "fa": "از سانجا شروع کنید"
+      },
+      "body": {
+        "en": "Follow the decision that takes Sunja from a Korean boardinghouse to a new household in Osaka.",
+        "fa": "تصمیمی را دنبال کنید که سانجا را از مسافرخانه‌ای در کره به خانه‌ای تازه در اوساکا می‌برد."
+      },
+      "example": {
+        "en": "Write down the two offers Sunja receives and the most immediate consequence of each.",
+        "fa": "دو پیشنهادی را که سانجا دریافت می‌کند بنویسید و نزدیک‌ترین پیامد هر کدام را مشخص کنید."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Build the family timeline",
+        "fa": "خط زمانی خانواده را بسازید"
+      },
+      "body": {
+        "en": "Track place, work, and the people sharing a home as the story passes from one generation to the next.",
+        "fa": "با گذر داستان از نسلی به نسل دیگر، محل زندگی، کار و افرادی را که زیر یک سقف زندگی می‌کنند روی خط زمان ثبت کنید."
+      },
+      "example": {
+        "en": "Place Sunja’s kimchi sales and Mozasu’s work in pachinko on the same timeline.",
+        "fa": "فروش کیمچی به دست سانجا و کار موزاسو در پاچینکو را روی یک خط زمانی بگذارید."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Follow the care and money",
+        "fa": "مسیر پول و مراقبت را دنبال کنید"
+      },
+      "body": {
+        "en": "Treat the work of cooking, selling, and caring for children as part of the family’s history of survival.",
+        "fa": "آشپزی، فروش و مراقبت از کودکان را بخشی از سرگذشت تلاش خانواده برای دوام‌آوردن ببینید."
+      },
+      "example": {
+        "en": "Map which people contribute time and which contribute wages to the household during a difficult period.",
+        "fa": "مشخص کنید در دوره‌ای دشوار چه کسانی وقت می‌گذارند و چه کسانی بخشی از دستمزدشان را به خانه می‌آورند."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Compare barriers across generations",
+        "fa": "مانع‌ها را در نسل‌های مختلف بسنجید"
+      },
+      "body": {
+        "en": "Look at the promises of education and work in several generations and identify the social conditions attached to them.",
+        "fa": "ببینید تحصیل و کار در هر نسل چه امیدی ایجاد می‌کند و جامعه چه شرط‌هایی برای رسیدن به آن می‌گذارد."
+      },
+      "example": {
+        "en": "Compare a school scene involving Noa with a workplace scene involving Solomon. Identify the gatekeepers in each.",
+        "fa": "صحنه‌ای از مدرسهٔ نوآ را کنار صحنه‌ای از محیط کار سولومون بگذارید. در هر کدام چه کسانی راه را باز می‌کنند یا می‌بندند؟"
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Test the pachinko image",
+        "fa": "تصویر پاچینکو را محک بزنید"
+      },
+      "body": {
+        "en": "Use the game to think about chance and institutional rules, then look for where that reading leaves out care or deliberate action.",
+        "fa": "با تصویر بازی به بخت و قواعد نهادها فکر کنید. بعد ببینید این برداشت کجا مراقبت یا تصمیم آگاهانهٔ شخصیت‌ها را از قلم می‌اندازد."
+      },
+      "example": {
+        "en": "Explain one turning point through both the limits a character faces and the choices by family members that alter those limits.",
+        "fa": "یکی از نقاط عطف را توضیح دهید. هم از محدودیت‌های شخصیت بگویید و هم از انتخاب‌های اعضای خانواده که آن محدودیت‌ها را عوض می‌کنند."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://www.hachettebookgroup.com/titles/min-jin-lee/pachinko/9781455563937/",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Isak and the move to Osaka",
+        "fa": "ایساک و مهاجرت به اوساکا"
+      },
+      "d": {
+        "en": "Name one source of security the move offers and one kind of support Sunja must rebuild in Osaka.",
+        "fa": "یک پشتوانه را که مهاجرت برای سانجا فراهم می‌کند و یک نوع حمایت را که باید در اوساکا از نو پیدا کند نام ببرید."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Faith and obligation",
+        "fa": "ایمان و مسئولیت"
+      },
+      "d": {
+        "en": "Pick one obligation Isak takes on. Who benefits immediately, and who will have to carry part of it later?",
+        "fa": "یکی از مسئولیت‌هایی را که ایساک می‌پذیرد انتخاب کنید. همان موقع به سود چه کسی است و بعدها سهمی از آن بر دوش چه کسی می‌افتد؟"
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Solomon’s credentials",
+        "fa": "مدارک و موقعیت سولومون"
+      },
+      "d": {
+        "en": "Write two accounts of Solomon’s prospects, one based on his résumé and one based on what a hiring gatekeeper could assume about him.",
+        "fa": "دو توصیف از آیندهٔ شغلی سولومون بنویسید. یکی را بر پایهٔ سوابقش و دیگری را بر پایهٔ پیش‌داوری احتمالی مسئول استخدام بنویسید."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Belonging across places",
+        "fa": "تعلق به چند جا"
+      },
+      "d": {
+        "en": "Choose two generations and give each a different answer to where home is. Find a scene that supports each answer.",
+        "fa": "دو نسل را انتخاب کنید و از زبان هر کدام جواب متفاوتی به پرسش «خانه کجاست؟» بدهید. برای هر پاسخ صحنه‌ای پیدا کنید."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial reading guide. The themes and prompts offer ways to discuss the book.",
+    "fa": "این راهنمای خواندن، درون‌مایه‌ها و پرسش‌هایی برای گفت‌وگو دربارهٔ کتاب پیشنهاد می‌کند."
+  },
+  "flow": {
+    "en": [
+      "Sunja’s early choices",
+      "Keeping a household afloat",
+      "Growing up between identities",
+      "Reading the generations together"
+    ],
+    "fa": [
+      "انتخاب‌های نخست سانجا",
+      "سرپا نگه‌داشتن خانه",
+      "بزرگ‌شدن میان هویت‌ها",
+      "خواندن سرگذشت نسل‌ها در کنار هم"
+    ]
+  }
+});
+</script>
+</body>
+</html>

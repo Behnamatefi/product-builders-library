@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7 Powers — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "7-powers",
+    "folder": "03 - Strategy",
+    "groupNum": 3,
+    "group": {
+      "en": "Strategy",
+      "fa": "استراتژی"
+    },
+    "author": {
+      "en": "Hamilton Helmer",
+      "fa": "همیلتون هلمر"
+    },
+    "eyebrow_author": {
+      "en": "Hamilton Helmer",
+      "fa": "همیلتون هلمر"
+    },
+    "book": {
+      "en": "7 Powers",
+      "fa": "هفت قدرت"
+    },
+    "hero_title": {
+      "en": "7 Powers",
+      "fa": "هفت قدرت"
+    },
+    "dek": {
+      "en": "Helmer defines seven ways a business can sustain superior returns in a meaningful market and shows how the opportunity to build each power changes as the business matures.",
+      "fa": "هلمر هفت راه برای حفظ بازده بالاتر در یک بازار مهم معرفی می‌کند و نشان می‌دهد فرصت ساختن هر قدرت با بلوغ کسب‌وکار چطور تغییر می‌کند."
+    },
+    "published": {
+      "en": "2016",
+      "fa": "۲۰۱۶"
+    },
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "Helmer defines seven ways a business can sustain superior returns in a meaningful market and shows how the opportunity to build each power changes as the business matures.",
+      "fa": "هلمر هفت راه برای حفظ بازده بالاتر در یک بازار مهم معرفی می‌کند و نشان می‌دهد فرصت ساختن هر قدرت با بلوغ کسب‌وکار چطور تغییر می‌کند."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Identify the specific improvement in price, cost or customer value produced by your current position.",
+      "fa": "بهبود مشخصی را که جایگاهتان در قیمت، هزینه یا ارزش مشتری ایجاد می‌کند، روشن کنید."
+    }
+  },
+  "tldr": [
+    {
+      "en": "Helmer defines seven ways a business can sustain superior returns in a meaningful market and shows how the opportunity to build each power changes as the business matures.",
+      "fa": "هلمر هفت راه برای حفظ بازده بالاتر در یک بازار مهم معرفی می‌کند و نشان می‌دهد فرصت ساختن هر قدرت با بلوغ کسب‌وکار چطور تغییر می‌کند."
+    },
+    {
+      "en": "Power creates room for higher prices or lower costs relative to the relevant competitor. The economics must matter in a market large enough to pursue.",
+      "fa": "قدرت در مقایسه با رقیب مربوطه امکان قیمت بالاتر یا هزینهٔ کمتر می‌دهد. اثر اقتصادی باید در بازاری با اندازهٔ قابل‌توجه ارزش پیگیری داشته باشد."
+    },
+    {
+      "en": "More participants increase the value a participant receives. A challenger then has to attract people away from a better-connected network.",
+      "fa": "با افزایش مشارکت‌کنندگان، ارزشی که هر نفر دریافت می‌کند بیشتر می‌شود. در نتیجه رقیب باید کاربران را از شبکه‌ای جذب کند که ارتباطات بیشتری دارد."
+    },
+    {
+      "en": "Preferential access to a scarce, valuable resource can support better economics if rivals cannot obtain equivalent access on comparable terms.",
+      "fa": "دسترسی ممتاز به منبعی کمیاب و ارزشمند می‌تواند منطق اقتصادی بهتری بسازد، اگر رقبا نتوانند با شرایط مشابه به منبعی هم‌ارز دست پیدا کنند."
+    },
+    {
+      "en": "An interdependent set of routines can improve cost or quality. Competitors may need years of coordinated practice to reproduce the system behind the results.",
+      "fa": "مجموعه‌ای از رویه‌های به‌هم‌وابسته می‌تواند هزینه را کاهش دهد یا کیفیت را بالا ببرد. رقبا شاید برای بازسازی نظامی که نتیجه را می‌سازد به سال‌ها تمرین هماهنگ نیاز داشته باشند."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "The test for power",
+        "fa": "آزمون قدرت"
+      },
+      "gist": {
+        "en": "Power creates room for higher prices or lower costs relative to the relevant competitor. The economics must matter in a market large enough to pursue.",
+        "fa": "قدرت در مقایسه با رقیب مربوطه امکان قیمت بالاتر یا هزینهٔ کمتر می‌دهد. اثر اقتصادی باید در بازاری با اندازهٔ قابل‌توجه ارزش پیگیری داشته باشد."
+      },
+      "more": {
+        "en": "A barrier is the structural reason that a capable rival cannot readily eliminate the benefit by copying, competing it away or otherwise taking it.",
+        "fa": "مانع یعنی دلیل ساختاری‌ای که باعث می‌شود رقیبی توانمند نتواند به‌آسانی با تقلید، فشار رقابتی یا روش دیگری آن منفعت را از بین ببرد."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Power through adoption",
+        "fa": "قدرت حاصل از پذیرش محصول"
+      },
+      "gist": {
+        "en": "Unit costs fall as volume rises. A challenger may need to reach substantial scale before it can match the incumbent’s costs.",
+        "fa": "با افزایش حجم، هزینهٔ هر واحد کاهش می‌یابد. تازه‌وارد شاید مجبور شود ابتدا به حجم بالایی برسد تا هزینه‌اش با شرکت جاافتاده برابری کند."
+      },
+      "more": {
+        "en": "More participants increase the value a participant receives. A challenger then has to attract people away from a better-connected network.",
+        "fa": "با افزایش مشارکت‌کنندگان، ارزشی که هر نفر دریافت می‌کند بیشتر می‌شود. در نتیجه رقیب باید کاربران را از شبکه‌ای جذب کند که ارتباطات بیشتری دارد."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Power through a distinct position",
+        "fa": "قدرت حاصل از جایگاه متمایز"
+      },
+      "gist": {
+        "en": "An entrant uses a superior model that an incumbent could technically copy. Adoption would damage an asset, revenue stream or relationship central to the incumbent.",
+        "fa": "تازه‌وارد مدل برتری به کار می‌گیرد که شرکت جاافتاده از نظر فنی می‌تواند از آن تقلید کند. پذیرش مدل به دارایی، منبع درآمد یا رابطه‌ای مهم برای شرکت جاافتاده آسیب می‌زند."
+      },
+      "more": {
+        "en": "A trusted name can earn a premium through associations or reduced uncertainty. These advantages usually depend on experience accumulated over time.",
+        "fa": "نامی قابل‌اعتماد می‌تواند به‌خاطر تداعی‌های مثبت یا کاهش تردید خریدار قیمت بالاتری بگیرد. این مزیت‌ها معمولاً از تجربه‌ای می‌آیند که به‌مرور انباشته شده است."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "Building power over time",
+        "fa": "ساختن قدرت در طول زمان"
+      },
+      "gist": {
+        "en": "An interdependent set of routines can improve cost or quality. Competitors may need years of coordinated practice to reproduce the system behind the results.",
+        "fa": "مجموعه‌ای از رویه‌های به‌هم‌وابسته می‌تواند هزینه را کاهش دهد یا کیفیت را بالا ببرد. رقبا شاید برای بازسازی نظامی که نتیجه را می‌سازد به سال‌ها تمرین هماهنگ نیاز داشته باشند."
+      },
+      "more": {
+        "en": "Helmer puts invention at the start of the progression because a novel offering or model creates the opening in which the firm may eventually gain power.",
+        "fa": "هلمر ابداع را آغاز مسیر می‌داند، چون عرضه یا مدل تازه فرصتی ایجاد می‌کند که شرکت می‌تواند در ادامه از آن قدرت بسازد."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "Economic benefit",
+        "fa": "منفعت اقتصادی"
+      },
+      "glabel": {
+        "en": "Economic benefit",
+        "fa": "منفعت اقتصادی"
+      },
+      "principle": {
+        "en": "Power creates room for higher prices or lower costs relative to the relevant competitor. The economics must matter in a market large enough to pursue.",
+        "fa": "قدرت در مقایسه با رقیب مربوطه امکان قیمت بالاتر یا هزینهٔ کمتر می‌دهد. اثر اقتصادی باید در بازاری با اندازهٔ قابل‌توجه ارزش پیگیری داشته باشد."
+      },
+      "tip": {
+        "en": "Estimate savings per transaction and total annual savings for your proposed advantage.",
+        "fa": "صرفه‌جویی هر تراکنش و مجموع صرفه‌جویی سالانهٔ مزیت پیشنهادی را برآورد کنید."
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "Barrier to imitation",
+        "fa": "مانع تقلید"
+      },
+      "glabel": {
+        "en": "Barrier to imitation",
+        "fa": "مانع تقلید"
+      },
+      "principle": {
+        "en": "A barrier is the structural reason that a capable rival cannot readily eliminate the benefit by copying, competing it away or otherwise taking it.",
+        "fa": "مانع یعنی دلیل ساختاری‌ای که باعث می‌شود رقیبی توانمند نتواند به‌آسانی با تقلید، فشار رقابتی یا روش دیگری آن منفعت را از بین ببرد."
+      },
+      "tip": {
+        "en": "Name a well-funded rival and list the time or losses it would incur to match the benefit.",
+        "fa": "یک رقیب برخوردار از منابع مالی انتخاب کنید و زمان یا زیان لازم برای رسیدن به همان منفعت را برآورد کنید."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Relevant rival",
+        "fa": "رقیب مربوطه"
+      },
+      "glabel": {
+        "en": "Relevant rival",
+        "fa": "رقیب مربوطه"
+      },
+      "principle": {
+        "en": "A single company can face distinct rivals and substitutes. An advantage against one may disappear when you compare it to another.",
+        "fa": "یک شرکت ممکن است با رقبای مستقیم و جایگزین‌های متفاوتی روبه‌رو باشد. مزیت در برابر یکی ممکن است در مقایسه با دیگری از بین برود."
+      },
+      "tip": {
+        "en": "Compare your bookkeeping app separately against spreadsheets and cloud accounting suites.",
+        "fa": "اپ حسابداری خود را جداگانه با صفحه‌گسترده‌ها و مجموعه‌ابزارهای حسابداری ابری مقایسه کنید."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Scale economies",
+        "fa": "صرفه‌های ناشی از مقیاس"
+      },
+      "glabel": {
+        "en": "Scale economies",
+        "fa": "صرفه‌های ناشی از مقیاس"
+      },
+      "principle": {
+        "en": "Unit costs fall as volume rises. A challenger may need to reach substantial scale before it can match the incumbent’s costs.",
+        "fa": "با افزایش حجم، هزینهٔ هر واحد کاهش می‌یابد. تازه‌وارد شاید مجبور شود ابتدا به حجم بالایی برسد تا هزینه‌اش با شرکت جاافتاده برابری کند."
+      },
+      "tip": {
+        "en": "Model the cost per shipment at one, five and twenty thousand weekly orders.",
+        "fa": "هزینهٔ هر ارسال را برای هزار، پنج هزار و بیست هزار سفارش هفتگی محاسبه کنید."
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Network economies",
+        "fa": "صرفه‌های شبکه‌ای"
+      },
+      "glabel": {
+        "en": "Network economies",
+        "fa": "صرفه‌های شبکه‌ای"
+      },
+      "principle": {
+        "en": "More participants increase the value a participant receives. A challenger then has to attract people away from a better-connected network.",
+        "fa": "با افزایش مشارکت‌کنندگان، ارزشی که هر نفر دریافت می‌کند بیشتر می‌شود. در نتیجه رقیب باید کاربران را از شبکه‌ای جذب کند که ارتباطات بیشتری دارد."
+      },
+      "tip": {
+        "en": "Measure whether adding active tutors in one city increases student match rates there.",
+        "fa": "بسنجید آیا افزایش استادهای فعال در یک شهر، احتمال پیداکردن استاد مناسب را برای دانش‌آموزان همان شهر بالا می‌برد."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Switching costs",
+        "fa": "هزینه‌های جابه‌جایی"
+      },
+      "glabel": {
+        "en": "Switching costs",
+        "fa": "هزینه‌های جابه‌جایی"
+      },
+      "principle": {
+        "en": "Customers who switch may need to migrate data, retrain staff or rebuild workflows. Those costs favor the installed provider during renewal.",
+        "fa": "مشتری هنگام تغییر محصول ممکن است مجبور شود داده‌ها را منتقل کند، کارکنان را دوباره آموزش دهد یا روال کارش را بازسازی کند. این هزینه‌ها موقع تمدید به نفع ارائه‌دهندهٔ فعلی‌اند."
+      },
+      "tip": {
+        "en": "Record the labor, downtime and checks an accounting team would face during a migration.",
+        "fa": "زمان کار، وقفه و کنترل‌های لازم برای مهاجرت یک تیم حسابداری را ثبت کنید."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Counter-positioning",
+        "fa": "جایگاه‌گیری در برابر مدل جاافتاده"
+      },
+      "glabel": {
+        "en": "Counter-positioning",
+        "fa": "جایگاه‌گیری در برابر…"
+      },
+      "principle": {
+        "en": "An entrant uses a superior model that an incumbent could technically copy. Adoption would damage an asset, revenue stream or relationship central to the incumbent.",
+        "fa": "تازه‌وارد مدل برتری به کار می‌گیرد که شرکت جاافتاده از نظر فنی می‌تواند از آن تقلید کند. پذیرش مدل به دارایی، منبع درآمد یا رابطه‌ای مهم برای شرکت جاافتاده آسیب می‌زند."
+      },
+      "tip": {
+        "en": "Test whether a subscription would jeopardize a rival’s dealer commissions and quantify the exposure.",
+        "fa": "بررسی کنید آیا مدل اشتراکی کمیسیون نمایندگان رقیب را به خطر می‌اندازد و بزرگی اثر را تخمین بزنید."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Branding",
+        "fa": "قدرت برند"
+      },
+      "glabel": {
+        "en": "Branding",
+        "fa": "قدرت برند"
+      },
+      "principle": {
+        "en": "A trusted name can earn a premium through associations or reduced uncertainty. These advantages usually depend on experience accumulated over time.",
+        "fa": "نامی قابل‌اعتماد می‌تواند به‌خاطر تداعی‌های مثبت یا کاهش تردید خریدار قیمت بالاتری بگیرد. این مزیت‌ها معمولاً از تجربه‌ای می‌آیند که به‌مرور انباشته شده است."
+      },
+      "tip": {
+        "en": "Run a blinded product comparison and compare willingness to pay with the labeled results.",
+        "fa": "مقایسه‌ای بدون نام برند اجرا کنید و تمایل به پرداخت را با نتایج آزمون دارای برچسب برند بسنجید."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Cornered resource",
+        "fa": "منبع در اختیار انحصاری"
+      },
+      "glabel": {
+        "en": "Cornered resource",
+        "fa": "منبع در اختیار انحصاری"
+      },
+      "principle": {
+        "en": "Preferential access to a scarce, valuable resource can support better economics if rivals cannot obtain equivalent access on comparable terms.",
+        "fa": "دسترسی ممتاز به منبعی کمیاب و ارزشمند می‌تواند منطق اقتصادی بهتری بسازد، اگر رقبا نتوانند با شرایط مشابه به منبعی هم‌ارز دست پیدا کنند."
+      },
+      "tip": {
+        "en": "Read a licensing agreement for exclusivity, term and substitutes before treating it as a durable advantage.",
+        "fa": "پیش از اینکه مجوزی را مزیت پایدار بدانید، شرط انحصار، مدت قرارداد و جایگزین‌های آن را بررسی کنید."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Process power",
+        "fa": "قدرت فرایند"
+      },
+      "glabel": {
+        "en": "Process power",
+        "fa": "قدرت فرایند"
+      },
+      "principle": {
+        "en": "An interdependent set of routines can improve cost or quality. Competitors may need years of coordinated practice to reproduce the system behind the results.",
+        "fa": "مجموعه‌ای از رویه‌های به‌هم‌وابسته می‌تواند هزینه را کاهش دهد یا کیفیت را بالا ببرد. رقبا شاید برای بازسازی نظامی که نتیجه را می‌سازد به سال‌ها تمرین هماهنگ نیاز داشته باشند."
+      },
+      "tip": {
+        "en": "Trace a factory’s low defect rate back through tooling, operator training and feedback.",
+        "fa": "برای فهمیدن علت نرخ پایین عیب، ابزار تولید، آموزش اپراتورها و شیوهٔ بازخورد کارخانه را بررسی کنید."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "Invention comes first",
+        "fa": "آغاز با ابداع"
+      },
+      "glabel": {
+        "en": "Invention comes first",
+        "fa": "آغاز با ابداع"
+      },
+      "principle": {
+        "en": "Helmer puts invention at the start of the progression because a novel offering or model creates the opening in which the firm may eventually gain power.",
+        "fa": "هلمر ابداع را آغاز مسیر می‌داند، چون عرضه یا مدل تازه فرصتی ایجاد می‌کند که شرکت می‌تواند در ادامه از آن قدرت بسازد."
+      },
+      "tip": {
+        "en": "List the customer behavior your redesigned offer might unlock and the power that behavior could support.",
+        "fa": "رفتار تازه‌ای را که پیشنهاد جدیدتان ممکن است ایجاد کند بنویسید و مشخص کنید آن رفتار به ساخت کدام قدرت کمک می‌کند."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Power progression",
+        "fa": "مراحل شکل‌گیری قدرت"
+      },
+      "glabel": {
+        "en": "Power progression",
+        "fa": "مراحل شکل‌گیری قدرت"
+      },
+      "principle": {
+        "en": "Origination, takeoff and stability create different opportunities. Rapid adoption can establish scale and network effects, while brand and process advantages take longer to mature.",
+        "fa": "آغاز، جهش رشد و ثبات فرصت‌های متفاوتی دارند. پذیرش سریع می‌تواند مقیاس و اثر شبکه‌ای بسازد و مزیت‌های برند و فرایند معمولاً دیرتر بالغ می‌شوند."
+      },
+      "tip": {
+        "en": "Place evidence for each power on the market timeline and mark the next observable milestone.",
+        "fa": "شواهد هر قدرت را روی خط زمانی بازار بگذارید و مرحلهٔ بعدی قابل‌مشاهده را علامت بزنید."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Main idea",
+      "fa": "ایدهٔ اصلی"
+    },
+    "principle": {
+      "en": "Helmer defines seven ways a business can sustain superior returns in a meaningful market and shows how the opportunity to build each power changes as the business matures.",
+      "fa": "هلمر هفت راه برای حفظ بازده بالاتر در یک بازار مهم معرفی می‌کند و نشان می‌دهد فرصت ساختن هر قدرت با بلوغ کسب‌وکار چطور تغییر می‌کند."
+    },
+    "example": {
+      "en": "A delivery network lowers average cost per parcel as route density grows.",
+      "fa": "هزینهٔ متوسط هر بسته با بیشترشدن تعداد توقف‌ها در مسیر تحویل کاهش می‌یابد."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "State the benefit",
+        "fa": "بیان منفعت"
+      },
+      "body": {
+        "en": "Identify the specific improvement in price, cost or customer value produced by your current position.",
+        "fa": "بهبود مشخصی را که جایگاهتان در قیمت، هزینه یا ارزش مشتری ایجاد می‌کند، روشن کنید."
+      },
+      "example": {
+        "en": "A delivery network lowers average cost per parcel as route density grows.",
+        "fa": "هزینهٔ متوسط هر بسته با بیشترشدن تعداد توقف‌ها در مسیر تحویل کاهش می‌یابد."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Name the barrier",
+        "fa": "نام‌بردن از مانع"
+      },
+      "body": {
+        "en": "Explain what a capable competitor would have to spend, risk or wait for to duplicate the economics.",
+        "fa": "توضیح دهید رقیب توانمند برای رسیدن به همین وضعیت اقتصادی باید چقدر هزینه کند، چه ریسکی بپذیرد یا چقدر منتظر بماند."
+      },
+      "example": {
+        "en": "A rival needs enough merchants in each district before its routes become economical.",
+        "fa": "رقیب باید در هر منطقه تعداد کافی فروشنده جذب کند تا مسیرهایش صرفه داشته باشند."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Compare powers",
+        "fa": "مقایسهٔ قدرت‌ها"
+      },
+      "body": {
+        "en": "Compare the mechanisms using the same product and competitor. Test the metric that distinguishes the explanations.",
+        "fa": "سازوکارها را برای محصول و رقیبی یکسان مقایسه کنید. معیاری را بسنجید که توضیح‌ها را از هم متمایز می‌کند."
+      },
+      "example": {
+        "en": "Check whether order density lowers costs or merchant count raises buyer value as a separate effect.",
+        "fa": "بررسی کنید آیا تراکم سفارش هزینه را پایین می‌آورد یا تعداد فروشندگان جداگانه ارزش بیشتری برای خریدار ایجاد می‌کند."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Choose an investment",
+        "fa": "انتخاب سرمایه‌گذاری"
+      },
+      "body": {
+        "en": "Prioritize a move that increases the economic benefit and raises the difficulty of matching it in the current stage.",
+        "fa": "در مرحلهٔ کنونی، اقدامی را در اولویت بگذارید که هم منفعت اقتصادی را بیشتر و هم رسیدن رقبا به آن را سخت‌تر کند."
+      },
+      "example": {
+        "en": "Concentrate new merchant recruitment in adjacent districts and track changes in cost per stop.",
+        "fa": "جذب فروشندگان تازه را در مناطق مجاور متمرکز کنید و هزینهٔ هر توقف را زیر نظر بگیرید."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Stress-test durability",
+        "fa": "آزمون دوام"
+      },
+      "body": {
+        "en": "Simulate a substitute entering, a rival raising capital or a supplier changing terms. Recheck the barrier under each scenario.",
+        "fa": "ورود یک جایگزین، جذب سرمایه توسط رقیب یا تغییر شرایط تأمین‌کننده را شبیه‌سازی کنید. در هر حالت دوباره مانع را بسنجید."
+      },
+      "example": {
+        "en": "Recalculate the parcel cost gap if a rival leases dedicated depots or delivery shifts to neighborhood pickup.",
+        "fa": "اگر رقیب مراکز توزیع اختصاصی اجاره کند یا تحویل به دریافت از نقاط محلی تغییر کند، اختلاف هزینهٔ هر بسته را دوباره حساب کنید."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://www.echopointbooks.com/products/7-powers-audiobook",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Relevant rival",
+        "fa": "رقیب مربوطه"
+      },
+      "d": {
+        "en": "Compare your bookkeeping app separately against spreadsheets and cloud accounting suites.",
+        "fa": "اپ حسابداری خود را جداگانه با صفحه‌گسترده‌ها و مجموعه‌ابزارهای حسابداری ابری مقایسه کنید."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Switching costs",
+        "fa": "هزینه‌های جابه‌جایی"
+      },
+      "d": {
+        "en": "Record the labor, downtime and checks an accounting team would face during a migration.",
+        "fa": "زمان کار، وقفه و کنترل‌های لازم برای مهاجرت یک تیم حسابداری را ثبت کنید."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Cornered resource",
+        "fa": "منبع در اختیار انحصاری"
+      },
+      "d": {
+        "en": "Read a licensing agreement for exclusivity, term and substitutes before treating it as a durable advantage.",
+        "fa": "پیش از اینکه مجوزی را مزیت پایدار بدانید، شرط انحصار، مدت قرارداد و جایگزین‌های آن را بررسی کنید."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Power progression",
+        "fa": "مراحل شکل‌گیری قدرت"
+      },
+      "d": {
+        "en": "Place evidence for each power on the market timeline and mark the next observable milestone.",
+        "fa": "شواهد هر قدرت را روی خط زمانی بازار بگذارید و مرحلهٔ بعدی قابل‌مشاهده را علامت بزنید."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial guide to selected ideas. The applications and examples illustrate ways to use them.",
+    "fa": "این راهنما به ایده‌هایی منتخب از کتاب می‌پردازد. کاربردها و مثال‌ها راه‌هایی برای استفاده از آن‌ها نشان می‌دهند."
+  },
+  "flow": {
+    "en": [
+      "The test for power",
+      "Power through adoption",
+      "Power through a distinct position",
+      "Building power over time"
+    ],
+    "fa": [
+      "آزمون قدرت",
+      "قدرت حاصل از پذیرش محصول",
+      "قدرت حاصل از جایگاه متمایز",
+      "ساختن قدرت در طول زمان"
+    ]
+  }
+});
+</script>
+</body>
+</html>

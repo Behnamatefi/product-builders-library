@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thinking in Systems — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "thinking-in-systems",
+    "folder": "03 - Strategy",
+    "groupNum": 3,
+    "group": {
+      "en": "Strategy",
+      "fa": "استراتژی"
+    },
+    "author": {
+      "en": "Donella H. Meadows",
+      "fa": "دونلا اچ. مدوز"
+    },
+    "eyebrow_author": {
+      "en": "Donella H. Meadows",
+      "fa": "دونلا اچ. مدوز"
+    },
+    "book": {
+      "en": "Thinking in Systems",
+      "fa": "تفکر سیستمی"
+    },
+    "hero_title": {
+      "en": "Thinking in Systems",
+      "fa": "تفکر سیستمی"
+    },
+    "dek": {
+      "en": "Meadows shows how stocks, flows, feedback, and delays produce recurring behavior, and how changes to information, rules, or goals can change what a system does.",
+      "fa": "مدوز نشان می‌دهد چطور انباشت‌ها، جریان‌ها، بازخوردها و تأخیرها رفتارهای تکرارشونده می‌سازند و تغییر اطلاعات، قواعد یا اهداف چگونه می‌تواند رفتار سیستم را عوض کند."
+    },
+    "published": {
+      "en": "2008",
+      "fa": "۲۰۰۸"
+    },
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "Meadows shows how stocks, flows, feedback, and delays produce recurring behavior, and how changes to information, rules, or goals can change what a system does.",
+      "fa": "مدوز نشان می‌دهد چطور انباشت‌ها، جریان‌ها، بازخوردها و تأخیرها رفتارهای تکرارشونده می‌سازند و تغییر اطلاعات، قواعد یا اهداف چگونه می‌تواند رفتار سیستم را عوض کند."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Name a stock and identify the rates adding to and draining it.",
+      "fa": "یک انباشت را نام ببرید و نرخ ورود و خروجش را مشخص کنید."
+    }
+  },
+  "tldr": [
+    {
+      "en": "Meadows shows how stocks, flows, feedback, and delays produce recurring behavior, and how changes to information, rules, or goals can change what a system does.",
+      "fa": "مدوز نشان می‌دهد چطور انباشت‌ها، جریان‌ها، بازخوردها و تأخیرها رفتارهای تکرارشونده می‌سازند و تغییر اطلاعات، قواعد یا اهداف چگونه می‌تواند رفتار سیستم را عوض کند."
+    },
+    {
+      "en": "Meadows defines a system through its elements, their connections, and the function they produce together. Repeated behavior offers a way to infer its function.",
+      "fa": "مدوز سیستم را با اجزا، ارتباط میان آن‌ها و کارکردی تعریف می‌کند که از کنار هم قرارگرفتنشان شکل می‌گیرد. رفتار تکرارشونده می‌تواند نشانه‌ای از کارکرد واقعی سیستم باشد."
+    },
+    {
+      "en": "A reinforcing loop feeds the consequences of a change back into the same direction. It can amplify a decline as readily as growth.",
+      "fa": "حلقه تقویت‌کننده پیامد یک تغییر را به همان جهت برمی‌گرداند و آن را تشدید می‌کند. هم رشد و هم افت می‌توانند با این سازوکار سرعت بگیرند."
+    },
+    {
+      "en": "If targets slide toward recent bad results, weaker performance can become the new norm. That lower expectation then makes it easier for performance to slip again.",
+      "fa": "اگر هدف‌ها هر بار به نتیجه ضعیف اخیر نزدیک شوند، عملکرد پایین‌تر عادی می‌شود. افت سطح انتظار می‌تواند زمینه افت بعدی را فراهم کند."
+    },
+    {
+      "en": "Giving people missing information at the time and place where they act can change the feedback loop. A report has influence when it reaches someone able to respond.",
+      "fa": "رساندن اطلاعات گمشده به فرد مناسب در لحظه اقدام می‌تواند حلقه بازخورد را تغییر دهد. گزارش زمانی اثر دارد که به دست کسی برسد که بتواند واکنش نشان دهد."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "See the structure",
+        "fa": "ساختار را ببینید"
+      },
+      "gist": {
+        "en": "Meadows defines a system through its elements, their connections, and the function they produce together. Repeated behavior offers a way to infer its function.",
+        "fa": "مدوز سیستم را با اجزا، ارتباط میان آن‌ها و کارکردی تعریف می‌کند که از کنار هم قرارگرفتنشان شکل می‌گیرد. رفتار تکرارشونده می‌تواند نشانه‌ای از کارکرد واقعی سیستم باشد."
+      },
+      "more": {
+        "en": "A stock is an accumulation that persists over time, such as inventory or unresolved work. It carries the history of what flowed in and out.",
+        "fa": "انباشت مقداری است که در طول زمان باقی می‌ماند، مثل موجودی کالا یا کارهای حل‌نشده. مقدار امروز آن حاصل ورود و خروج‌های گذشته است."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Follow feedback",
+        "fa": "بازخوردها را دنبال کنید"
+      },
+      "gist": {
+        "en": "A balancing loop acts against a gap between the current state and a desired state. The rate or strength of its response affects how it approaches the target.",
+        "fa": "حلقه متعادل‌کننده فاصله وضعیت فعلی تا وضعیت مطلوب را کم می‌کند. سرعت و شدت واکنش تعیین می‌کند سیستم چطور به هدف نزدیک شود."
+      },
+      "more": {
+        "en": "A reinforcing loop feeds the consequences of a change back into the same direction. It can amplify a decline as readily as growth.",
+        "fa": "حلقه تقویت‌کننده پیامد یک تغییر را به همان جهت برمی‌گرداند و آن را تشدید می‌کند. هم رشد و هم افت می‌توانند با این سازوکار سرعت بگیرند."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Recognize recurring traps",
+        "fa": "دام‌های تکرارشونده را بشناسید"
+      },
+      "gist": {
+        "en": "Each participant acts on a partial view of the larger system. Actions that make sense from one position can combine into poor system-wide results.",
+        "fa": "هرکس تنها بخشی از سیستم را می‌بیند و با همان اطلاعات عمل می‌کند. اقدام‌های منطقی از نگاه فرد ممکن است در کنار هم نتیجه نامطلوبی برای کل سیستم بسازند."
+      },
+      "more": {
+        "en": "A quick remedy can reduce visible symptoms, easing pressure to address the underlying problem. Over time, reliance on the remedy may grow.",
+        "fa": "راه‌حل سریع ممکن است نشانه‌های قابل‌مشاهده را کم کند و فشار برای رسیدگی به ریشه مسئله را پایین بیاورد. به‌مرور وابستگی به همان راه‌حل می‌تواند بیشتر شود."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "Choose a point of intervention",
+        "fa": "نقطه مداخله را انتخاب کنید"
+      },
+      "gist": {
+        "en": "Giving people missing information at the time and place where they act can change the feedback loop. A report has influence when it reaches someone able to respond.",
+        "fa": "رساندن اطلاعات گمشده به فرد مناسب در لحظه اقدام می‌تواند حلقه بازخورد را تغییر دهد. گزارش زمانی اثر دارد که به دست کسی برسد که بتواند واکنش نشان دهد."
+      },
+      "more": {
+        "en": "Rules determine what actions are rewarded or allowed. Changing them can redirect many decisions through the same structural lever.",
+        "fa": "قواعد تعیین می‌کنند چه اقدام‌هایی مجازند یا پاداش می‌گیرند. تغییر یک قاعده می‌تواند جهت تصمیم‌های زیادی را عوض کند."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "Systems and purpose",
+        "fa": "سیستم و هدف آن"
+      },
+      "glabel": {
+        "en": "Systems and purpose",
+        "fa": "سیستم و هدف آن"
+      },
+      "principle": {
+        "en": "Meadows defines a system through its elements, their connections, and the function they produce together. Repeated behavior offers a way to infer its function.",
+        "fa": "مدوز سیستم را با اجزا، ارتباط میان آن‌ها و کارکردی تعریف می‌کند که از کنار هم قرارگرفتنشان شکل می‌گیرد. رفتار تکرارشونده می‌تواند نشانه‌ای از کارکرد واقعی سیستم باشد."
+      },
+      "tip": {
+        "en": "Compare what a support team's policy says with what its performance targets reward.",
+        "fa": "متن سیاست تیم پشتیبانی را با رفتارهایی مقایسه کنید که شاخص‌های عملکرد به آن‌ها پاداش می‌دهند."
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "Stocks",
+        "fa": "انباشت‌ها"
+      },
+      "glabel": {
+        "en": "Stocks",
+        "fa": "انباشت‌ها"
+      },
+      "principle": {
+        "en": "A stock is an accumulation that persists over time, such as inventory or unresolved work. It carries the history of what flowed in and out.",
+        "fa": "انباشت مقداری است که در طول زمان باقی می‌ماند، مثل موجودی کالا یا کارهای حل‌نشده. مقدار امروز آن حاصل ورود و خروج‌های گذشته است."
+      },
+      "tip": {
+        "en": "Record how many unresolved requests exist at the end of each workday.",
+        "fa": "تعداد درخواست‌های حل‌نشده را در پایان هر روز کاری ثبت کنید."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Flows",
+        "fa": "جریان‌ها"
+      },
+      "glabel": {
+        "en": "Flows",
+        "fa": "جریان‌ها"
+      },
+      "principle": {
+        "en": "Flows are rates that change a stock. A stock rises when its inflow exceeds its outflow, even while the inflow rate itself is falling.",
+        "fa": "جریان نرخی است که مقدار انباشت را تغییر می‌دهد. اگر نرخ ورود از خروج بیشتر باشد، انباشت رشد می‌کند، حتی وقتی نرخ ورود رو به کاهش است."
+      },
+      "tip": {
+        "en": "Chart daily ticket arrivals and closures beside the remaining queue.",
+        "fa": "ورود و بسته‌شدن روزانه درخواست‌ها را کنار اندازه صف باقی‌مانده رسم کنید."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Balancing loops",
+        "fa": "حلقه‌های متعادل‌کننده"
+      },
+      "glabel": {
+        "en": "Balancing loops",
+        "fa": "حلقه‌های متعادل‌کننده"
+      },
+      "principle": {
+        "en": "A balancing loop acts against a gap between the current state and a desired state. The rate or strength of its response affects how it approaches the target.",
+        "fa": "حلقه متعادل‌کننده فاصله وضعیت فعلی تا وضعیت مطلوب را کم می‌کند. سرعت و شدت واکنش تعیین می‌کند سیستم چطور به هدف نزدیک شود."
+      },
+      "tip": {
+        "en": "Map how a growing queue causes a manager to move staff into support, increasing closures.",
+        "fa": "رسم کنید بزرگ‌شدن صف چطور مدیر را به اختصاص نیروی بیشتر به پشتیبانی و در نتیجه بستن درخواست‌های بیشتر سوق می‌دهد."
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Reinforcing loops",
+        "fa": "حلقه‌های تقویت‌کننده"
+      },
+      "glabel": {
+        "en": "Reinforcing loops",
+        "fa": "حلقه‌های تقویت‌کننده"
+      },
+      "principle": {
+        "en": "A reinforcing loop feeds the consequences of a change back into the same direction. It can amplify a decline as readily as growth.",
+        "fa": "حلقه تقویت‌کننده پیامد یک تغییر را به همان جهت برمی‌گرداند و آن را تشدید می‌کند. هم رشد و هم افت می‌توانند با این سازوکار سرعت بگیرند."
+      },
+      "tip": {
+        "en": "Trace how repeat delays lead to status calls that consume the time needed to resolve tickets.",
+        "fa": "دنبال کنید چگونه تأخیرهای مکرر تماس پیگیری ایجاد می‌کنند و این تماس‌ها وقت لازم برای حل درخواست‌ها را می‌گیرند."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Delays and overshoot",
+        "fa": "تأخیر و عبور از هدف"
+      },
+      "glabel": {
+        "en": "Delays and overshoot",
+        "fa": "تأخیر و عبور از هدف"
+      },
+      "principle": {
+        "en": "A slow signal or response can cause a balancing loop to keep correcting after enough action is in motion. The resulting overshoot can lead to oscillation.",
+        "fa": "تأخیر در رسیدن اطلاعات یا اثر اقدام ممکن است حلقه متعادل‌کننده را به اصلاح بیش‌ازحد بکشاند. عبور از هدف می‌تواند رفتاری نوسانی ایجاد کند."
+      },
+      "tip": {
+        "en": "Mark the lag between authorizing overtime and seeing its effect on the queue before authorizing a second round.",
+        "fa": "پیش از تصویب دوباره اضافه‌کاری، فاصله زمانی میان تصویب دور اول و اثر آن بر صف را مشخص کنید."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Bounded rationality",
+        "fa": "عقلانیت محدود"
+      },
+      "glabel": {
+        "en": "Bounded rationality",
+        "fa": "عقلانیت محدود"
+      },
+      "principle": {
+        "en": "Each participant acts on a partial view of the larger system. Actions that make sense from one position can combine into poor system-wide results.",
+        "fa": "هرکس تنها بخشی از سیستم را می‌بیند و با همان اطلاعات عمل می‌کند. اقدام‌های منطقی از نگاه فرد ممکن است در کنار هم نتیجه نامطلوبی برای کل سیستم بسازند."
+      },
+      "tip": {
+        "en": "Show intake and fulfillment teams the same end-to-end delay so they can see effects outside their own queues.",
+        "fa": "زمان انتظار کل فرایند را هم به تیم پذیرش و هم به تیم اجرا نشان دهید تا اثر کارشان را بیرون از صف خود ببینند."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Shifting the burden",
+        "fa": "انتقال بار مسئله"
+      },
+      "glabel": {
+        "en": "Shifting the burden",
+        "fa": "انتقال بار مسئله"
+      },
+      "principle": {
+        "en": "A quick remedy can reduce visible symptoms, easing pressure to address the underlying problem. Over time, reliance on the remedy may grow.",
+        "fa": "راه‌حل سریع ممکن است نشانه‌های قابل‌مشاهده را کم کند و فشار برای رسیدگی به ریشه مسئله را پایین بیاورد. به‌مرور وابستگی به همان راه‌حل می‌تواند بیشتر شود."
+      },
+      "tip": {
+        "en": "Track whether emergency overtime leaves less time to fix the defect driving requests.",
+        "fa": "بررسی کنید اضافه‌کاری اضطراری چقدر از فرصت اصلاح خطایی می‌گیرد که درخواست‌ها را زیاد کرده است."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Drift to low performance",
+        "fa": "افت تدریجی سطح انتظار"
+      },
+      "glabel": {
+        "en": "Drift to low…",
+        "fa": "افت تدریجی سطح انتظار"
+      },
+      "principle": {
+        "en": "If targets slide toward recent bad results, weaker performance can become the new norm. That lower expectation then makes it easier for performance to slip again.",
+        "fa": "اگر هدف‌ها هر بار به نتیجه ضعیف اخیر نزدیک شوند، عملکرد پایین‌تر عادی می‌شود. افت سطح انتظار می‌تواند زمینه افت بعدی را فراهم کند."
+      },
+      "tip": {
+        "en": "Set a queue-age target from the customer promise and review actual delays against that target each month.",
+        "fa": "سقف زمان انتظار را بر اساس وعده به مشتری تعیین کنید و هر ماه تأخیر واقعی را با آن بسنجید."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Information flows",
+        "fa": "جریان اطلاعات"
+      },
+      "glabel": {
+        "en": "Information flows",
+        "fa": "جریان اطلاعات"
+      },
+      "principle": {
+        "en": "Giving people missing information at the time and place where they act can change the feedback loop. A report has influence when it reaches someone able to respond.",
+        "fa": "رساندن اطلاعات گمشده به فرد مناسب در لحظه اقدام می‌تواند حلقه بازخورد را تغییر دهد. گزارش زمانی اثر دارد که به دست کسی برسد که بتواند واکنش نشان دهد."
+      },
+      "tip": {
+        "en": "Show fulfillment capacity when intake promises a turnaround date.",
+        "fa": "هنگام وعده‌دادن تاریخ تحویل، ظرفیت تیم اجرا را به پذیرش نشان دهید."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "Rules and incentives",
+        "fa": "قواعد و مشوق‌ها"
+      },
+      "glabel": {
+        "en": "Rules and incentives",
+        "fa": "قواعد و مشوق‌ها"
+      },
+      "principle": {
+        "en": "Rules determine what actions are rewarded or allowed. Changing them can redirect many decisions through the same structural lever.",
+        "fa": "قواعد تعیین می‌کنند چه اقدام‌هایی مجازند یا پاداش می‌گیرند. تغییر یک قاعده می‌تواند جهت تصمیم‌های زیادی را عوض کند."
+      },
+      "tip": {
+        "en": "Credit teams for fixing recurring request causes alongside their individual ticket closures.",
+        "fa": "در ارزیابی تیم، رفع علت درخواست‌های تکراری را هم در کنار بستن درخواست‌ها به حساب بیاورید."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Goals and paradigms",
+        "fa": "هدف‌ها و الگوهای فکری"
+      },
+      "glabel": {
+        "en": "Goals and paradigms",
+        "fa": "هدف‌ها و الگوهای فکری"
+      },
+      "principle": {
+        "en": "A system's goal organizes lower-level choices. The beliefs behind the goal can determine which outcomes are even considered worth pursuing.",
+        "fa": "هدف سیستم جهت انتخاب‌های جزئی‌تر را تعیین می‌کند. باورهای پشت آن هدف می‌توانند مشخص کنند اصلاً چه پیامدهایی ارزش دنبال‌کردن دارند."
+      },
+      "tip": {
+        "en": "Ask whether the support system exists to close cases quickly or to restore customer progress, then derive measures from the answer.",
+        "fa": "روشن کنید هدف پشتیبانی بستن سریع پرونده‌هاست یا کمک به اینکه مشتری بتواند کارش را ادامه دهد. شاخص‌ها را از پاسخ استخراج کنید."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Main idea",
+      "fa": "ایدهٔ اصلی"
+    },
+    "principle": {
+      "en": "Meadows shows how stocks, flows, feedback, and delays produce recurring behavior, and how changes to information, rules, or goals can change what a system does.",
+      "fa": "مدوز نشان می‌دهد چطور انباشت‌ها، جریان‌ها، بازخوردها و تأخیرها رفتارهای تکرارشونده می‌سازند و تغییر اطلاعات، قواعد یا اهداف چگونه می‌تواند رفتار سیستم را عوض کند."
+    },
+    "example": {
+      "en": "Count the backlog each evening and track incoming and closed cases.",
+      "fa": "هر شب اندازه صف و تعداد درخواست‌های ورودی و بسته‌شده را ثبت کنید."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Count what accumulates",
+        "fa": "آنچه جمع می‌شود بشمارید"
+      },
+      "body": {
+        "en": "Name a stock and identify the rates adding to and draining it.",
+        "fa": "یک انباشت را نام ببرید و نرخ ورود و خروجش را مشخص کنید."
+      },
+      "example": {
+        "en": "Count the backlog each evening and track incoming and closed cases.",
+        "fa": "هر شب اندازه صف و تعداد درخواست‌های ورودی و بسته‌شده را ثبت کنید."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Sketch a loop",
+        "fa": "حلقه را ترسیم کنید"
+      },
+      "body": {
+        "en": "Follow one consequence until it influences what originally set it in motion.",
+        "fa": "یکی از پیامدها را دنبال کنید تا به جایی برسید که بر عامل آغازکننده اثر می‌گذارد."
+      },
+      "example": {
+        "en": "Long waits trigger more follow-ups. Follow-ups take time from resolution, increasing waits.",
+        "fa": "انتظار طولانی تماس پیگیری می‌سازد. تماس پیگیری از وقت حل درخواست کم می‌کند و انتظار طولانی‌تر می‌شود."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Add time and boundaries",
+        "fa": "زمان و مرز سیستم را مشخص کنید"
+      },
+      "body": {
+        "en": "Mark delayed effects and decide what outside influences must be included to explain the pattern.",
+        "fa": "اثرهای دیررس را مشخص کنید و ببینید برای توضیح الگو کدام عوامل بیرونی باید وارد مدل شوند."
+      },
+      "example": {
+        "en": "Trace the delay from staffing approval to a trained shift, and include demand surges from billing changes.",
+        "fa": "فاصله تأیید نیروی تازه تا شروع شیفت آموزش‌دیده را دنبال کنید و موج درخواست ناشی از تغییر صورتحساب را هم در مدل بگذارید."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Compare interventions",
+        "fa": "مداخله‌ها را مقایسه کنید"
+      },
+      "body": {
+        "en": "Predict what a capacity change, an information change, and a rule change each do to the loop.",
+        "fa": "پیش‌بینی کنید تغییر ظرفیت، اطلاع‌رسانی یا قاعده هرکدام چه اثری بر حلقه دارند."
+      },
+      "example": {
+        "en": "Compare adding a shift, exposing queue age, and routing recurring errors to the team that owns the cause.",
+        "fa": "افزودن شیفت، نمایش عمر صف و ارجاع خطاهای تکراری به تیم مسئول علت را مقایسه کنید."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Test the wider effects",
+        "fa": "اثرهای گسترده‌تر را بسنجید"
+      },
+      "body": {
+        "en": "Track the stock, loop response, and effects beyond the original boundary as the intervention runs.",
+        "fa": "در زمان اجرای مداخله، انباشت، واکنش حلقه و پیامدهای بیرون از مرز اولیه را دنبال کنید."
+      },
+      "example": {
+        "en": "After adding a status page, measure follow-up calls, ticket age, and any extra workload created for the operations team.",
+        "fa": "پس از اضافه‌کردن صفحه وضعیت، تماس پیگیری، عمر درخواست‌ها و بار کاری تازه تیم عملیات را اندازه بگیرید."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://www.chelseagreen.com/product/thinking-in-systems/",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Flows",
+        "fa": "جریان‌ها"
+      },
+      "d": {
+        "en": "Chart daily ticket arrivals and closures beside the remaining queue.",
+        "fa": "ورود و بسته‌شدن روزانه درخواست‌ها را کنار اندازه صف باقی‌مانده رسم کنید."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Delays and overshoot",
+        "fa": "تأخیر و عبور از هدف"
+      },
+      "d": {
+        "en": "Mark the lag between authorizing overtime and seeing its effect on the queue before authorizing a second round.",
+        "fa": "پیش از تصویب دوباره اضافه‌کاری، فاصله زمانی میان تصویب دور اول و اثر آن بر صف را مشخص کنید."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Drift to low performance",
+        "fa": "افت تدریجی سطح انتظار"
+      },
+      "d": {
+        "en": "Set a queue-age target from the customer promise and review actual delays against that target each month.",
+        "fa": "سقف زمان انتظار را بر اساس وعده به مشتری تعیین کنید و هر ماه تأخیر واقعی را با آن بسنجید."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Goals and paradigms",
+        "fa": "هدف‌ها و الگوهای فکری"
+      },
+      "d": {
+        "en": "Ask whether the support system exists to close cases quickly or to restore customer progress, then derive measures from the answer.",
+        "fa": "روشن کنید هدف پشتیبانی بستن سریع پرونده‌هاست یا کمک به اینکه مشتری بتواند کارش را ادامه دهد. شاخص‌ها را از پاسخ استخراج کنید."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial guide to selected ideas. The applications and examples illustrate ways to use them.",
+    "fa": "این راهنما به ایده‌هایی منتخب از کتاب می‌پردازد. کاربردها و مثال‌ها راه‌هایی برای استفاده از آن‌ها نشان می‌دهند."
+  },
+  "flow": {
+    "en": [
+      "See the structure",
+      "Follow feedback",
+      "Recognize recurring traps",
+      "Choose a point of intervention"
+    ],
+    "fa": [
+      "ساختار را ببینید",
+      "بازخوردها را دنبال کنید",
+      "دام‌های تکرارشونده را بشناسید",
+      "نقطه مداخله را انتخاب کنید"
+    ]
+  }
+});
+</script>
+</body>
+</html>

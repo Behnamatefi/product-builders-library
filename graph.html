@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- The Atlas — one map of all 60 books, their groups, and the relationships
+<!-- The Atlas — one map of the books, their groups, and the relationships
      between them. Reuses the shared design system (assets/book.css) and the
      same context-aware force simulation as the per-book knowledge graphs. -->
 <html lang="en" dir="ltr" data-lang="en">
@@ -134,9 +134,9 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
   </div></div>
 
   <div class="atlas-head">
-    <p class="atlas-hud" aria-hidden="true"><span data-only="en">Atlas // 60 books // 18 groups</span><span data-only="fa">اطلس // ۶۰ کتاب // ۱۸ گروه</span></p>
+    <p class="atlas-hud" id="atlasCounts" aria-hidden="true"></p>
     <h1><span data-only="en">Every book, one map.</span><span data-only="fa">همهٔ کتاب‌ها، یک نقشه.</span></h1>
-    <p class="dek"><span data-only="en">Eighteen skill groups and the sixty books inside them — dashed lines mark kinship across groups. Search for a title, click any node to read it, and zoom in to find your way around.</span><span data-only="fa">هجده گروهِ مهارتی و شصت کتابِ درونشان — خط‌چین‌ها خویشاوندیِ میانِ گروه‌ها را نشان می‌دهند. عنوانی را جست‌وجو کن، روی هر گره بزن تا بخوانی‌اش، و برای گشتن در نقشه بزرگ‌نمایی کن.</span></p>
+    <p class="dek"><span data-only="en">Search for a title, select a book to explore it, or follow a dashed line to a related book in another group.</span><span data-only="fa">عنوانی را جست‌وجو کن، کتابی را برای مرور انتخاب کن یا خط‌چین را تا کتابی مرتبط در گروهی دیگر دنبال کن.</span></p>
   </div>
 
   <div class="atlas-stage">
@@ -172,6 +172,10 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
   function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;'); }
 
   var A = window.ATLAS || { groups: [], books: [], relations: [] };
+  document.getElementById('atlasCounts').innerHTML =
+    '<span data-only="en">Atlas // ' + A.books.length + ' books // ' + A.groups.length + ' groups</span>'
+    + '<span data-only="fa">اطلس // ' + faDigits(A.books.length) + ' کتاب // '
+    + faDigits(A.groups.length) + ' گروه</span>';
   var svg = document.getElementById('atlassvg');
   var wrap = svg.parentNode;
   var nodes = [], links = [], xlinks = [], sel = null;
@@ -195,10 +199,9 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
   /* ── layout: group hubs on an ellipse, books fanned outward ── */
   function build(){
     nodes = []; links = []; xlinks = [];
-    /* the ellipse grows with the group count so hubs keep a constant gap:
-       600×400 sat 16 groups ~160px apart, 690×460 does the same for 18 */
-    var W = 1700, H = 1150, cx = W/2, cy = H/2, Rx = 690, Ry = 460;
     var GN = A.groups.length;
+    /* Scale hub spacing with the number of groups. */
+    var cx = 850, cy = 575, Rx = GN * (690/18), Ry = GN * (460/18);
     var seen = {};
     A.groups.forEach(function(g, i){
       var a = -Math.PI/2 + i * (2*Math.PI/GN);
@@ -206,11 +209,12 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
       nodes.push({ id:'g_'+g.num, kind:'hub', varc:g.varc, r:26, x:gx, y:gy, label:g.name, g:g });
       seen['g_'+g.num] = 1;
       var mine = A.books.filter(function(b){ return b.groupNum===g.num; });
-      var span = Math.PI * (mine.length > 3 ? 0.62 : 0.44);
+      var span = Math.PI * (mine.length > 3 ? Math.min(1, 0.62 * (mine.length - 1) / 3) : 0.44);
+      var radius = 130 + Math.max(0, mine.length - 5) * 18;
       mine.forEach(function(b, j){
         var ba = a - span/2 + (mine.length>1 ? span*(j/(mine.length-1)) : 0);
         nodes.push({ id:'b_'+b.slug, kind:'book', varc:g.varc, r:13,
-          x:gx + Math.cos(ba)*130, y:gy + Math.sin(ba)*130, label:b.book, b:b });
+          x:gx + Math.cos(ba)*radius, y:gy + Math.sin(ba)*radius, label:b.book, b:b });
         seen['b_'+b.slug] = 1;
         links.push({ s:'g_'+g.num, t:'b_'+b.slug });
       });

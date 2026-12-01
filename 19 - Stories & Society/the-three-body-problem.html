@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Three-Body Problem — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "the-three-body-problem",
+    "folder": "19 - Stories & Society",
+    "groupNum": 19,
+    "group": {
+      "en": "Stories & Society",
+      "fa": "داستان و جامعه"
+    },
+    "author": {
+      "en": "Cixin Liu",
+      "fa": "لیو تسی‌شین"
+    },
+    "eyebrow_author": {
+      "en": "Cixin Liu",
+      "fa": "لیو تسی‌شین"
+    },
+    "book": {
+      "en": "The Three-Body Problem",
+      "fa": "مسئلهٔ سه جسم"
+    },
+    "hero_title": {
+      "en": "The Three-Body Problem",
+      "fa": "مسئلهٔ سه جسم"
+    },
+    "dek": {
+      "en": "A nanomaterials researcher investigates a crisis in science and encounters a game about a world with three suns. His investigation leads back to a secret project from China’s Cultural Revolution and to a decision about contact beyond Earth.",
+      "fa": "پژوهشگری در حوزهٔ نانومواد دنبال علت بحرانی در علم می‌گردد و با بازی‌ای دربارهٔ جهانی با سه خورشید روبه‌رو می‌شود. جست‌وجویش به پروژه‌ای محرمانه در دوران انقلاب فرهنگی چین و تصمیمی دربارهٔ تماس با بیرون از زمین می‌رسد."
+    },
+    "published": {
+      "en": "2008",
+      "fa": "۲۰۰۸"
+    },
+    "discussion": true,
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "A nanomaterials researcher investigates a crisis in science and encounters a game about a world with three suns. His investigation leads back to a secret project from China’s Cultural Revolution and to a decision about contact beyond Earth.",
+      "fa": "پژوهشگری در حوزهٔ نانومواد دنبال علت بحرانی در علم می‌گردد و با بازی‌ای دربارهٔ جهانی با سه خورشید روبه‌رو می‌شود. جست‌وجویش به پروژه‌ای محرمانه در دوران انقلاب فرهنگی چین و تصمیمی دربارهٔ تماس با بیرون از زمین می‌رسد."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Follow Wang as a puzzling scientific event draws him into a game whose world has three suns.",
+      "fa": "وانگ را دنبال کنید که چطور یک رخداد معمایی در علم او را به بازی‌ای با جهانی سه‌خورشیدی می‌کشاند."
+    }
+  },
+  "tldr": [
+    {
+      "en": "A nanomaterials researcher investigates a crisis in science and encounters a game about a world with three suns. His investigation leads back to a secret project from China’s Cultural Revolution and to a decision about contact beyond Earth.",
+      "fa": "پژوهشگری در حوزهٔ نانومواد دنبال علت بحرانی در علم می‌گردد و با بازی‌ای دربارهٔ جهانی با سه خورشید روبه‌رو می‌شود. جست‌وجویش به پروژه‌ای محرمانه در دوران انقلاب فرهنگی چین و تصمیمی دربارهٔ تماس با بیرون از زمین می‌رسد."
+    },
+    {
+      "en": "Ye Wenjie witnesses the persecution of her physicist father. The opening of Ken Liu’s English translation starts with this violence, making Ye’s experience central to the reader’s first view of the story.",
+      "fa": "یه ون‌جیه آزار پدر فیزیک‌دانش را به چشم می‌بیند. ترجمهٔ انگلیسی کن لیو با همین خشونت آغاز می‌شود. خواننده از همان ابتدا داستان را از دل تجربهٔ یه می‌بیند."
+    },
+    {
+      "en": "A countdown first appears in Wang’s photographs. Because its appearances seem to track him personally, he struggles to share the experience on the terms of a normal experiment.",
+      "fa": "شمارش معکوس اول در عکس‌های وانگ ظاهر می‌شود. چون به نظر می‌رسد این اتفاق به خود او مربوط است، به‌سختی می‌تواند آن را به شکل یک آزمایش معمول برای دیگران نشان دهد."
+    },
+    {
+      "en": "Three massive bodies pull on one another gravitationally. Their equations follow known laws, and small changes in starting conditions can lead to very different long-term paths.",
+      "fa": "سه جسم پرجرم با گرانش بر هم اثر می‌گذارند. معادله‌ها از قوانین شناخته‌شده پیروی می‌کنند و تغییر کوچکی در شرایط آغازین می‌تواند در بلندمدت به مدارهای بسیار متفاوتی برسد."
+    },
+    {
+      "en": "One game episode assembles a vast human computer from people performing simple roles. The scene makes both the ambition and the practical cost of computation visible.",
+      "fa": "در یکی از مرحله‌های بازی، جمع بزرگی از آدم‌ها هر کدام کاری ساده انجام می‌دهند و با هم یک رایانهٔ انسانی می‌سازند. صحنه هم بلندپروازی این محاسبه را نشان می‌دهد و هم هزینهٔ اجرای آن را."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "How first contact begins",
+        "fa": "آغاز نخستین تماس"
+      },
+      "gist": {
+        "en": "Ye Wenjie witnesses the persecution of her physicist father. The opening of Ken Liu’s English translation starts with this violence, making Ye’s experience central to the reader’s first view of the story.",
+        "fa": "یه ون‌جیه آزار پدر فیزیک‌دانش را به چشم می‌بیند. ترجمهٔ انگلیسی کن لیو با همین خشونت آغاز می‌شود. خواننده از همان ابتدا داستان را از دل تجربهٔ یه می‌بیند."
+      },
+      "more": {
+        "en": "At a remote military installation, Ye works on a secret radio project. The setting puts basic scientific curiosity inside a tightly controlled institution.",
+        "fa": "یه در تأسیساتی نظامی و دورافتاده روی پروژه‌ای رادیویی و محرمانه کار می‌کند. در چنین جایی، کنجکاوی علمی زیر نظارت یک نهاد سخت‌گیر پیش می‌رود."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "A mystery about evidence",
+        "fa": "معمای شواهد"
+      },
+      "gist": {
+        "en": "A string of physicists’ deaths and puzzling experimental results drives the investigation. Researchers face the possibility that their usual assumptions about repeatability have broken down.",
+        "fa": "مرگ چند فیزیک‌دان و نتیجه‌های گیج‌کنندهٔ آزمایش‌ها تحقیق را به جریان می‌اندازد. پژوهشگران با این احتمال روبه‌رو می‌شوند که فرض‌های معمولشان دربارهٔ تکرارپذیری دیگر برقرار نباشد."
+      },
+      "more": {
+        "en": "A countdown first appears in Wang’s photographs. Because its appearances seem to track him personally, he struggles to share the experience on the terms of a normal experiment.",
+        "fa": "شمارش معکوس اول در عکس‌های وانگ ظاهر می‌شود. چون به نظر می‌رسد این اتفاق به خود او مربوط است، به‌سختی می‌تواند آن را به شکل یک آزمایش معمول برای دیگران نشان دهد."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "The world inside the game",
+        "fa": "جهان درون بازی"
+      },
+      "gist": {
+        "en": "Players visit a civilization that alternates between stretches of workable conditions and periods of dangerous extremes. Its inhabitants have to decide when to build and when to prepare for disaster.",
+        "fa": "بازیکن‌ها به تمدنی سر می‌زنند که دوره‌های قابل‌زیست و دوره‌های خطرناک را از سر می‌گذراند. ساکنانش مدام باید تصمیم بگیرند چه وقت بسازند و چه وقت آمادهٔ فاجعه شوند."
+      },
+      "more": {
+        "en": "In the game, people can shed their water and later rehydrate. The tactic makes survival through a Chaotic Era imaginable and creates a new problem of timing and storage.",
+        "fa": "در بازی، مردم می‌توانند آب بدنشان را از دست بدهند و بعدها با آب‌گیری دوباره به زندگی برگردند. این راه زنده‌ماندن در دوران آشوب را ممکن می‌کند و مسئلهٔ زمان‌بندی و نگهداری را پیش می‌کشد."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "From a game to a political question",
+        "fa": "از بازی تا پرسشی سیاسی"
+      },
+      "gist": {
+        "en": "One game episode assembles a vast human computer from people performing simple roles. The scene makes both the ambition and the practical cost of computation visible.",
+        "fa": "در یکی از مرحله‌های بازی، جمع بزرگی از آدم‌ها هر کدام کاری ساده انجام می‌دهند و با هم یک رایانهٔ انسانی می‌سازند. صحنه هم بلندپروازی این محاسبه را نشان می‌دهد و هم هزینهٔ اجرای آن را."
+      },
+      "more": {
+        "en": "The game asks players to inhabit another civilization’s predicament. That experience makes empathy part of the novel’s account of how someone can become open to persuasion.",
+        "fa": "بازی از بازیکن می‌خواهد گرفتاری تمدنی دیگر را از نزدیک تجربه کند. رمان از همین تجربه نشان می‌دهد که همدلی چگونه آدم را برای شنیدن یک دعوت تازه آماده می‌کند."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "The Cultural Revolution",
+        "fa": "انقلاب فرهنگی"
+      },
+      "glabel": {
+        "en": "The Cultural Revolution",
+        "fa": "انقلاب فرهنگی"
+      },
+      "principle": {
+        "en": "Ye Wenjie witnesses the persecution of her physicist father. The opening of Ken Liu’s English translation starts with this violence, making Ye’s experience central to the reader’s first view of the story.",
+        "fa": "یه ون‌جیه آزار پدر فیزیک‌دانش را به چشم می‌بیند. ترجمهٔ انگلیسی کن لیو با همین خشونت آغاز می‌شود. خواننده از همان ابتدا داستان را از دل تجربهٔ یه می‌بیند."
+      },
+      "example": {
+        "en": "After meeting Ye in the opening, what question do you carry into the sections set decades later?",
+        "fa": "بعد از آشنایی با یه در آغاز رمان، چه پرسشی را با خود به فصل‌هایی می‌برید که دهه‌ها بعد رخ می‌دهند؟"
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "Red Coast",
+        "fa": "پایگاه ساحل سرخ"
+      },
+      "glabel": {
+        "en": "Red Coast",
+        "fa": "پایگاه ساحل سرخ"
+      },
+      "principle": {
+        "en": "At a remote military installation, Ye works on a secret radio project. The setting puts basic scientific curiosity inside a tightly controlled institution.",
+        "fa": "یه در تأسیساتی نظامی و دورافتاده روی پروژه‌ای رادیویی و محرمانه کار می‌کند. در چنین جایی، کنجکاوی علمی زیر نظارت یک نهاد سخت‌گیر پیش می‌رود."
+      },
+      "example": {
+        "en": "List the people who can see the data and the people allowed to decide what the project does next.",
+        "fa": "فهرست کنید چه کسانی داده‌ها را می‌بینند و چه کسانی اجازه دارند دربارهٔ قدم بعدی پروژه تصمیم بگیرند."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "A choice for other people",
+        "fa": "تصمیم‌گرفتن برای دیگران"
+      },
+      "glabel": {
+        "en": "A choice for other…",
+        "fa": "تصمیم‌گرفتن برای دیگران"
+      },
+      "principle": {
+        "en": "A signal gives Ye a choice whose consequences could extend far beyond her own lifetime. Her distrust of human institutions shapes what she is prepared to risk.",
+        "fa": "دریافت یک پیام یه را سر دوراهی‌ای می‌گذارد که پیامدهایش ممکن است از عمر او بسیار فراتر برود. بی‌اعتمادی‌اش به نهادهای انسانی تعیین می‌کند چه خطری را حاضر است بپذیرد."
+      },
+      "example": {
+        "en": "Write down what Ye can know at the moment of decision. Which people would also have a stake in that choice?",
+        "fa": "بنویسید یه در لحظهٔ تصمیم چه چیزهایی را می‌داند. چه کسان دیگری هم از این انتخاب اثر می‌پذیرند؟"
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Physics loses its footing",
+        "fa": "تزلزل در مبانی فیزیک"
+      },
+      "glabel": {
+        "en": "Physics loses its…",
+        "fa": "تزلزل در مبانی فیزیک"
+      },
+      "principle": {
+        "en": "A string of physicists’ deaths and puzzling experimental results drives the investigation. Researchers face the possibility that their usual assumptions about repeatability have broken down.",
+        "fa": "مرگ چند فیزیک‌دان و نتیجه‌های گیج‌کنندهٔ آزمایش‌ها تحقیق را به جریان می‌اندازد. پژوهشگران با این احتمال روبه‌رو می‌شوند که فرض‌های معمولشان دربارهٔ تکرارپذیری دیگر برقرار نباشد."
+      },
+      "example": {
+        "en": "Imagine two runs of a physics experiment disagree. What could the team check before revising its explanation?",
+        "fa": "فرض کنید دو بار اجرای یک آزمایش فیزیک نتیجه‌های متفاوتی می‌دهد. گروه پیش از تغییر توضیحش چه چیزهایی را می‌تواند بررسی کند؟"
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Wang Miao’s countdown",
+        "fa": "شمارش معکوس وانگ میائو"
+      },
+      "glabel": {
+        "en": "Wang Miao’s countdown",
+        "fa": "شمارش معکوس وانگ میائو"
+      },
+      "principle": {
+        "en": "A countdown first appears in Wang’s photographs. Because its appearances seem to track him personally, he struggles to share the experience on the terms of a normal experiment.",
+        "fa": "شمارش معکوس اول در عکس‌های وانگ ظاهر می‌شود. چون به نظر می‌رسد این اتفاق به خود او مربوط است، به‌سختی می‌تواند آن را به شکل یک آزمایش معمول برای دیگران نشان دهد."
+      },
+      "example": {
+        "en": "Propose an independent observation that would help distinguish a faulty camera from a phenomenon tied to Wang.",
+        "fa": "مشاهده‌ای مستقل پیشنهاد دهید که کمک کند خرابی دوربین را از پدیده‌ای مربوط به خود وانگ تشخیص دهیم."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Da Shi’s questions",
+        "fa": "پرسش‌های دا شی"
+      },
+      "glabel": {
+        "en": "Da Shi’s questions",
+        "fa": "پرسش‌های دا شی"
+      },
+      "principle": {
+        "en": "Detective Shi Qiang takes the scientists’ fear seriously and looks for a person or group with something to gain from it. His attention to motives gives Wang a different line of inquiry.",
+        "fa": "کارآگاه شی چیانگ ترس دانشمندان را جدی می‌گیرد و دنبال فرد یا گروهی می‌گردد که از این ترس سود می‌برد. توجه او به انگیزه‌ها مسیر تازه‌ای پیش پای وانگ می‌گذارد."
+      },
+      "example": {
+        "en": "Write one question a physicist and one question a detective might ask on hearing about the countdown.",
+        "fa": "یک پرسش از زبان فیزیک‌دان و یکی از زبان کارآگاهی بنویسید که خبر شمارش معکوس را شنیده‌اند."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Stable and Chaotic Eras",
+        "fa": "دوران‌های پایدار و آشوبناک"
+      },
+      "glabel": {
+        "en": "Stable and Chaotic Eras",
+        "fa": "دوران‌های پایدار و…"
+      },
+      "principle": {
+        "en": "Players visit a civilization that alternates between stretches of workable conditions and periods of dangerous extremes. Its inhabitants have to decide when to build and when to prepare for disaster.",
+        "fa": "بازیکن‌ها به تمدنی سر می‌زنند که دوره‌های قابل‌زیست و دوره‌های خطرناک را از سر می‌گذراند. ساکنانش مدام باید تصمیم بگیرند چه وقت بسازند و چه وقت آمادهٔ فاجعه شوند."
+      },
+      "example": {
+        "en": "If you governed a city in the game, what would persuade you to start planting again?",
+        "fa": "اگر ادارهٔ شهری در بازی دست شما بود، چه نشانه‌ای قانعتان می‌کرد که دوباره کشت را آغاز کنید؟"
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Dehydration as a survival tactic",
+        "fa": "خشک‌شدن برای زنده‌ماندن"
+      },
+      "glabel": {
+        "en": "Dehydration as a…",
+        "fa": "خشک‌شدن برای زنده‌ماندن"
+      },
+      "principle": {
+        "en": "In the game, people can shed their water and later rehydrate. The tactic makes survival through a Chaotic Era imaginable and creates a new problem of timing and storage.",
+        "fa": "در بازی، مردم می‌توانند آب بدنشان را از دست بدهند و بعدها با آب‌گیری دوباره به زندگی برگردند. این راه زنده‌ماندن در دوران آشوب را ممکن می‌کند و مسئلهٔ زمان‌بندی و نگهداری را پیش می‌کشد."
+      },
+      "example": {
+        "en": "What signal could trigger this drastic step, and who should have the authority to act on it?",
+        "fa": "چه نشانه‌ای می‌تواند مردم را به چنین اقدامی وادارد و چه کسی باید اختیار تصمیم را داشته باشد؟"
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Three interacting bodies",
+        "fa": "برهم‌کنش سه جسم"
+      },
+      "glabel": {
+        "en": "Three interacting…",
+        "fa": "برهم‌کنش سه جسم"
+      },
+      "principle": {
+        "en": "Three massive bodies pull on one another gravitationally. Their equations follow known laws, and small changes in starting conditions can lead to very different long-term paths.",
+        "fa": "سه جسم پرجرم با گرانش بر هم اثر می‌گذارند. معادله‌ها از قوانین شناخته‌شده پیروی می‌کنند و تغییر کوچکی در شرایط آغازین می‌تواند در بلندمدت به مدارهای بسیار متفاوتی برسد."
+      },
+      "example": {
+        "en": "Sketch two simulations with nearly identical starting points. What would it take to trust a long-range forecast from either?",
+        "fa": "دو شبیه‌سازی با نقطهٔ شروع تقریباً یکسان را در نظر بگیرید. برای اعتماد به پیش‌بینی بلندمدتشان چه شواهدی لازم دارید؟"
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Computing with people",
+        "fa": "محاسبه با کمک آدم‌ها"
+      },
+      "glabel": {
+        "en": "Computing with people",
+        "fa": "محاسبه با کمک آدم‌ها"
+      },
+      "principle": {
+        "en": "One game episode assembles a vast human computer from people performing simple roles. The scene makes both the ambition and the practical cost of computation visible.",
+        "fa": "در یکی از مرحله‌های بازی، جمع بزرگی از آدم‌ها هر کدام کاری ساده انجام می‌دهند و با هم یک رایانهٔ انسانی می‌سازند. صحنه هم بلندپروازی این محاسبه را نشان می‌دهد و هم هزینهٔ اجرای آن را."
+      },
+      "example": {
+        "en": "Describe how an error by one participant could travel through the larger calculation.",
+        "fa": "توضیح دهید خطای یک نفر چطور می‌تواند در محاسبهٔ بزرگ‌تر پخش شود."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "The game as an invitation",
+        "fa": "بازی به‌عنوان دعوت"
+      },
+      "glabel": {
+        "en": "The game as an…",
+        "fa": "بازی به‌عنوان دعوت"
+      },
+      "principle": {
+        "en": "The game asks players to inhabit another civilization’s predicament. That experience makes empathy part of the novel’s account of how someone can become open to persuasion.",
+        "fa": "بازی از بازیکن می‌خواهد گرفتاری تمدنی دیگر را از نزدیک تجربه کند. رمان از همین تجربه نشان می‌دهد که همدلی چگونه آدم را برای شنیدن یک دعوت تازه آماده می‌کند."
+      },
+      "example": {
+        "en": "Which moment in the game would make a player sympathize with its inhabitants before knowing who designed it?",
+        "fa": "کدام لحظهٔ بازی می‌تواند بازیکن را با ساکنان آن جهان همدل کند، حتی پیش از اینکه بداند سازندهٔ بازی چه کسی است؟"
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Disagreement over contact",
+        "fa": "اختلاف بر سر تماس"
+      },
+      "glabel": {
+        "en": "Disagreement over…",
+        "fa": "اختلاف بر سر تماس"
+      },
+      "principle": {
+        "en": "Groups on Earth give the same possible contact very different meanings. Their hopes and grievances shape what each faction wants an outside civilization to do.",
+        "fa": "گروه‌های زمینی از احتمال یک تماس برداشت‌های بسیار متفاوتی دارند. امیدها و دلخوری‌های هر گروه بر خواسته‌اش از تمدنی بیرون از زمین اثر می‌گذارد."
+      },
+      "example": {
+        "en": "Give two groups the same verified message from space. What distinct questions would they ask before replying?",
+        "fa": "فرض کنید دو گروه پیام تأییدشدهٔ یکسانی از فضا دریافت می‌کنند. هر گروه پیش از پاسخ چه پرسش متفاوتی می‌پرسد؟"
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Reading lenses",
+      "fa": "زاویه‌های خواندن"
+    },
+    "principle": {
+      "en": "A nanomaterials researcher investigates a crisis in science and encounters a game about a world with three suns. His investigation leads back to a secret project from China’s Cultural Revolution and to a decision about contact beyond Earth.",
+      "fa": "پژوهشگری در حوزهٔ نانومواد دنبال علت بحرانی در علم می‌گردد و با بازی‌ای دربارهٔ جهانی با سه خورشید روبه‌رو می‌شود. جست‌وجویش به پروژه‌ای محرمانه در دوران انقلاب فرهنگی چین و تصمیمی دربارهٔ تماس با بیرون از زمین می‌رسد."
+    },
+    "example": {
+      "en": "Describe the problem facing the game’s inhabitants in one sentence before explaining its physics.",
+      "fa": "پیش از توضیح فیزیک بازی، در یک جمله بگویید ساکنان آن جهان با چه مشکلی روبه‌رو هستند."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Start with the mystery",
+        "fa": "از معما شروع کنید"
+      },
+      "body": {
+        "en": "Follow Wang as a puzzling scientific event draws him into a game whose world has three suns.",
+        "fa": "وانگ را دنبال کنید که چطور یک رخداد معمایی در علم او را به بازی‌ای با جهانی سه‌خورشیدی می‌کشاند."
+      },
+      "example": {
+        "en": "Describe the problem facing the game’s inhabitants in one sentence before explaining its physics.",
+        "fa": "پیش از توضیح فیزیک بازی، در یک جمله بگویید ساکنان آن جهان با چه مشکلی روبه‌رو هستند."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Put the timelines together",
+        "fa": "دو خط زمانی را کنار هم بگذارید"
+      },
+      "body": {
+        "en": "Read Ye’s history and Wang’s investigation as parts of the same chain of decisions.",
+        "fa": "سرگذشت یه و تحقیق وانگ را دو بخش از یک زنجیرهٔ تصمیم بخوانید."
+      },
+      "example": {
+        "en": "Mark the Red Coast work and Wang’s first encounter with the game on a two-line timeline.",
+        "fa": "کار یه در ساحل سرخ و نخستین برخورد وانگ با بازی را روی دو خط زمانی نشانه بزنید."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Examine predictive limits",
+        "fa": "مرزهای پیش‌بینی را بررسی کنید"
+      },
+      "body": {
+        "en": "The game turns a mathematical problem into a test of what a society can plan with incomplete knowledge.",
+        "fa": "بازی یک مسئلهٔ ریاضی را به آزمونی بدل می‌کند برای اینکه ببینیم جامعه با دانسته‌های ناقص چه چیزهایی را می‌تواند برنامه‌ریزی کند."
+      },
+      "example": {
+        "en": "Design a grain reserve for two possible lengths of a Stable Era and explain what happens if both forecasts fail.",
+        "fa": "برای دو طول زمانیِ ممکنِ دوران پایدار ذخیرهٔ غله‌ای طراحی کنید و بگویید اگر هر دو پیش‌بینی خطا باشند چه می‌شود."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Interrogate the invitation",
+        "fa": "خود دعوت را بررسی کنید"
+      },
+      "body": {
+        "en": "The game controls what players see and asks them to identify with the people whose story it presents.",
+        "fa": "بازی تعیین می‌کند بازیکن چه چیزهایی را ببیند و از او می‌خواهد با مردمی که داستانشان را روایت می‌کند همذات‌پنداری کند."
+      },
+      "example": {
+        "en": "Imagine the game included a playable character skeptical of its designers. What evidence would you give that character access to?",
+        "fa": "فرض کنید یکی از شخصیت‌های قابل‌بازی به سازندگان بازی بدبین است. چه شواهدی در اختیارش می‌گذاشتید؟"
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Audit the right to decide",
+        "fa": "حق تصمیم‌گیری را بسنجید"
+      },
+      "body": {
+        "en": "Use the novel as a thought experiment about authority when decisions affect people who cannot give consent.",
+        "fa": "به رمان مثل یک آزمایش فکری نگاه کنید دربارهٔ اختیار تصمیم‌گیری وقتی تصمیم بر کسانی اثر می‌گذارد که امکان اعلام رضایت ندارند."
+      },
+      "example": {
+        "en": "Write rules for sending an answer to a verified message from space. Specify who can authorize it and how dissent would be recorded.",
+        "fa": "برای پاسخ به پیامی تأییدشده از فضا قواعدی بنویسید. مشخص کنید چه کسی اجازهٔ ارسال می‌دهد و مخالفت‌ها کجا ثبت می‌شوند."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://academic.macmillan.com/academictrade/9780765382030/thethreebodyproblem/",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "A choice for other people",
+        "fa": "تصمیم‌گرفتن برای دیگران"
+      },
+      "d": {
+        "en": "Write down what Ye can know at the moment of decision. Which people would also have a stake in that choice?",
+        "fa": "بنویسید یه در لحظهٔ تصمیم چه چیزهایی را می‌داند. چه کسان دیگری هم از این انتخاب اثر می‌پذیرند؟"
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Da Shi’s questions",
+        "fa": "پرسش‌های دا شی"
+      },
+      "d": {
+        "en": "Write one question a physicist and one question a detective might ask on hearing about the countdown.",
+        "fa": "یک پرسش از زبان فیزیک‌دان و یکی از زبان کارآگاهی بنویسید که خبر شمارش معکوس را شنیده‌اند."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Three interacting bodies",
+        "fa": "برهم‌کنش سه جسم"
+      },
+      "d": {
+        "en": "Sketch two simulations with nearly identical starting points. What would it take to trust a long-range forecast from either?",
+        "fa": "دو شبیه‌سازی با نقطهٔ شروع تقریباً یکسان را در نظر بگیرید. برای اعتماد به پیش‌بینی بلندمدتشان چه شواهدی لازم دارید؟"
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Disagreement over contact",
+        "fa": "اختلاف بر سر تماس"
+      },
+      "d": {
+        "en": "Give two groups the same verified message from space. What distinct questions would they ask before replying?",
+        "fa": "فرض کنید دو گروه پیام تأییدشدهٔ یکسانی از فضا دریافت می‌کنند. هر گروه پیش از پاسخ چه پرسش متفاوتی می‌پرسد؟"
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial reading guide. The themes and prompts offer ways to discuss the book.",
+    "fa": "این راهنمای خواندن، درون‌مایه‌ها و پرسش‌هایی برای گفت‌وگو دربارهٔ کتاب پیشنهاد می‌کند."
+  },
+  "flow": {
+    "en": [
+      "How first contact begins",
+      "A mystery about evidence",
+      "The world inside the game",
+      "From a game to a political question"
+    ],
+    "fa": [
+      "آغاز نخستین تماس",
+      "معمای شواهد",
+      "جهان درون بازی",
+      "از بازی تا پرسشی سیاسی"
+    ]
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anna Karenina — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "anna-karenina",
+    "folder": "19 - Stories & Society",
+    "groupNum": 19,
+    "group": {
+      "en": "Stories & Society",
+      "fa": "داستان و جامعه"
+    },
+    "author": {
+      "en": "Leo Tolstoy",
+      "fa": "لئو تولستوی"
+    },
+    "eyebrow_author": {
+      "en": "Leo Tolstoy",
+      "fa": "لئو تولستوی"
+    },
+    "book": {
+      "en": "Anna Karenina",
+      "fa": "آنا کارنینا"
+    },
+    "hero_title": {
+      "en": "Anna Karenina",
+      "fa": "آنا کارنینا"
+    },
+    "dek": {
+      "en": "In imperial Russia, Anna’s relationship with Vronsky puts love, family, and public standing in conflict. Alongside her story, Levin looks for a way to live with purpose through work, marriage, and faith.",
+      "fa": "در روسیهٔ تزاری، رابطهٔ آنا و ورونسکی عشق، خانواده و آبروی اجتماعی را در برابر هم قرار می‌دهد. در کنار سرگذشت آنا، لوین در کار، زندگی مشترک و ایمان به دنبال معنایی برای زندگی می‌گردد."
+    },
+    "published": {
+      "en": "1878",
+      "fa": "۱۸۷۸"
+    },
+    "discussion": true,
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "In imperial Russia, Anna’s relationship with Vronsky puts love, family, and public standing in conflict. Alongside her story, Levin looks for a way to live with purpose through work, marriage, and faith.",
+      "fa": "در روسیهٔ تزاری، رابطهٔ آنا و ورونسکی عشق، خانواده و آبروی اجتماعی را در برابر هم قرار می‌دهد. در کنار سرگذشت آنا، لوین در کار، زندگی مشترک و ایمان به دنبال معنایی برای زندگی می‌گردد."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Keep track of Anna’s relationship with Vronsky and Levin’s efforts to build a life with Kitty.",
+      "fa": "رابطهٔ آنا و ورونسکی را در کنار تلاش لوین برای ساختن زندگی با کیتی دنبال کنید."
+    }
+  },
+  "tldr": [
+    {
+      "en": "In imperial Russia, Anna’s relationship with Vronsky puts love, family, and public standing in conflict. Alongside her story, Levin looks for a way to live with purpose through work, marriage, and faith.",
+      "fa": "در روسیهٔ تزاری، رابطهٔ آنا و ورونسکی عشق، خانواده و آبروی اجتماعی را در برابر هم قرار می‌دهد. در کنار سرگذشت آنا، لوین در کار، زندگی مشترک و ایمان به دنبال معنایی برای زندگی می‌گردد."
+    },
+    {
+      "en": "The novel begins with the fallout from Stiva’s affair. Anna arrives to help reconcile him with Dolly, whose choices are shaped by the responsibilities of raising children.",
+      "fa": "رمان با آشفتگی پس از خیانت استیوا آغاز می‌شود. آنا برای آشتی‌دادن او و دالی می‌آید. مسئولیت بزرگ‌کردن بچه‌ها بر تصمیم دالی سنگینی می‌کند."
+    },
+    {
+      "en": "Stiva remains welcome in society after his infidelity. Anna’s relationship threatens her circle of acquaintances and her place in her son’s life, exposing the period’s unequal standards.",
+      "fa": "استیوا پس از خیانت همچنان در جمع پذیرفته می‌شود. رابطهٔ آنا هم معاشرت‌هایش را به خطر می‌اندازد و هم جایگاهش را در زندگی پسرش. واکنش‌ها نشان می‌دهد جامعه با زن و مرد یکسان برخورد نمی‌کند."
+    },
+    {
+      "en": "Levin turns questions about death, goodness, and faith over in his mind. Encounters in ordinary life help him articulate convictions he has struggled to reach by reasoning alone.",
+      "fa": "لوین مدام به مرگ، نیکی و ایمان فکر می‌کند. دیدارهای روزمره کمکش می‌کنند باورهایی را به زبان بیاورد که رسیدن به آن‌ها از راه استدلال برایش دشوار بوده است."
+    },
+    {
+      "en": "Tolstoy moves among people who interpret the same social world differently. A gesture that feels obvious to one character can mean something else to another.",
+      "fa": "تولستوی روایت را میان شخصیت‌هایی می‌گرداند که از یک جمع برداشت‌های متفاوتی دارند. حرکتی که برای یک نفر معنایی روشن دارد، برای دیگری می‌تواند معنای دیگری داشته باشد."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "A family under pressure",
+        "fa": "خانواده زیر فشار"
+      },
+      "gist": {
+        "en": "The novel begins with the fallout from Stiva’s affair. Anna arrives to help reconcile him with Dolly, whose choices are shaped by the responsibilities of raising children.",
+        "fa": "رمان با آشفتگی پس از خیانت استیوا آغاز می‌شود. آنا برای آشتی‌دادن او و دالی می‌آید. مسئولیت بزرگ‌کردن بچه‌ها بر تصمیم دالی سنگینی می‌کند."
+      },
+      "more": {
+        "en": "Anna first meets Vronsky at a railway station. A worker’s death interrupts the bustle and gives their first meeting an uneasy tone.",
+        "fa": "آنا نخستین بار ورونسکی را در ایستگاه قطار می‌بیند. مرگ یک کارگر همهمهٔ ایستگاه را قطع می‌کند و به دیدارشان حال‌وهوایی ناآرام می‌دهد."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Marriage and public judgment",
+        "fa": "ازدواج و قضاوت جمع"
+      },
+      "gist": {
+        "en": "Karenin responds to the growing scandal through the language of propriety, duty, and public appearances. His vocabulary shows how closely he ties his household to his official standing.",
+        "fa": "کارنین در برابر رسوایی‌ای که بالا می‌گیرد از آداب، وظیفه و حفظ ظاهر حرف می‌زند. از حرف‌هایش پیداست که زندگی خانوادگی و موقعیت رسمی‌اش را به هم گره زده است."
+      },
+      "more": {
+        "en": "Stiva remains welcome in society after his infidelity. Anna’s relationship threatens her circle of acquaintances and her place in her son’s life, exposing the period’s unequal standards.",
+        "fa": "استیوا پس از خیانت همچنان در جمع پذیرفته می‌شود. رابطهٔ آنا هم معاشرت‌هایش را به خطر می‌اندازد و هم جایگاهش را در زندگی پسرش. واکنش‌ها نشان می‌دهد جامعه با زن و مرد یکسان برخورد نمی‌کند."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Levin’s search",
+        "fa": "جست‌وجوی لوین"
+      },
+      "gist": {
+        "en": "Levin joins the peasants mowing his fields. Their pace and skill temporarily draw him out of self-conscious reflection and into the demands of shared physical work.",
+        "fa": "لوین کنار دهقانان زمینش را درو می‌کند. ریتم و مهارت آن‌ها برای مدتی او را از فکرکردن به خودش بیرون می‌آورد و به کار بدنیِ جمعی مشغول می‌کند."
+      },
+      "more": {
+        "en": "Kitty and Levin carry different expectations into marriage. Small household disputes and acts of care give their relationship much of its texture.",
+        "fa": "کیتی و لوین با انتظارهای متفاوتی وارد زندگی مشترک می‌شوند. اختلاف‌های کوچک خانه و مراقبت‌های روزمره است که رابطه‌شان را ملموس می‌کند."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "How Tolstoy tells the story",
+        "fa": "تولستوی چگونه روایت می‌کند؟"
+      },
+      "gist": {
+        "en": "Tolstoy moves among people who interpret the same social world differently. A gesture that feels obvious to one character can mean something else to another.",
+        "fa": "تولستوی روایت را میان شخصیت‌هایی می‌گرداند که از یک جمع برداشت‌های متفاوتی دارند. حرکتی که برای یک نفر معنایی روشن دارد، برای دیگری می‌تواند معنای دیگری داشته باشد."
+      },
+      "more": {
+        "en": "At Vronsky’s race, Tolstoy follows the rider’s concentration and the spectators’ reactions. The public setting makes Anna’s visible distress consequential.",
+        "fa": "در مسابقهٔ ورونسکی، تولستوی هم تمرکز سوارکار را دنبال می‌کند و هم واکنش تماشاگران را. در برابر این همه نگاه، اضطراب آنا پیامد پیدا می‌کند."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "The Oblonsky household",
+        "fa": "خانهٔ ابلونسکی‌ها"
+      },
+      "glabel": {
+        "en": "The Oblonsky household",
+        "fa": "خانهٔ ابلونسکی‌ها"
+      },
+      "principle": {
+        "en": "The novel begins with the fallout from Stiva’s affair. Anna arrives to help reconcile him with Dolly, whose choices are shaped by the responsibilities of raising children.",
+        "fa": "رمان با آشفتگی پس از خیانت استیوا آغاز می‌شود. آنا برای آشتی‌دادن او و دالی می‌آید. مسئولیت بزرگ‌کردن بچه‌ها بر تصمیم دالی سنگینی می‌کند."
+      },
+      "example": {
+        "en": "What work does Dolly have to do before the household can return to its daily routine?",
+        "fa": "تا زندگی خانه به روال عادی برگردد، چه کارهایی بر دوش دالی می‌افتد؟"
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "An encounter at the station",
+        "fa": "دیدار در ایستگاه"
+      },
+      "glabel": {
+        "en": "An encounter at the…",
+        "fa": "دیدار در ایستگاه"
+      },
+      "principle": {
+        "en": "Anna first meets Vronsky at a railway station. A worker’s death interrupts the bustle and gives their first meeting an uneasy tone.",
+        "fa": "آنا نخستین بار ورونسکی را در ایستگاه قطار می‌بیند. مرگ یک کارگر همهمهٔ ایستگاه را قطع می‌کند و به دیدارشان حال‌وهوایی ناآرام می‌دهد."
+      },
+      "example": {
+        "en": "Reread the meeting and mark the moment when its mood changes.",
+        "fa": "صحنهٔ دیدار را دوباره بخوانید و لحظه‌ای را پیدا کنید که حال‌وهوای آن عوض می‌شود."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Kitty at the ball",
+        "fa": "کیتی در مجلس رقص"
+      },
+      "glabel": {
+        "en": "Kitty at the ball",
+        "fa": "کیتی در مجلس رقص"
+      },
+      "principle": {
+        "en": "Kitty arrives expecting Vronsky’s attention. Watching him dance with Anna changes what she understands about her prospects and about Anna.",
+        "fa": "کیتی با این انتظار به مجلس می‌آید که ورونسکی به او توجه کند. تماشای رقص او با آنا، برداشت کیتی از آیندهٔ خودش و از آنا را عوض می‌کند."
+      },
+      "example": {
+        "en": "Find a gesture Kitty notices before she can name what has changed.",
+        "fa": "حرکتی را پیدا کنید که کیتی پیش از اینکه بفهمد چه اتفاقی افتاده به آن توجه می‌کند."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Karenin and appearances",
+        "fa": "کارنین و حفظ ظاهر"
+      },
+      "glabel": {
+        "en": "Karenin and appearances",
+        "fa": "کارنین و حفظ ظاهر"
+      },
+      "principle": {
+        "en": "Karenin responds to the growing scandal through the language of propriety, duty, and public appearances. His vocabulary shows how closely he ties his household to his official standing.",
+        "fa": "کارنین در برابر رسوایی‌ای که بالا می‌گیرد از آداب، وظیفه و حفظ ظاهر حرف می‌زند. از حرف‌هایش پیداست که زندگی خانوادگی و موقعیت رسمی‌اش را به هم گره زده است."
+      },
+      "example": {
+        "en": "Choose one exchange with Anna and identify the audience Karenin seems to have in mind.",
+        "fa": "یکی از گفت‌وگوهای کارنین با آنا را انتخاب کنید. به نظر می‌رسد کارنین نگران قضاوت چه کسانی است؟"
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Who pays for an affair",
+        "fa": "چه کسی تاوان رابطه را می‌دهد؟"
+      },
+      "glabel": {
+        "en": "Who pays for an affair",
+        "fa": "چه کسی تاوان رابطه را…"
+      },
+      "principle": {
+        "en": "Stiva remains welcome in society after his infidelity. Anna’s relationship threatens her circle of acquaintances and her place in her son’s life, exposing the period’s unequal standards.",
+        "fa": "استیوا پس از خیانت همچنان در جمع پذیرفته می‌شود. رابطهٔ آنا هم معاشرت‌هایش را به خطر می‌اندازد و هم جایگاهش را در زندگی پسرش. واکنش‌ها نشان می‌دهد جامعه با زن و مرد یکسان برخورد نمی‌کند."
+      },
+      "example": {
+        "en": "Pair an invitation or social encounter from each storyline. What does each scene allow its central character to do?",
+        "fa": "از هر خط داستانی صحنه‌ای از یک دعوت یا دیدار جمعی پیدا کنید. در هر صحنه، شخصیت اصلی چه آزادی عملی دارد؟"
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Motherhood and separation",
+        "fa": "مادری و جدایی"
+      },
+      "glabel": {
+        "en": "Motherhood and…",
+        "fa": "مادری و جدایی"
+      },
+      "principle": {
+        "en": "Anna’s bond with her son Seryozha raises the stakes of her decisions. The prospect of losing ordinary contact with him gives questions of marriage and reputation a daily cost.",
+        "fa": "دلبستگی آنا به پسرش سریوژا تصمیم‌هایش را دشوارتر می‌کند. احتمال اینکه دیگر نتواند هر روز او را ببیند، هزینهٔ ازدواج و آبرو را برایش ملموس می‌کند."
+      },
+      "example": {
+        "en": "Name one ordinary moment between mother and son that helps explain what Anna fears losing.",
+        "fa": "لحظه‌ای عادی میان مادر و پسر پیدا کنید که نشان دهد آنا می‌ترسد چه چیزی را از دست بدهد."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Mowing with the workers",
+        "fa": "درو در کنار کارگران"
+      },
+      "glabel": {
+        "en": "Mowing with the workers",
+        "fa": "درو در کنار کارگران"
+      },
+      "principle": {
+        "en": "Levin joins the peasants mowing his fields. Their pace and skill temporarily draw him out of self-conscious reflection and into the demands of shared physical work.",
+        "fa": "لوین کنار دهقانان زمینش را درو می‌کند. ریتم و مهارت آن‌ها برای مدتی او را از فکرکردن به خودش بیرون می‌آورد و به کار بدنیِ جمعی مشغول می‌کند."
+      },
+      "example": {
+        "en": "Pick a detail about rhythm or fatigue. How does it change the passage’s pace?",
+        "fa": "جزئیاتی دربارهٔ ریتم کار یا خستگی پیدا کنید. این جزئیات چه اثری بر سرعت روایت دارد؟"
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Marriage in everyday life",
+        "fa": "زندگی مشترک در روزمرگی"
+      },
+      "glabel": {
+        "en": "Marriage in everyday…",
+        "fa": "زندگی مشترک در روزمرگی"
+      },
+      "principle": {
+        "en": "Kitty and Levin carry different expectations into marriage. Small household disputes and acts of care give their relationship much of its texture.",
+        "fa": "کیتی و لوین با انتظارهای متفاوتی وارد زندگی مشترک می‌شوند. اختلاف‌های کوچک خانه و مراقبت‌های روزمره است که رابطه‌شان را ملموس می‌کند."
+      },
+      "example": {
+        "en": "Find a moment when care expressed through an action matters more to the scene than a declaration of love.",
+        "fa": "صحنه‌ای پیدا کنید که در آن یک کار کوچک برای مراقبت از دیگری از ابراز عشق گویاتر باشد."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Questions reason leaves open",
+        "fa": "پرسش‌های بی‌پاسخ عقل"
+      },
+      "glabel": {
+        "en": "Questions reason…",
+        "fa": "پرسش‌های بی‌پاسخ عقل"
+      },
+      "principle": {
+        "en": "Levin turns questions about death, goodness, and faith over in his mind. Encounters in ordinary life help him articulate convictions he has struggled to reach by reasoning alone.",
+        "fa": "لوین مدام به مرگ، نیکی و ایمان فکر می‌کند. دیدارهای روزمره کمکش می‌کنند باورهایی را به زبان بیاورد که رسیدن به آن‌ها از راه استدلال برایش دشوار بوده است."
+      },
+      "example": {
+        "en": "Trace one question Levin carries from a private reflection into an encounter with someone else.",
+        "fa": "یکی از پرسش‌های لوین را دنبال کنید و ببینید چگونه از فکرهای شخصی‌اش به دیدار یا گفت‌وگویی با دیگری راه پیدا می‌کند."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Changing points of view",
+        "fa": "تغییر زاویهٔ دید"
+      },
+      "glabel": {
+        "en": "Changing points of view",
+        "fa": "تغییر زاویهٔ دید"
+      },
+      "principle": {
+        "en": "Tolstoy moves among people who interpret the same social world differently. A gesture that feels obvious to one character can mean something else to another.",
+        "fa": "تولستوی روایت را میان شخصیت‌هایی می‌گرداند که از یک جمع برداشت‌های متفاوتی دارند. حرکتی که برای یک نفر معنایی روشن دارد، برای دیگری می‌تواند معنای دیگری داشته باشد."
+      },
+      "example": {
+        "en": "Tell the ballroom scene in two sentences from Kitty’s perspective and then from Anna’s.",
+        "fa": "صحنهٔ مجلس رقص را در دو جمله از نگاه کیتی و سپس از نگاه آنا تعریف کنید."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "The steeplechase",
+        "fa": "مسابقهٔ اسب‌دوانی"
+      },
+      "glabel": {
+        "en": "The steeplechase",
+        "fa": "مسابقهٔ اسب‌دوانی"
+      },
+      "principle": {
+        "en": "At Vronsky’s race, Tolstoy follows the rider’s concentration and the spectators’ reactions. The public setting makes Anna’s visible distress consequential.",
+        "fa": "در مسابقهٔ ورونسکی، تولستوی هم تمرکز سوارکار را دنبال می‌کند و هم واکنش تماشاگران را. در برابر این همه نگاه، اضطراب آنا پیامد پیدا می‌کند."
+      },
+      "example": {
+        "en": "Identify what someone in the stands learns about Anna from watching her watch the race.",
+        "fa": "ببینید کسی که روی سکوها آنا را موقع تماشای مسابقه زیر نظر دارد، از واکنش او چه می‌فهمد."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Parallel lives",
+        "fa": "زندگی‌های موازی"
+      },
+      "glabel": {
+        "en": "Parallel lives",
+        "fa": "زندگی‌های موازی"
+      },
+      "principle": {
+        "en": "The Anna and Levin plots return to intimacy, responsibility, and belonging through very different circumstances. Reading them together brings the characters’ unequal room to choose into view.",
+        "fa": "ماجراهای آنا و لوین در شرایطی بسیار متفاوت به صمیمیت، مسئولیت و تعلق برمی‌گردند. کنار هم خواندن آن‌ها روشن می‌کند که هر دو به یک اندازه حق انتخاب ندارند."
+      },
+      "example": {
+        "en": "Pair one family decision by Anna with one by Levin. What support is available to each person?",
+        "fa": "یکی از تصمیم‌های خانوادگی آنا را کنار تصمیمی از لوین بگذارید. هر کدام از حمایت چه کسانی برخوردار است؟"
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Reading lenses",
+      "fa": "زاویه‌های خواندن"
+    },
+    "principle": {
+      "en": "In imperial Russia, Anna’s relationship with Vronsky puts love, family, and public standing in conflict. Alongside her story, Levin looks for a way to live with purpose through work, marriage, and faith.",
+      "fa": "در روسیهٔ تزاری، رابطهٔ آنا و ورونسکی عشق، خانواده و آبروی اجتماعی را در برابر هم قرار می‌دهد. در کنار سرگذشت آنا، لوین در کار، زندگی مشترک و ایمان به دنبال معنایی برای زندگی می‌گردد."
+    },
+    "example": {
+      "en": "Write one sentence about what Anna wants when she leaves Moscow and another about what Levin wants from Kitty.",
+      "fa": "در یک جمله بنویسید آنا هنگام ترک مسکو چه می‌خواهد و در جمله‌ای دیگر بگویید خواستهٔ لوین از کیتی چیست."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Follow the two stories",
+        "fa": "دو داستان را دنبال کنید"
+      },
+      "body": {
+        "en": "Keep track of Anna’s relationship with Vronsky and Levin’s efforts to build a life with Kitty.",
+        "fa": "رابطهٔ آنا و ورونسکی را در کنار تلاش لوین برای ساختن زندگی با کیتی دنبال کنید."
+      },
+      "example": {
+        "en": "Write one sentence about what Anna wants when she leaves Moscow and another about what Levin wants from Kitty.",
+        "fa": "در یک جمله بنویسید آنا هنگام ترک مسکو چه می‌خواهد و در جمله‌ای دیگر بگویید خواستهٔ لوین از کیتی چیست."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Read a room",
+        "fa": "فضای یک جمع را بخوانید"
+      },
+      "body": {
+        "en": "Social rules emerge through invitations, glances, seating, and silences.",
+        "fa": "آداب و قواعد جمع از دعوت‌ها، نگاه‌ها، جای نشستن و سکوت‌ها معلوم می‌شود."
+      },
+      "example": {
+        "en": "At the ball, track where Kitty looks and whose attention she checks before the dancing ends.",
+        "fa": "در مجلس رقص دنبال کنید کیتی به کجا نگاه می‌کند و تا پیش از پایان رقص می‌خواهد توجه چه کسی را بسنجد."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Compare room for choice",
+        "fa": "آزادی انتخاب را مقایسه کنید"
+      },
+      "body": {
+        "en": "A similar longing can produce different choices depending on money, family duties, and the risk of exclusion.",
+        "fa": "آرزویی مشابه می‌تواند به انتخاب‌های متفاوت برسد. پول، مسئولیت خانوادگی و خطر طردشدن بر این انتخاب‌ها اثر می‌گذارند."
+      },
+      "example": {
+        "en": "Draw a simple map of the people Dolly and Anna could turn to when their households are in crisis.",
+        "fa": "نقشهٔ ساده‌ای از کسانی بکشید که دالی و آنا در بحران خانوادگی می‌توانند به آن‌ها رجوع کنند."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Notice how sympathy shifts",
+        "fa": "تغییر همدلی را دنبال کنید"
+      },
+      "body": {
+        "en": "A change of viewpoint can make someone’s conduct intelligible while leaving its effect on others in view.",
+        "fa": "تغییر زاویهٔ دید می‌تواند رفتار کسی را قابل‌فهم کند و هم‌زمان اثر همان رفتار را بر دیگران نشان دهد."
+      },
+      "example": {
+        "en": "Write down what Anna feels during the race and what Karenin can infer from the stands.",
+        "fa": "بنویسید آنا در طول مسابقه چه احساسی دارد و کارنین از روی سکوها چه برداشتی می‌تواند بکند."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Build a reading across plots",
+        "fa": "از دو خط داستانی به یک برداشت برسید"
+      },
+      "body": {
+        "en": "Test a reading of the novel against a passage from each storyline. Look for circumstances that complicate the claim.",
+        "fa": "برداشت خود را از رمان با صحنه‌ای از هر خط داستانی بسنجید. شرایطی را پیدا کنید که آن برداشت را پیچیده‌تر می‌کنند."
+      },
+      "example": {
+        "en": "If you read belonging as a source of freedom, compare the mowing scene with an occasion when being seen limits Anna’s choices.",
+        "fa": "اگر تعلق را مایهٔ آزادی می‌دانید، صحنهٔ درو را با موقعیتی مقایسه کنید که زیر نگاه دیگران بودن انتخاب‌های آنا را محدود می‌کند."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://www.penguinrandomhouse.com/books/530530/anna-karenina-by-leo-tolstoy/",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Kitty at the ball",
+        "fa": "کیتی در مجلس رقص"
+      },
+      "d": {
+        "en": "Find a gesture Kitty notices before she can name what has changed.",
+        "fa": "حرکتی را پیدا کنید که کیتی پیش از اینکه بفهمد چه اتفاقی افتاده به آن توجه می‌کند."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Motherhood and separation",
+        "fa": "مادری و جدایی"
+      },
+      "d": {
+        "en": "Name one ordinary moment between mother and son that helps explain what Anna fears losing.",
+        "fa": "لحظه‌ای عادی میان مادر و پسر پیدا کنید که نشان دهد آنا می‌ترسد چه چیزی را از دست بدهد."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Questions reason leaves open",
+        "fa": "پرسش‌های بی‌پاسخ عقل"
+      },
+      "d": {
+        "en": "Trace one question Levin carries from a private reflection into an encounter with someone else.",
+        "fa": "یکی از پرسش‌های لوین را دنبال کنید و ببینید چگونه از فکرهای شخصی‌اش به دیدار یا گفت‌وگویی با دیگری راه پیدا می‌کند."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Parallel lives",
+        "fa": "زندگی‌های موازی"
+      },
+      "d": {
+        "en": "Pair one family decision by Anna with one by Levin. What support is available to each person?",
+        "fa": "یکی از تصمیم‌های خانوادگی آنا را کنار تصمیمی از لوین بگذارید. هر کدام از حمایت چه کسانی برخوردار است؟"
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial reading guide. The themes and prompts offer ways to discuss the book.",
+    "fa": "این راهنمای خواندن، درون‌مایه‌ها و پرسش‌هایی برای گفت‌وگو دربارهٔ کتاب پیشنهاد می‌کند."
+  },
+  "flow": {
+    "en": [
+      "A family under pressure",
+      "Marriage and public judgment",
+      "Levin’s search",
+      "How Tolstoy tells the story"
+    ],
+    "fa": [
+      "خانواده زیر فشار",
+      "ازدواج و قضاوت جمع",
+      "جست‌وجوی لوین",
+      "تولستوی چگونه روایت می‌کند؟"
+    ]
+  }
+});
+</script>
+</body>
+</html>

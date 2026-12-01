@@ -54,7 +54,8 @@
     { key: 'sell',        en: 'Sell & market',       fa: 'فروش و بازاریابی' },
     { key: 'startup',     en: 'Start a company',     fa: 'راه‌اندازیِ شرکت' },
     { key: 'career',      en: 'Grow my career',      fa: 'رشدِ شغلی' },
-    { key: 'mindset',     en: 'Focus & mindset',     fa: 'تمرکز و ذهنیت' }
+    { key: 'mindset',     en: 'Focus & mindset',     fa: 'تمرکز و ذهنیت' },
+    { key: 'stories',     en: 'Explore stories & society', fa: 'داستان و جامعه را بشناس' }
   ];
 
   var TIMES = [
@@ -63,7 +64,7 @@
     { key: 'deep',     n: 8, en: 'A full path',   fa: 'مسیرِ کامل',  sub: { en: '~8 books', fa: '~۸ کتاب' } }
   ];
 
-  /* group-level defaults (groupNum 1..15) */
+  /* group-level defaults */
   var GROUP_TAGS = {
     1:  { intents: ['communicate'],          snr: ['junior', 'mid'],                     len: 2 },
     2:  { intents: ['build', 'career'],       snr: ['mid', 'senior', 'manager'],          len: 2 },
@@ -82,7 +83,8 @@
     15: { intents: ['mindset'],               snr: ['junior', 'mid', 'senior', 'manager'], len: 2 },
     16: { intents: ['mindset', 'lead', 'career'], snr: ['junior', 'mid', 'senior', 'manager'], len: 2 },
     17: { intents: ['build', 'strategy'],     snr: ['junior', 'mid', 'senior', 'manager'], len: 2 },
-    18: { intents: ['build', 'lead'],         snr: ['junior', 'mid', 'senior', 'manager'], len: 2 }
+    18: { intents: ['build', 'lead'],         snr: ['junior', 'mid', 'senior', 'manager'], len: 2 },
+    19: { intents: ['stories'],              snr: ['junior', 'mid', 'senior', 'manager'], len: 3 }
   };
 
   /* per-book overrides (only where the book differs from its group) */
@@ -122,7 +124,15 @@
     'scrum-twice-the-work-half-the-time': { intents: ['build', 'lead'], snr: ['junior', 'mid'], len: 1 },
     'the-phoenix-project':       { intents: ['build', 'lead'], snr: ['mid', 'senior', 'manager'], core: true, len: 3 },
     'the-mythical-man-month':    { intents: ['build', 'lead'], snr: ['mid', 'senior', 'manager'], core: true, len: 2 },
-    'project-management-beginners-guide': { intents: ['build', 'career'], snr: ['junior'], len: 2 }
+    'project-management-beginners-guide': { intents: ['build', 'career'], snr: ['junior'], len: 2 },
+    'competing-against-luck':     { intents: ['build', 'strategy'], core: true },
+    'how-to-measure-anything':   { intents: ['strategy', 'build'], len: 3 },
+    'sprint':                    { intents: ['build'], core: true },
+    'monetizing-innovation':     { intents: ['sell', 'strategy', 'build'] },
+    'atomic-habits':             { intents: ['mindset'], len: 1 },
+    'range':                     { intents: ['career', 'mindset'] },
+    'the-hard-thing-about-hard-things': { intents: ['lead', 'startup'], snr: ['senior', 'manager'] },
+    'the-power-broker':          { intents: ['stories', 'strategy'] }
   };
 
   function tagsFor(entry) {

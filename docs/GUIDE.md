@@ -27,7 +27,7 @@ Or, inside Claude Code, start the saved server (`.claude/launch.json` → `stati
 Each book page is a thin shell; all its content is in one inline `DATA` object.
 
 1. Open `NN - Group/<slug>.html` (e.g. `05 - Managing/high-output-management.html`).
-2. Edit the `window.DATA = { … }` object near the bottom. Every user-facing string
+2. Edit the object passed to `Book.mount({ … })` near the bottom. Every user-facing string
    is bilingual: `{ "en": "...", "fa": "..." }`.
 3. Save and refresh the browser. No rebuild needed.
 
@@ -37,7 +37,7 @@ You never touch `assets/book.css` or `assets/book.js` to edit a book.
 
 ## 3. Change the look or behavior of ALL books
 
-Because the 60 pages share the same runtime, edit once:
+Because book pages share the same runtime, edit once:
 
 - **Styles** → `assets/book.css`
 - **Rendering / interactions / nav / masthead** → `assets/book.js`
@@ -49,13 +49,14 @@ Because the 60 pages share the same runtime, edit once:
 ## 4. Add a new book
 
 1. Create `NN - Group/<slug>.html`. Easiest: copy an existing book page and replace
-   its `window.DATA`. Keep `DATA.meta.slug` equal to the filename (without `.html`).
+   its `Book.mount({ … })` payload. Keep `DATA.meta.slug` equal to the filename (without `.html`).
 2. Add the book to the `GROUPS` array in `index.html` (title, author, `why`, `href`).
-3. Regenerate the manifest so prev/next, the all-books overlay, and the wizard see it:
+3. Regenerate the manifest and Atlas so the new title can be found from each view:
    ```bash
    node tools/build-manifest.js
+   node tools/build-atlas.js
    ```
-4. Preview and confirm the new page renders and appears in the catalog + wizard.
+4. Preview and confirm the new page renders and appears in the catalog, Atlas, all-books overlay, and relevant wizard results.
 
 ---
 

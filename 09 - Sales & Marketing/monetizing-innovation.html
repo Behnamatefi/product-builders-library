@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monetizing Innovation — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "monetizing-innovation",
+    "folder": "09 - Sales & Marketing",
+    "groupNum": 9,
+    "group": {
+      "en": "Sales & Marketing",
+      "fa": "فروش و بازاریابی"
+    },
+    "author": {
+      "en": "Madhavan Ramanujam and Georg Tacke",
+      "fa": "ماداوان رامانوجام و گئورگ تاکه"
+    },
+    "eyebrow_author": {
+      "en": "Madhavan Ramanujam and Georg Tacke",
+      "fa": "ماداوان رامانوجام و گئورگ تاکه"
+    },
+    "book": {
+      "en": "Monetizing Innovation",
+      "fa": "درآمدزایی از نوآوری"
+    },
+    "hero_title": {
+      "en": "Monetizing Innovation",
+      "fa": "درآمدزایی از نوآوری"
+    },
+    "dek": {
+      "en": "Ramanujam and Tacke put willingness to pay at the start of product development and connect what customers value to segmentation, packaging, revenue models and launch decisions.",
+      "fa": "رامانوجام و تاکه بررسی تمایل به پرداخت را به آغاز توسعهٔ محصول می‌آورند و آنچه مشتری برایش ارزش قائل است به بخش‌بندی، بسته‌های محصول، مدل درآمدی و تصمیم‌های عرضه پیوند می‌زنند."
+    },
+    "published": {
+      "en": "2016",
+      "fa": "۲۰۱۶"
+    },
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "Ramanujam and Tacke put willingness to pay at the start of product development and connect what customers value to segmentation, packaging, revenue models and launch decisions.",
+      "fa": "رامانوجام و تاکه بررسی تمایل به پرداخت را به آغاز توسعهٔ محصول می‌آورند و آنچه مشتری برایش ارزش قائل است به بخش‌بندی، بسته‌های محصول، مدل درآمدی و تصمیم‌های عرضه پیوند می‌زنند."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Identify who approves spending and how they compare the new offer with existing options.",
+      "fa": "بفهمید چه کسی هزینه را تأیید می‌کند و پیشنهاد تازه را چطور با گزینه‌های فعلی می‌سنجد."
+    }
+  },
+  "tldr": [
+    {
+      "en": "Ramanujam and Tacke put willingness to pay at the start of product development and connect what customers value to segmentation, packaging, revenue models and launch decisions.",
+      "fa": "رامانوجام و تاکه بررسی تمایل به پرداخت را به آغاز توسعهٔ محصول می‌آورند و آنچه مشتری برایش ارزش قائل است به بخش‌بندی، بسته‌های محصول، مدل درآمدی و تصمیم‌های عرضه پیوند می‌زنند."
+    },
+    {
+      "en": "The authors recommend discussing willingness to pay while a concept can still change. Responses help reveal which outcomes customers value enough to fund.",
+      "fa": "نویسندگان پیشنهاد می‌کنند زمانی دربارهٔ تمایل به پرداخت گفت‌وگو کنید که هنوز می‌توان ایدهٔ محصول را تغییر داد. پاسخ‌ها نشان می‌دهند مشتری برای کدام نتیجه حاضر است بودجه بدهد."
+    },
+    {
+      "en": "Configuration and bundling let different segments buy the set of benefits that suits them. Feature preferences and trade-offs inform what belongs together.",
+      "fa": "چیدمان قابلیت‌ها و ساخت بسته به هر بخش اجازه می‌دهد مجموعهٔ مزایای مناسب خودش را بخرد. ترجیح‌ها و بده‌بستان‌های مشتری روشن می‌کنند چه قابلیت‌هایی باید کنار هم باشند."
+    },
+    {
+      "en": "The authors call a valuable innovation priced below its revenue potential a minivation. Underpricing can limit what a successful product earns.",
+      "fa": "نویسندگان برای نوآوری ارزشمندی که زیر ظرفیت درآمدی‌اش قیمت‌گذاری شده اصطلاح «نوآوری کم‌درآمد» را به کار می‌برند. قیمت پایین می‌تواند درآمد محصولی موفق را محدود کند."
+    },
+    {
+      "en": "Buyers pay for the benefits they understand and can defend internally. A value story connects the offer to their priorities.",
+      "fa": "خریدار برای مزایایی پول می‌دهد که می‌فهمد و می‌تواند در سازمانش از آن‌ها دفاع کند. توضیح ارزش، پیشنهاد محصول را به اولویت‌های او پیوند می‌دهد."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "Discover what customers will buy",
+        "fa": "فهمیدن اینکه مشتری چه می‌خرد"
+      },
+      "gist": {
+        "en": "The authors recommend discussing willingness to pay while a concept can still change. Responses help reveal which outcomes customers value enough to fund.",
+        "fa": "نویسندگان پیشنهاد می‌کنند زمانی دربارهٔ تمایل به پرداخت گفت‌وگو کنید که هنوز می‌توان ایدهٔ محصول را تغییر داد. پاسخ‌ها نشان می‌دهند مشتری برای کدام نتیجه حاضر است بودجه بدهد."
+      },
+      "more": {
+        "en": "A bundle bloated with unwanted features can become expensive and difficult to buy. The authors identify this as a recurring monetization failure.",
+        "fa": "بسته‌ای پر از امکانات ناخواسته می‌تواند گران شود و تصمیم خرید را دشوار کند. نویسندگان این وضعیت را یکی از شکست‌های تکرارشوندهٔ درآمدزایی می‌دانند."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Design the offer",
+        "fa": "طراحی پیشنهاد فروش"
+      },
+      "gist": {
+        "en": "Customers with similar demographics can value different outcomes. Segments built around needs and willingness to pay inform what to build and sell.",
+        "fa": "مشتریانی با ویژگی‌های جمعیت‌شناختی مشابه ممکن است برای نتیجه‌های متفاوتی ارزش قائل باشند. بخش‌بندی بر پایهٔ نیاز و تمایل به پرداخت به تصمیم دربارهٔ محصول و فروش کمک می‌کند."
+      },
+      "more": {
+        "en": "Configuration and bundling let different segments buy the set of benefits that suits them. Feature preferences and trade-offs inform what belongs together.",
+        "fa": "چیدمان قابلیت‌ها و ساخت بسته به هر بخش اجازه می‌دهد مجموعهٔ مزایای مناسب خودش را بخرد. ترجیح‌ها و بده‌بستان‌های مشتری روشن می‌کنند چه قابلیت‌هایی باید کنار هم باشند."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Build the business case",
+        "fa": "ساختن طرح توجیه اقتصادی"
+      },
+      "gist": {
+        "en": "A price strategy accounts for the product’s path after launch. Introductory choices affect future room to raise prices, move segments or add tiers.",
+        "fa": "راهبرد قیمت مسیر محصول پس از عرضه را در نظر می‌گیرد. انتخاب‌های آغازین روی امکان افزایش قیمت، تغییر بخش هدف یا افزودن سطح‌های تازه اثر می‌گذارند."
+      },
+      "more": {
+        "en": "A credible business case links the proposed price with likely buying volume and costs. Willingness-to-pay evidence helps test the chain of assumptions.",
+        "fa": "طرح توجیه اقتصادی معتبر، قیمت پیشنهادی را به حجم احتمالی خرید و هزینه‌ها وصل می‌کند. شواهد تمایل به پرداخت برای آزمودن زنجیرهٔ فرض‌ها به کار می‌آید."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "Launch and protect the price",
+        "fa": "عرضه و حفظ انسجام قیمت"
+      },
+      "gist": {
+        "en": "Buyers pay for the benefits they understand and can defend internally. A value story connects the offer to their priorities.",
+        "fa": "خریدار برای مزایایی پول می‌دهد که می‌فهمد و می‌تواند در سازمانش از آن‌ها دفاع کند. توضیح ارزش، پیشنهاد محصول را به اولویت‌های او پیوند می‌دهد."
+      },
+      "more": {
+        "en": "People interpret price through reference points, choice framing and emotion. The presentation of the same economic offer can change its appeal.",
+        "fa": "افراد قیمت را با توجه به نقطهٔ مرجع، شیوهٔ ارائهٔ گزینه‌ها و احساساتشان تفسیر می‌کنند. نحوهٔ ارائهٔ پیشنهادی با شرایط اقتصادی یکسان می‌تواند جذابیت آن را عوض کند."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "Willingness to pay",
+        "fa": "تمایل به پرداخت"
+      },
+      "glabel": {
+        "en": "Willingness to pay",
+        "fa": "تمایل به پرداخت"
+      },
+      "principle": {
+        "en": "The authors recommend discussing willingness to pay while a concept can still change. Responses help reveal which outcomes customers value enough to fund.",
+        "fa": "نویسندگان پیشنهاد می‌کنند زمانی دربارهٔ تمایل به پرداخت گفت‌وگو کنید که هنوز می‌توان ایدهٔ محصول را تغییر داد. پاسخ‌ها نشان می‌دهند مشتری برای کدام نتیجه حاضر است بودجه بدهد."
+      },
+      "tip": {
+        "en": "Show buyers two concepts at different prices and ask which they could justify against their current spend.",
+        "fa": "دو ایده را با قیمت‌های متفاوت نشان دهید و بپرسید مشتری کدام را با توجه به هزینهٔ فعلی‌اش می‌تواند توجیه کند."
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "Feature shock",
+        "fa": "شوک قابلیت‌ها"
+      },
+      "glabel": {
+        "en": "Feature shock",
+        "fa": "شوک قابلیت‌ها"
+      },
+      "principle": {
+        "en": "A bundle bloated with unwanted features can become expensive and difficult to buy. The authors identify this as a recurring monetization failure.",
+        "fa": "بسته‌ای پر از امکانات ناخواسته می‌تواند گران شود و تصمیم خرید را دشوار کند. نویسندگان این وضعیت را یکی از شکست‌های تکرارشوندهٔ درآمدزایی می‌دانند."
+      },
+      "tip": {
+        "en": "Ask buyers to remove two features from a proposed plan and explain whether the lower-priced version is easier to approve.",
+        "fa": "از خریداران بخواهید دو قابلیت را از بستهٔ پیشنهادی حذف کنند و بگویند آیا تأیید خرید نسخهٔ ارزان‌تر آسان‌تر می‌شود."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Hidden value and weak demand",
+        "fa": "ارزش پنهان و تقاضای ضعیف"
+      },
+      "glabel": {
+        "en": "Hidden value and weak…",
+        "fa": "ارزش پنهان و تقاضای…"
+      },
+      "principle": {
+        "en": "The book separates value left uncaptured by underpricing, promising ideas overlooked internally and products that buyers have little reason to want.",
+        "fa": "کتاب میان ارزشی که به‌دلیل قیمت‌گذاری پایین از دست می‌رود، ایده‌های امیدبخشی که در شرکت نادیده می‌مانند و محصولاتی که مشتری دلیل چندانی برای خریدشان ندارد تمایز می‌گذارد."
+      },
+      "tip": {
+        "en": "Review a stalled concept against paid pilot interest, likely price and its fit with the core business.",
+        "fa": "ایده‌ای متوقف‌شده را با علاقه به اجرای آزمایشی پولی، قیمت احتمالی و تناسبش با کسب‌وکار اصلی ارزیابی کنید."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Value-based segmentation",
+        "fa": "بخش‌بندی بر پایهٔ ارزش"
+      },
+      "glabel": {
+        "en": "Value-based…",
+        "fa": "بخش‌بندی بر پایهٔ ارزش"
+      },
+      "principle": {
+        "en": "Customers with similar demographics can value different outcomes. Segments built around needs and willingness to pay inform what to build and sell.",
+        "fa": "مشتریانی با ویژگی‌های جمعیت‌شناختی مشابه ممکن است برای نتیجه‌های متفاوتی ارزش قائل باشند. بخش‌بندی بر پایهٔ نیاز و تمایل به پرداخت به تصمیم دربارهٔ محصول و فروش کمک می‌کند."
+      },
+      "tip": {
+        "en": "Group logistics buyers by urgency and approval needs, then check whether the groups accept different price levels.",
+        "fa": "خریداران خدمات لجستیک را براساس فوریت و نیاز به تأیید گروه‌بندی کنید و ببینید گروه‌ها قیمت‌های متفاوتی می‌پذیرند یا نه."
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Packaging and bundles",
+        "fa": "ساخت بسته‌های محصول"
+      },
+      "glabel": {
+        "en": "Packaging and bundles",
+        "fa": "ساخت بسته‌های محصول"
+      },
+      "principle": {
+        "en": "Configuration and bundling let different segments buy the set of benefits that suits them. Feature preferences and trade-offs inform what belongs together.",
+        "fa": "چیدمان قابلیت‌ها و ساخت بسته به هر بخش اجازه می‌دهد مجموعهٔ مزایای مناسب خودش را بخرد. ترجیح‌ها و بده‌بستان‌های مشتری روشن می‌کنند چه قابلیت‌هایی باید کنار هم باشند."
+      },
+      "tip": {
+        "en": "Test whether bulk export and audit history belong together in a paid tier or serve different buyers.",
+        "fa": "بیازمایید خروجی انبوه و سابقهٔ ممیزی باید در یک طرح پولی کنار هم باشند یا به خریداران متفاوتی خدمت می‌کنند."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "How you charge",
+        "fa": "شیوهٔ دریافت هزینه"
+      },
+      "glabel": {
+        "en": "How you charge",
+        "fa": "شیوهٔ دریافت هزینه"
+      },
+      "principle": {
+        "en": "The charging basis can change adoption and revenue. Subscription, usage or transaction fees expose buyers to different costs as their use changes.",
+        "fa": "مبنای دریافت هزینه می‌تواند بر پذیرش محصول و درآمد اثر بگذارد. هزینهٔ اشتراک، مصرف یا تراکنش با تغییر میزان استفاده برای خریدار رفتار متفاوتی دارد."
+      },
+      "tip": {
+        "en": "Compare a monthly fee with a per-shipment fee for a seasonal retailer and a high-volume operator.",
+        "fa": "هزینهٔ ماهانه و هزینه به‌ازای ارسال را برای یک فروشگاه فصلی و یک کسب‌وکار پرتراکنش مقایسه کنید."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Pricing strategy over time",
+        "fa": "راهبرد قیمت در طول زمان"
+      },
+      "glabel": {
+        "en": "Pricing strategy over…",
+        "fa": "راهبرد قیمت در طول زمان"
+      },
+      "principle": {
+        "en": "A price strategy accounts for the product’s path after launch. Introductory choices affect future room to raise prices, move segments or add tiers.",
+        "fa": "راهبرد قیمت مسیر محصول پس از عرضه را در نظر می‌گیرد. انتخاب‌های آغازین روی امکان افزایش قیمت، تغییر بخش هدف یا افزودن سطح‌های تازه اثر می‌گذارند."
+      },
+      "tip": {
+        "en": "Model the effect of a launch discount on renewal prices and two planned package additions.",
+        "fa": "اثر تخفیف آغاز عرضه را بر قیمت تمدید و دو بسته‌ای که قرار است اضافه شوند محاسبه کنید."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Value, volume and cost",
+        "fa": "ارزش، حجم و هزینه"
+      },
+      "glabel": {
+        "en": "Value, volume and cost",
+        "fa": "ارزش، حجم و هزینه"
+      },
+      "principle": {
+        "en": "A credible business case links the proposed price with likely buying volume and costs. Willingness-to-pay evidence helps test the chain of assumptions.",
+        "fa": "طرح توجیه اقتصادی معتبر، قیمت پیشنهادی را به حجم احتمالی خرید و هزینه‌ها وصل می‌کند. شواهد تمایل به پرداخت برای آزمودن زنجیرهٔ فرض‌ها به کار می‌آید."
+      },
+      "tip": {
+        "en": "Model conversion, sales volume and support expense at three prices using evidence from real buyer conversations.",
+        "fa": "با شواهد گفت‌وگو با خریداران واقعی، نرخ تبدیل، حجم فروش و هزینهٔ پشتیبانی را در سه قیمت برآورد کنید."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "The risk of underpricing",
+        "fa": "ریسک قیمت‌گذاری پایین"
+      },
+      "glabel": {
+        "en": "The risk of…",
+        "fa": "ریسک قیمت‌گذاری پایین"
+      },
+      "principle": {
+        "en": "The authors call a valuable innovation priced below its revenue potential a minivation. Underpricing can limit what a successful product earns.",
+        "fa": "نویسندگان برای نوآوری ارزشمندی که زیر ظرفیت درآمدی‌اش قیمت‌گذاری شده اصطلاح «نوآوری کم‌درآمد» را به کار می‌برند. قیمت پایین می‌تواند درآمد محصولی موفق را محدود کند."
+      },
+      "tip": {
+        "en": "Estimate documented buyer savings and test a higher quote with qualified accounts.",
+        "fa": "صرفه‌جویی مستند خریدار را تخمین بزنید و به مشتریان واجد شرایط قیمت بالاتری پیشنهاد دهید."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Communicate customer value",
+        "fa": "بیان ارزش برای مشتری"
+      },
+      "glabel": {
+        "en": "Communicate customer…",
+        "fa": "بیان ارزش برای مشتری"
+      },
+      "principle": {
+        "en": "Buyers pay for the benefits they understand and can defend internally. A value story connects the offer to their priorities.",
+        "fa": "خریدار برای مزایایی پول می‌دهد که می‌فهمد و می‌تواند در سازمانش از آن‌ها دفاع کند. توضیح ارزش، پیشنهاد محصول را به اولویت‌های او پیوند می‌دهد."
+      },
+      "tip": {
+        "en": "Build a one-page case that shows hours saved and gives a buyer assumptions they can verify.",
+        "fa": "برگه‌ای یک‌صفحه‌ای بسازید که ساعت‌های صرفه‌جویی‌شده را نشان دهد و فرض‌هایی برای بررسی در اختیار خریدار بگذارد."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "Behavioral influences",
+        "fa": "اثر عوامل رفتاری"
+      },
+      "glabel": {
+        "en": "Behavioral influences",
+        "fa": "اثر عوامل رفتاری"
+      },
+      "principle": {
+        "en": "People interpret price through reference points, choice framing and emotion. The presentation of the same economic offer can change its appeal.",
+        "fa": "افراد قیمت را با توجه به نقطهٔ مرجع، شیوهٔ ارائهٔ گزینه‌ها و احساساتشان تفسیر می‌کنند. نحوهٔ ارائهٔ پیشنهادی با شرایط اقتصادی یکسان می‌تواند جذابیت آن را عوض کند."
+      },
+      "tip": {
+        "en": "Test whether buyers better understand a per-location price when they see the equivalent yearly total alongside it.",
+        "fa": "بسنجید آیا نمایش مبلغ معادل سالانه کنار هزینهٔ هر شعبه باعث می‌شود خریداران قیمت را بهتر بفهمند."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Pricing integrity",
+        "fa": "حفظ انسجام قیمت"
+      },
+      "glabel": {
+        "en": "Pricing integrity",
+        "fa": "حفظ انسجام قیمت"
+      },
+      "principle": {
+        "en": "The authors recommend controlling discounting and investigating weak demand before cutting price. Poor targeting or unclear value can produce the same symptom.",
+        "fa": "نویسندگان توصیه می‌کنند تخفیف‌ها را کنترل کنید و پیش از کاهش قیمت، علت ضعف تقاضا را بفهمید. هدف‌گیری ضعیف یا ارزش نامشخص هم می‌تواند همان علامت را ایجاد کند."
+      },
+      "tip": {
+        "en": "Review lost deals for buyer fit and objections before deciding whether to change price.",
+        "fa": "پیش از تصمیم دربارهٔ تغییر قیمت، تناسب مشتری و ایرادهای مطرح‌شده در معامله‌های ازدست‌رفته را بررسی کنید."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Main idea",
+      "fa": "ایدهٔ اصلی"
+    },
+    "principle": {
+      "en": "Ramanujam and Tacke put willingness to pay at the start of product development and connect what customers value to segmentation, packaging, revenue models and launch decisions.",
+      "fa": "رامانوجام و تاکه بررسی تمایل به پرداخت را به آغاز توسعهٔ محصول می‌آورند و آنچه مشتری برایش ارزش قائل است به بخش‌بندی، بسته‌های محصول، مدل درآمدی و تصمیم‌های عرضه پیوند می‌زنند."
+    },
+    "example": {
+      "en": "Ask a store manager where the budget for delivery analytics comes from and what it would replace.",
+      "fa": "از مدیر فروشگاه بپرسید بودجهٔ تحلیل ارسال از کجا می‌آید و این ابزار جایگزین چه هزینه‌ای می‌شود."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Start with the buyer’s budget",
+        "fa": "شروع از بودجهٔ خریدار"
+      },
+      "body": {
+        "en": "Identify who approves spending and how they compare the new offer with existing options.",
+        "fa": "بفهمید چه کسی هزینه را تأیید می‌کند و پیشنهاد تازه را چطور با گزینه‌های فعلی می‌سنجد."
+      },
+      "example": {
+        "en": "Ask a store manager where the budget for delivery analytics comes from and what it would replace.",
+        "fa": "از مدیر فروشگاه بپرسید بودجهٔ تحلیل ارسال از کجا می‌آید و این ابزار جایگزین چه هزینه‌ای می‌شود."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Test willingness to pay",
+        "fa": "آزمون تمایل به پرداخت"
+      },
+      "body": {
+        "en": "Use a concrete offer with an explicit price and ask buyers to explain the choice it forces.",
+        "fa": "پیشنهادی مشخص با قیمتی روشن ارائه کنید و از خریدار بخواهید توضیح دهد با دیدن آن چه تصمیمی می‌گیرد."
+      },
+      "example": {
+        "en": "Offer a paid pilot to five retailers and document which ones can approve it at the proposed price.",
+        "fa": "به پنج فروشگاه اجرای آزمایشی پولی پیشنهاد دهید و ثبت کنید کدام‌یک می‌توانند با همان قیمت تأییدش کنند."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Match packages to segments",
+        "fa": "تطبیق بسته با بخش مشتری"
+      },
+      "body": {
+        "en": "Use purchase evidence and desired outcomes to design distinct bundles and compare their acceptance.",
+        "fa": "از شواهد خرید و نتیجه‌های موردانتظار برای ساخت بسته‌های متمایز و مقایسهٔ پذیرش آن‌ها استفاده کنید."
+      },
+      "example": {
+        "en": "Test a basic tracking plan for small stores and a compliance plan for multi-location chains.",
+        "fa": "بستهٔ پایهٔ رهگیری را برای فروشگاه‌های کوچک و بستهٔ انطباق را برای زنجیره‌های چندشعبه‌ای آزمایش کنید."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Model revenue and cost together",
+        "fa": "مدل‌کردن هم‌زمان درآمد و هزینه"
+      },
+      "body": {
+        "en": "Estimate adoption, usage and margin under candidate pricing models. Investigate whichever assumption shifts the result most.",
+        "fa": "پذیرش، مصرف و حاشیهٔ سود را زیر مدل‌های پیشنهادی قیمت برآورد کنید. فرضی را بررسی کنید که بیشترین اثر را بر نتیجه دارد."
+      },
+      "example": {
+        "en": "Compare flat fees and per-shipment fees during both peak and off-season demand.",
+        "fa": "هزینهٔ ثابت و هزینه به‌ازای ارسال را هم در اوج تقاضا و هم در فصل کم‌فروش مقایسه کنید."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Diagnose the launch",
+        "fa": "عیب‌یابی پس از عرضه"
+      },
+      "body": {
+        "en": "Give the team a decision rule for changing messaging, target segment, configuration or price based on evidence from the funnel.",
+        "fa": "برای تیم قاعده‌ای تعیین کنید تا براساس شواهد مراحل فروش دربارهٔ تغییر پیام، بخش هدف، ترکیب بسته یا قیمت تصمیم بگیرد."
+      },
+      "example": {
+        "en": "If qualified buyers see the value but reject the minimum monthly commitment, test smaller usage blocks before changing rates.",
+        "fa": "اگر خریداران مناسب ارزش را می‌فهمند اما تعهد حداقلی ماهانه را رد می‌کنند، پیش از تغییر نرخ، بسته‌های مصرف کوچک‌تر را بیازمایید."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://www.wiley.com/en-gb/monetizing-innovation-how-smart-companies-design-the-product-around-the-price-p-9781119240860",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Hidden value and weak demand",
+        "fa": "ارزش پنهان و تقاضای ضعیف"
+      },
+      "d": {
+        "en": "Review a stalled concept against paid pilot interest, likely price and its fit with the core business.",
+        "fa": "ایده‌ای متوقف‌شده را با علاقه به اجرای آزمایشی پولی، قیمت احتمالی و تناسبش با کسب‌وکار اصلی ارزیابی کنید."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "How you charge",
+        "fa": "شیوهٔ دریافت هزینه"
+      },
+      "d": {
+        "en": "Compare a monthly fee with a per-shipment fee for a seasonal retailer and a high-volume operator.",
+        "fa": "هزینهٔ ماهانه و هزینه به‌ازای ارسال را برای یک فروشگاه فصلی و یک کسب‌وکار پرتراکنش مقایسه کنید."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "The risk of underpricing",
+        "fa": "ریسک قیمت‌گذاری پایین"
+      },
+      "d": {
+        "en": "Estimate documented buyer savings and test a higher quote with qualified accounts.",
+        "fa": "صرفه‌جویی مستند خریدار را تخمین بزنید و به مشتریان واجد شرایط قیمت بالاتری پیشنهاد دهید."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Pricing integrity",
+        "fa": "حفظ انسجام قیمت"
+      },
+      "d": {
+        "en": "Review lost deals for buyer fit and objections before deciding whether to change price.",
+        "fa": "پیش از تصمیم دربارهٔ تغییر قیمت، تناسب مشتری و ایرادهای مطرح‌شده در معامله‌های ازدست‌رفته را بررسی کنید."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial guide to selected ideas. The applications and examples illustrate ways to use them.",
+    "fa": "این راهنما به ایده‌هایی منتخب از کتاب می‌پردازد. کاربردها و مثال‌ها راه‌هایی برای استفاده از آن‌ها نشان می‌دهند."
+  },
+  "flow": {
+    "en": [
+      "Discover what customers will buy",
+      "Design the offer",
+      "Build the business case",
+      "Launch and protect the price"
+    ],
+    "fa": [
+      "فهمیدن اینکه مشتری چه می‌خرد",
+      "طراحی پیشنهاد فروش",
+      "ساختن طرح توجیه اقتصادی",
+      "عرضه و حفظ انسجام قیمت"
+    ]
+  }
+});
+</script>
+</body>
+</html>

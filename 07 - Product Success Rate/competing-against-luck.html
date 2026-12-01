@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Competing Against Luck — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "competing-against-luck",
+    "folder": "07 - Product Success Rate",
+    "groupNum": 7,
+    "group": {
+      "en": "Product Success Rate",
+      "fa": "نرخِ موفقیتِ محصول"
+    },
+    "author": {
+      "en": "Clayton M. Christensen, Taddy Hall, Karen Dillon & David S. Duncan",
+      "fa": "کلیتون ام. کریستنسن، تدی هال، کارن دیلون و دیوید اس. دانکن"
+    },
+    "eyebrow_author": {
+      "en": "Clayton M. Christensen, Taddy Hall, Karen Dillon & David S. Duncan",
+      "fa": "کلیتون ام. کریستنسن، تدی هال، کارن دیلون و دیوید اس. دانکن"
+    },
+    "book": {
+      "en": "Competing Against Luck",
+      "fa": "رقابت با شانس"
+    },
+    "hero_title": {
+      "en": "Competing Against Luck",
+      "fa": "رقابت با شانس"
+    },
+    "dek": {
+      "en": "Understand the progress customers seek in a specific situation, then design the whole experience around that job.",
+      "fa": "پیشرفتی را که مشتری در موقعیتی مشخص می‌خواهد بفهم، سپس کل تجربه را حول همان کار طراحی کن."
+    },
+    "published": {
+      "en": "2016",
+      "fa": "۲۰۱۶"
+    },
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "Understand the progress customers seek in a specific situation, then design the whole experience around that job.",
+      "fa": "پیشرفتی را که مشتری در موقعیتی مشخص می‌خواهد بفهم، سپس کل تجربه را حول همان کار طراحی کن."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Describe what changes in the customer’s situation when the product works.",
+      "fa": "توضیح بده وقتی محصول کارش را درست انجام می‌دهد، در وضعیت مشتری چه تغییری رخ می‌دهد."
+    }
+  },
+  "tldr": [
+    {
+      "en": "Understand the progress customers seek in a specific situation, then design the whole experience around that job.",
+      "fa": "پیشرفتی را که مشتری در موقعیتی مشخص می‌خواهد بفهم، سپس کل تجربه را حول همان کار طراحی کن."
+    },
+    {
+      "en": "A job is the progress a customer seeks in a particular circumstance. A product is one solution they can hire to make that progress.",
+      "fa": "کار، پیشرفتی است که مشتری در شرایطی مشخص می‌خواهد. محصول یکی از راه‌حل‌هایی است که می‌تواند برای رسیدن به آن انتخاب کند."
+    },
+    {
+      "en": "A competing solution can come from another category or from the customer’s own workaround.",
+      "fa": "راه‌حل رقیب می‌تواند محصولی از دسته‌ای دیگر یا راه‌حلی دست‌ساز باشد."
+    },
+    {
+      "en": "When a brand reliably does a job, its name can become a shortcut for the outcome a customer seeks.",
+      "fa": "وقتی برندی کاری را به‌شکلی قابل اتکا انجام می‌دهد، نامش می‌تواند یادآور فوری نتیجه‌ای شود که مشتری می‌خواهد."
+    },
+    {
+      "en": "A company can coordinate its teams around the same customer progress, including work that crosses departmental boundaries.",
+      "fa": "شرکت می‌تواند تیم‌هایش را حول پیشرفت مشترکی برای مشتری هماهنگ کند، حتی اگر کار از مرز واحدها بگذرد."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "Define the job",
+        "fa": "کار را تعریف کن"
+      },
+      "gist": {
+        "en": "A job is the progress a customer seeks in a particular circumstance. A product is one solution they can hire to make that progress.",
+        "fa": "کار، پیشرفتی است که مشتری در شرایطی مشخص می‌خواهد. محصول یکی از راه‌حل‌هایی است که می‌تواند برای رسیدن به آن انتخاب کند."
+      },
+      "more": {
+        "en": "The same person can hire the same product for different jobs at different times.",
+        "fa": "یک نفر می‌تواند محصولی یکسان را در زمان‌های مختلف برای کارهای مختلف انتخاب کند."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Find evidence of choice",
+        "fa": "برای انتخاب شواهد پیدا کن"
+      },
+      "gist": {
+        "en": "Customer choice leaves a timeline of events and trade-offs that can reveal why the change happened.",
+        "fa": "انتخاب مشتری ردّی از اتفاق‌ها و سبک‌سنگین کردن‌ها باقی می‌گذارد که می‌تواند دلیل تغییر را آشکار کند."
+      },
+      "more": {
+        "en": "A competing solution can come from another category or from the customer’s own workaround.",
+        "fa": "راه‌حل رقیب می‌تواند محصولی از دسته‌ای دیگر یا راه‌حلی دست‌ساز باشد."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Design the whole experience",
+        "fa": "کل تجربه را طراحی کن"
+      },
+      "gist": {
+        "en": "The purchase experience and the effort of getting started can be part of the job customers need help completing.",
+        "fa": "تجربهٔ خرید و زحمت شروع استفاده ممکن است بخشی از کاری باشد که مشتری برای انجامش کمک می‌خواهد."
+      },
+      "more": {
+        "en": "Even a promising new solution may feel risky when the existing routine is familiar.",
+        "fa": "حتی راه‌حل تازه‌ای که امیدبخش است می‌تواند در برابر روال آشنا پرریسک به نظر برسد."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "Organize around progress",
+        "fa": "سازمان را حول پیشرفت بچین"
+      },
+      "gist": {
+        "en": "A company can coordinate its teams around the same customer progress, including work that crosses departmental boundaries.",
+        "fa": "شرکت می‌تواند تیم‌هایش را حول پیشرفت مشترکی برای مشتری هماهنگ کند، حتی اگر کار از مرز واحدها بگذرد."
+      },
+      "more": {
+        "en": "Internal measures can displace the intended customer progress and encourage local improvements that break the overall experience.",
+        "fa": "شاخص‌های داخلی می‌توانند جای پیشرفت مورد نظر مشتری را بگیرند و بهبودهای موضعی‌ای بسازند که به کل تجربه آسیب می‌زنند."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "Desired progress",
+        "fa": "پیشرفت مطلوب"
+      },
+      "glabel": {
+        "en": "Desired progress",
+        "fa": "پیشرفت مطلوب"
+      },
+      "principle": {
+        "en": "A job is the progress a customer seeks in a particular circumstance. A product is one solution they can hire to make that progress.",
+        "fa": "کار، پیشرفتی است که مشتری در شرایطی مشخص می‌خواهد. محصول یکی از راه‌حل‌هایی است که می‌تواند برای رسیدن به آن انتخاب کند."
+      },
+      "tip": {
+        "en": "Ask a commuter what they hoped would change on the morning they switched breakfast.",
+        "fa": "از مسافری که هر روز به محل کار می‌رود بپرس صبحی که صبحانه‌اش را عوض کرد، امیدوار بود چه چیزی تغییر کند."
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "Circumstance",
+        "fa": "شرایط"
+      },
+      "glabel": {
+        "en": "Circumstance",
+        "fa": "شرایط"
+      },
+      "principle": {
+        "en": "The same person can hire the same product for different jobs at different times.",
+        "fa": "یک نفر می‌تواند محصولی یکسان را در زمان‌های مختلف برای کارهای مختلف انتخاب کند."
+      },
+      "tip": {
+        "en": "Compare why a customer buys a snack before work and why they buy it for a child after school.",
+        "fa": "دلیل خرید خوراکی پیش از کار را با خرید همان خوراکی برای فرزند بعد از مدرسه مقایسه کن."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Dimensions of progress",
+        "fa": "ابعاد پیشرفت"
+      },
+      "glabel": {
+        "en": "Dimensions of progress",
+        "fa": "ابعاد پیشرفت"
+      },
+      "principle": {
+        "en": "A choice can help with functional tasks, emotional needs, and how someone wants to be seen by others.",
+        "fa": "یک انتخاب ممکن است هم کار عملی را پیش ببرد، هم نیاز عاطفی را برآورده کند و هم بر تصویری که فرد می‌خواهد دیگران از او داشته باشند اثر بگذارد."
+      },
+      "tip": {
+        "en": "Map what a first-time buyer needs to complete, feel, and explain to their family.",
+        "fa": "مشخص کن خریدار تازه‌کار چه کاری باید انجام دهد، می‌خواهد چه حسی داشته باشد و چه چیزی را برای خانواده توضیح دهد."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Recent switches",
+        "fa": "تغییرهای اخیر"
+      },
+      "glabel": {
+        "en": "Recent switches",
+        "fa": "تغییرهای اخیر"
+      },
+      "principle": {
+        "en": "Customer choice leaves a timeline of events and trade-offs that can reveal why the change happened.",
+        "fa": "انتخاب مشتری ردّی از اتفاق‌ها و سبک‌سنگین کردن‌ها باقی می‌گذارد که می‌تواند دلیل تغییر را آشکار کند."
+      },
+      "tip": {
+        "en": "Reconstruct the week before a customer switched accounting tools.",
+        "fa": "رویدادهای هفتهٔ پیش از تغییر ابزار حسابداری مشتری را بازسازی کن."
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Alternatives",
+        "fa": "گزینه‌های جایگزین"
+      },
+      "glabel": {
+        "en": "Alternatives",
+        "fa": "گزینه‌های جایگزین"
+      },
+      "principle": {
+        "en": "A competing solution can come from another category or from the customer’s own workaround.",
+        "fa": "راه‌حل رقیب می‌تواند محصولی از دسته‌ای دیگر یا راه‌حلی دست‌ساز باشد."
+      },
+      "tip": {
+        "en": "Ask to see the spreadsheet and messages people use alongside their old service.",
+        "fa": "بخواه صفحه‌گسترده و پیام‌هایی را ببینی که افراد کنار سرویس قبلی استفاده می‌کنند."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Nonconsumption",
+        "fa": "استفاده نکردن"
+      },
+      "glabel": {
+        "en": "Nonconsumption",
+        "fa": "استفاده نکردن"
+      },
+      "principle": {
+        "en": "People without a current solution can expose barriers that products aimed at established users leave unresolved.",
+        "fa": "افرادی که راه‌حلی ندارند می‌توانند موانعی را نمایان کنند که محصولات ویژهٔ کاربران فعلی برطرف نکرده‌اند."
+      },
+      "tip": {
+        "en": "Talk to business owners who still avoid preparing cash forecasts.",
+        "fa": "با صاحبان کسب‌وکاری صحبت کن که هنوز از تهیهٔ پیش‌بینی نقدینگی صرف‌نظر می‌کنند."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Before and after purchase",
+        "fa": "پیش و پس از خرید"
+      },
+      "glabel": {
+        "en": "Before and after…",
+        "fa": "پیش و پس از خرید"
+      },
+      "principle": {
+        "en": "The purchase experience and the effort of getting started can be part of the job customers need help completing.",
+        "fa": "تجربهٔ خرید و زحمت شروع استفاده ممکن است بخشی از کاری باشد که مشتری برای انجامش کمک می‌خواهد."
+      },
+      "tip": {
+        "en": "Follow a trial user through import, the first useful output, and their decision to keep the service.",
+        "fa": "کاربر آزمایشی را از ورود داده تا اولین خروجی مفید و تصمیم به ادامهٔ استفاده دنبال کن."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Reduce switching anxiety",
+        "fa": "کاهش نگرانیِ تغییر"
+      },
+      "glabel": {
+        "en": "Reduce switching…",
+        "fa": "کاهش نگرانیِ تغییر"
+      },
+      "principle": {
+        "en": "Even a promising new solution may feel risky when the existing routine is familiar.",
+        "fa": "حتی راه‌حل تازه‌ای که امیدبخش است می‌تواند در برابر روال آشنا پرریسک به نظر برسد."
+      },
+      "tip": {
+        "en": "Offer a reversible sample import and show what will happen to the original files.",
+        "fa": "ورود آزمایشی و قابل برگشت داده‌ها را فراهم کن و نشان بده چه اتفاقی برای فایل‌های اصلی می‌افتد."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Purpose brand",
+        "fa": "برندِ پیوندخورده با هدف"
+      },
+      "glabel": {
+        "en": "Purpose brand",
+        "fa": "برندِ پیوندخورده با هدف"
+      },
+      "principle": {
+        "en": "When a brand reliably does a job, its name can become a shortcut for the outcome a customer seeks.",
+        "fa": "وقتی برندی کاری را به‌شکلی قابل اتکا انجام می‌دهد، نامش می‌تواند یادآور فوری نتیجه‌ای شود که مشتری می‌خواهد."
+      },
+      "tip": {
+        "en": "Write a positioning line that names the situation and the outcome people should associate with the service.",
+        "fa": "جمله‌ای برای جایگاه‌یابی بنویس که موقعیت و نتیجه‌ای را نام ببرد که می‌خواهی مردم به سرویس ربط دهند."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Job-aligned processes",
+        "fa": "فرایندهای هم‌راستا با کار مشتری"
+      },
+      "glabel": {
+        "en": "Job-aligned processes",
+        "fa": "فرایندهای هم‌راستا با…"
+      },
+      "principle": {
+        "en": "A company can coordinate its teams around the same customer progress, including work that crosses departmental boundaries.",
+        "fa": "شرکت می‌تواند تیم‌هایش را حول پیشرفت مشترکی برای مشتری هماهنگ کند، حتی اگر کار از مرز واحدها بگذرد."
+      },
+      "tip": {
+        "en": "Give sales and onboarding a shared measure of time to the first verified report.",
+        "fa": "به تیم فروش و راه‌اندازی شاخص مشترکی برای زمان رسیدن به اولین گزارش تأییدشده بده."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "Metric drift",
+        "fa": "انحراف شاخص"
+      },
+      "glabel": {
+        "en": "Metric drift",
+        "fa": "انحراف شاخص"
+      },
+      "principle": {
+        "en": "Internal measures can displace the intended customer progress and encourage local improvements that break the overall experience.",
+        "fa": "شاخص‌های داخلی می‌توانند جای پیشرفت مورد نظر مشتری را بگیرند و بهبودهای موضعی‌ای بسازند که به کل تجربه آسیب می‌زنند."
+      },
+      "tip": {
+        "en": "Compare signup volume with the share of customers who finish the task they signed up to do.",
+        "fa": "تعداد ثبت‌نام را با سهم مشتریانی مقایسه کن که کار مورد نظرشان را به پایان رسانده‌اند."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Test the job statement",
+        "fa": "بیانِ کار را بیازمای"
+      },
+      "glabel": {
+        "en": "Test the job statement",
+        "fa": "بیانِ کار را بیازمای"
+      },
+      "principle": {
+        "en": "A useful statement predicts which experience matters and where a change will improve customer progress.",
+        "fa": "بیان مفیدِ کار پیش‌بینی می‌کند کدام بخش تجربه اهمیت دارد و تغییر در کجا به پیشرفت مشتری کمک می‌کند."
+      },
+      "tip": {
+        "en": "Try a migration guarantee with recent switchers and record which anxieties remain.",
+        "fa": "ضمانت انتقال داده را با کسانی که تازه ابزارشان را عوض کرده‌اند بیازمای و ببین چه نگرانی‌هایی باقی می‌ماند."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Main idea",
+      "fa": "ایدهٔ اصلی"
+    },
+    "principle": {
+      "en": "Understand the progress customers seek in a specific situation, then design the whole experience around that job.",
+      "fa": "پیشرفتی را که مشتری در موقعیتی مشخص می‌خواهد بفهم، سپس کل تجربه را حول همان کار طراحی کن."
+    },
+    "example": {
+      "en": "A shop owner finishes a cash forecast in time to make Friday’s payment decision.",
+      "fa": "صاحب فروشگاه پیش‌بینی نقدینگی را به‌موقع تمام می‌کند تا دربارهٔ پرداخت جمعه تصمیم بگیرد."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Name the progress",
+        "fa": "پیشرفت را مشخص کن"
+      },
+      "body": {
+        "en": "Describe what changes in the customer’s situation when the product works.",
+        "fa": "توضیح بده وقتی محصول کارش را درست انجام می‌دهد، در وضعیت مشتری چه تغییری رخ می‌دهد."
+      },
+      "example": {
+        "en": "A shop owner finishes a cash forecast in time to make Friday’s payment decision.",
+        "fa": "صاحب فروشگاه پیش‌بینی نقدینگی را به‌موقع تمام می‌کند تا دربارهٔ پرداخت جمعه تصمیم بگیرد."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Rebuild the timeline",
+        "fa": "زمان‌بندی انتخاب را بازسازی کن"
+      },
+      "body": {
+        "en": "Interview someone who recently changed behavior and locate the first trigger, alternatives, doubts, and final choice.",
+        "fa": "با کسی که تازه رفتارش را عوض کرده گفت‌وگو کن و اولین محرک، گزینه‌ها، تردیدها و انتخاب نهایی را پیدا کن."
+      },
+      "example": {
+        "en": "Ask what happened the day the old spreadsheet stopped feeling good enough.",
+        "fa": "بپرس روزی که صفحه‌گستردهٔ قبلی دیگر کافی به نظر نمی‌رسید چه اتفاقی افتاد."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Map the barriers",
+        "fa": "موانع را ترسیم کن"
+      },
+      "body": {
+        "en": "Identify what holds people to their workaround and what gives a new solution pull.",
+        "fa": "مشخص کن چه چیزی افراد را به راه‌حل فعلی وابسته می‌کند و چه چیزی راه‌حل تازه را جذاب می‌کند."
+      },
+      "example": {
+        "en": "Watch a buyer try to turn their old records into a useful first report.",
+        "fa": "ببین یک خریدار چطور تلاش می‌کند از سوابق قبلی اولین گزارش مفیدش را بسازد."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Test a complete offer",
+        "fa": "پیشنهاد کامل را آزمایش کن"
+      },
+      "body": {
+        "en": "Prototype the decision to buy and the steps to first value as one continuous experience.",
+        "fa": "تصمیم خرید و گام‌های رسیدن به اولین نتیجهٔ مفید را در قالب تجربه‌ای پیوسته نمونه‌سازی کن."
+      },
+      "example": {
+        "en": "Test a trial with guided import and a real sample output.",
+        "fa": "نسخه‌ای آزمایشی با ورود مرحله‌به‌مرحلهٔ داده و خروجی نمونهٔ واقعی امتحان کن."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Align delivery across teams",
+        "fa": "تحویل را بین تیم‌ها هماهنگ کن"
+      },
+      "body": {
+        "en": "Set an outcome indicator and use it to inspect whether each department improves the same job.",
+        "fa": "شاخصی برای نتیجه تعیین کن و با آن ببین هر واحد چقدر به بهبود همان کار کمک می‌کند."
+      },
+      "example": {
+        "en": "Review whether qualified leads, successful imports, and usable forecasts move together.",
+        "fa": "بررسی کن آیا مشتریان بالقوهٔ مناسب، ورود موفق داده و پیش‌بینی‌های قابل استفاده با هم رشد می‌کنند."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://www.christenseninstitute.org/book/competing-against-luck/",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Dimensions of progress",
+        "fa": "ابعاد پیشرفت"
+      },
+      "d": {
+        "en": "Map what a first-time buyer needs to complete, feel, and explain to their family.",
+        "fa": "مشخص کن خریدار تازه‌کار چه کاری باید انجام دهد، می‌خواهد چه حسی داشته باشد و چه چیزی را برای خانواده توضیح دهد."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Nonconsumption",
+        "fa": "استفاده نکردن"
+      },
+      "d": {
+        "en": "Talk to business owners who still avoid preparing cash forecasts.",
+        "fa": "با صاحبان کسب‌وکاری صحبت کن که هنوز از تهیهٔ پیش‌بینی نقدینگی صرف‌نظر می‌کنند."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Purpose brand",
+        "fa": "برندِ پیوندخورده با هدف"
+      },
+      "d": {
+        "en": "Write a positioning line that names the situation and the outcome people should associate with the service.",
+        "fa": "جمله‌ای برای جایگاه‌یابی بنویس که موقعیت و نتیجه‌ای را نام ببرد که می‌خواهی مردم به سرویس ربط دهند."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Test the job statement",
+        "fa": "بیانِ کار را بیازمای"
+      },
+      "d": {
+        "en": "Try a migration guarantee with recent switchers and record which anxieties remain.",
+        "fa": "ضمانت انتقال داده را با کسانی که تازه ابزارشان را عوض کرده‌اند بیازمای و ببین چه نگرانی‌هایی باقی می‌ماند."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial guide to selected ideas. The applications and examples illustrate ways to use them.",
+    "fa": "این راهنما به ایده‌هایی منتخب از کتاب می‌پردازد. کاربردها و مثال‌ها راه‌هایی برای استفاده از آن‌ها نشان می‌دهند."
+  },
+  "flow": {
+    "en": [
+      "Define the job",
+      "Find evidence of choice",
+      "Design the whole experience",
+      "Organize around progress"
+    ],
+    "fa": [
+      "کار را تعریف کن",
+      "برای انتخاب شواهد پیدا کن",
+      "کل تجربه را طراحی کن",
+      "سازمان را حول پیشرفت بچین"
+    ]
+  }
+});
+</script>
+</body>
+</html>
