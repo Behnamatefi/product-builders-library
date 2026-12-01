@@ -66,6 +66,7 @@
     var svg = opts.svg;
     var host = opts.host || svg.parentNode;
     var P = opts.physics || {};
+    var draggableNodes = opts.draggableNodes !== false;
     var K_LINK = P.K_LINK != null ? P.K_LINK : 0.028;
     var K_HOME = P.K_HOME != null ? P.K_HOME : 0.012;
     var K_REPEL = P.K_REPEL != null ? P.K_REPEL : 210;
@@ -251,6 +252,10 @@
       clampCam(); applyCam();
       setTimeout(function () { live(false); }, 320);
     }
+    function fitFromControls() {
+      if (opts.onFit) opts.onFit();
+      else fit();
+    }
     function centerOn(wx, wy, wantK) {
       stopFit();
       panBounds = null;
@@ -393,7 +398,7 @@
     }
 
     /* ── physics ──────────────────────────────────────────────────────────── */
-    var SIM = { raf: null, on: !reduced };
+    var SIM = { raf: null, on: P.enabled !== false && !reduced };
     var dragNode = null, dragEl = null;
 
     /* The clamp box is the WORLD, never the camera — that separation is what
@@ -403,6 +408,7 @@
       n.y = clamp(n.y, world.y + n.r, world.y + world.h - n.r);
     }
     function simStep() {
+      if (P.enabled === false) return 0;
       var i, j, a, b, dx, dy, d, f, l;
       for (i = 0; i < links.length; i++) {
         l = links[i]; a = l.a; b = l.b; if (!a || !b) continue;
@@ -459,7 +465,7 @@
     /* ── pointer: drag, pan, pinch ────────────────────────────────────────── */
     var pts = {};              /* live pointers: id -> {x,y} client coords */
     var nPts = 0;
-    var dragId = null, panId = null, pinch = null, tapId = null;
+    var dragId = null, panId = null, pinch = null, tapId = null, tapNodeId = null;
     var moved = false, downAt = null, lastPt = null, lastPrev = null;
     var lastTap = 0, lastTapPt = null;
 
@@ -493,6 +499,7 @@
         freezeCamera();
         if (dragNode) endDrag(false);
         panId = null;
+        svg.style.cursor = '';
         var l = pointerList();
         startPinch(l[0], l[1]);
         return;
@@ -506,9 +513,9 @@
       moved = false; downAt = { x: e.clientX, y: e.clientY };
 
       var nodeEl = e.target.closest ? e.target.closest('.node') : null;
-      if (nodeEl) {
-        var n = idx[nodeEl.getAttribute('data-id')];
-        if (!n) return;
+      var n = nodeEl ? idx[nodeEl.getAttribute('data-id')] : null;
+      tapNodeId = n ? n.id : null;
+      if (n && draggableNodes) {
         freezeCamera();
         e.preventDefault();
         try { host.setPointerCapture(e.pointerId); } catch (err) {}
@@ -521,9 +528,8 @@
         return;
       }
 
-      /* Background. On touch, one finger belongs to the page — that is what
-         keeps the graph from being a scroll trap. In expand mode there is no
-         page behind it, so one finger pans. */
+      /* Background and fixed nodes share the same camera gestures. One
+         touch finger scrolls the page unless the graph is expanded. */
       if (e.pointerType === 'touch' && !expanded) return;
       freezeCamera();
       e.preventDefault();
@@ -533,11 +539,14 @@
     }
 
     function onMove(e) {
-      if (pts[e.pointerId]) { pts[e.pointerId].x = e.clientX; pts[e.pointerId].y = e.clientY; }
+      var previous = pts[e.pointerId];
+      if (!previous) return;
+      var dx = e.clientX - previous.x, dy = e.clientY - previous.y;
+      previous.x = e.clientX; previous.y = e.clientY;
 
       if (pinch) { movePinch(); return; }
 
-      if (downAt && !moved) {
+      if (tapId === e.pointerId && downAt && !moved) {
         var dd = Math.hypot(e.clientX - downAt.x, e.clientY - downAt.y);
         if (dd > TAP_SLOP) moved = true;
       }
@@ -555,12 +564,12 @@
         simWake();
         return;
       }
-      if (panId === e.pointerId) {
+      if (panId === e.pointerId && (moved || draggableNodes)) {
         stopFit();
         var r = svg.getBoundingClientRect();
         var s = r.width ? (stage.w / r.width) : 1;
-        tx += e.movementX != null ? e.movementX * s : 0;
-        ty += e.movementY != null ? e.movementY * s : 0;
+        tx += dx * s;
+        ty += dy * s;
         clampCam(); applyCam();
       }
     }
@@ -568,12 +577,12 @@
     function onUp(e) {
       if (!pts[e.pointerId]) return;
       var wasTap = !moved && tapId === e.pointerId && !pinch;
-      var tapNode = dragNode;
+      var tappedNode = tapNodeId;
 
       if (pinch && (e.pointerId === pinch.i1 || e.pointerId === pinch.i2)) pinch = null;
       if (dragId === e.pointerId) endDrag(true);
       if (panId === e.pointerId) { panId = null; svg.style.cursor = ''; }
-      if (tapId === e.pointerId) tapId = null;
+      if (tapId === e.pointerId) { tapId = null; tapNodeId = null; }
 
       delete pts[e.pointerId]; nPts = Math.max(0, nPts - 1);
       if (nPts === 0) { downAt = null; live(false); }
@@ -593,8 +602,8 @@
         } else {
           lastTap = now; lastTapPt = { x: e.clientX, y: e.clientY };
         }
-        if (tapNode && opts.onTap) opts.onTap(tapNode.id);
-        else if (!tapNode && opts.onBgTap) opts.onBgTap();
+        if (tappedNode != null && opts.onTap) opts.onTap(tappedNode);
+        else if (tappedNode == null && opts.onBgTap) opts.onBgTap();
       }
     }
 
@@ -606,7 +615,7 @@
       if (pinch && (e.pointerId === pinch.i1 || e.pointerId === pinch.i2)) pinch = null;
       if (dragId === e.pointerId) endDrag(false);
       if (panId === e.pointerId) { panId = null; svg.style.cursor = ''; }
-      if (tapId === e.pointerId) tapId = null;
+      if (tapId === e.pointerId) { tapId = null; tapNodeId = null; }
       delete pts[e.pointerId]; nPts = Math.max(0, nPts - 1);
       if (nPts === 0) { downAt = null; live(false); }
     }
@@ -688,7 +697,7 @@
          Mirroring is a list convention, not a map one. */
       if (e.key === '+' || e.key === '=') { e.preventDefault(); zoomBy(1.4); }
       else if (e.key === '-' || e.key === '_') { e.preventDefault(); zoomBy(1 / 1.4); }
-      else if (e.key === '0') { e.preventDefault(); fit(); }
+      else if (e.key === '0') { e.preventDefault(); fitFromControls(); }
       else if (e.key === 'ArrowLeft') { e.preventDefault(); panBy(step, 0); }
       else if (e.key === 'ArrowRight') { e.preventDefault(); panBy(-step, 0); }
       else if (e.key === 'ArrowUp') { e.preventDefault(); panBy(0, step); }
@@ -713,7 +722,7 @@
           var z = b.getAttribute('data-z');
           if (z === 'in') zoomBy(1.4);
           else if (z === 'out') zoomBy(1 / 1.4);
-          else if (z === 'fit') fit();
+          else if (z === 'fit') fitFromControls();
           else toggleExpand();
           engage(true);
         });
@@ -723,7 +732,7 @@
     function syncButtons() {
       if (els.in) els.in.disabled = k >= MAX_K - 0.001;
       if (els.out) els.out.disabled = k <= MIN_K + 0.001;
-      if (els.fit) els.fit.disabled = k <= MIN_K + 0.001;
+      if (els.fit) els.fit.disabled = !opts.onFit && k <= MIN_K + 0.001;
     }
     function setStrings(s) {
       S = s || S;

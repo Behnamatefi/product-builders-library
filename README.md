@@ -20,9 +20,10 @@ Click any book to open its page. Each page is offline-ready and gives you:
 - a **library navigation header** — jump home, step to the previous/next book, or open the **“All books”** overlay to reach any book by group
 - an **EN / فارسی** language toggle and a **dark / light** theme toggle (both remembered across the whole library).
 
-Open the **Atlas** from the catalog to browse books by category or search by
-title or author. Selecting a book fits its category on the map and reveals an
-**Open book** link to its reading guide. Use **Overview** to return to the full map.
+Open the **Atlas** from the catalog and select a category hub on the map or
+search by title, author, or category. Selecting a book fits its category and
+every directly related book on the map. Choose **Open book** for the reading
+guide, or use the circular arrow to reset the map.
 
 If a book helps you, buy it and read it.
 
