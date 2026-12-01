@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hooked — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "hooked",
+    "folder": "07 - Product Success Rate",
+    "groupNum": 7,
+    "group": {
+      "en": "Product Success Rate",
+      "fa": "نرخِ موفقیتِ محصول"
+    },
+    "author": {
+      "en": "Nir Eyal with Ryan Hoover",
+      "fa": "نیر ایال با همکاری رایان هوور"
+    },
+    "eyebrow_author": {
+      "en": "Nir Eyal with Ryan Hoover",
+      "fa": "نیر ایال با همکاری رایان هوور"
+    },
+    "book": {
+      "en": "Hooked",
+      "fa": "قلاب"
+    },
+    "hero_title": {
+      "en": "Hooked",
+      "fa": "قلاب"
+    },
+    "dek": {
+      "en": "The Hook Model describes how a trigger, action, variable reward, and investment can make a useful behavior repeat.",
+      "fa": "مدل قلاب توضیح می‌دهد که محرک، اقدام، پاداش متغیر و سرمایه‌گذاری کاربر چگونه می‌توانند یک رفتار مفید را تکرارپذیر کنند."
+    },
+    "published": {
+      "en": "2014",
+      "fa": "۲۰۱۴"
+    },
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "The Hook Model describes how a trigger, action, variable reward, and investment can make a useful behavior repeat.",
+      "fa": "مدل قلاب توضیح می‌دهد که محرک، اقدام، پاداش متغیر و سرمایه‌گذاری کاربر چگونه می‌توانند یک رفتار مفید را تکرارپذیر کنند."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Pick one recurring action and map the cue, the action, the reward, and what the person leaves behind.",
+      "fa": "یک رفتار تکرارشونده را انتخاب کن و محرک، اقدام، پاداش و چیزی را که فرد باقی می‌گذارد مشخص کن."
+    }
+  },
+  "tldr": [
+    {
+      "en": "The Hook Model describes how a trigger, action, variable reward, and investment can make a useful behavior repeat.",
+      "fa": "مدل قلاب توضیح می‌دهد که محرک، اقدام، پاداش متغیر و سرمایه‌گذاری کاربر چگونه می‌توانند یک رفتار مفید را تکرارپذیر کنند."
+    },
+    {
+      "en": "An external trigger tells someone what to do next through a cue in their environment.",
+      "fa": "محرک بیرونی با نشانه‌ای در محیط به فرد می‌گوید قدم بعدی چیست."
+    },
+    {
+      "en": "A cue can lead to action when the person wants the outcome and the required behavior is easy enough.",
+      "fa": "نشانه زمانی به اقدام می‌انجامد که فرد خواهان نتیجه باشد و انجام رفتار به اندازهٔ کافی ساده باشد."
+    },
+    {
+      "en": "Rewards of the self involve competence, completion, and personal progress.",
+      "fa": "پاداش فردی از احساس توانمندی، به پایان رساندن کار و دیدن پیشرفت شخصی می‌آید."
+    },
+    {
+      "en": "Past contributions can make the product more useful on the next visit, for example through a library of saved work.",
+      "fa": "مشارکت قبلی می‌تواند استفادهٔ بعدی از محصول را مفیدتر کند، مثلاً از راه مجموعه‌ای از کارهای ذخیره‌شده."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "Trigger",
+        "fa": "محرک"
+      },
+      "gist": {
+        "en": "An external trigger tells someone what to do next through a cue in their environment.",
+        "fa": "محرک بیرونی با نشانه‌ای در محیط به فرد می‌گوید قدم بعدی چیست."
+      },
+      "more": {
+        "en": "An internal trigger comes from an association with a feeling or routine. Repetition can make it more reliable than an alert.",
+        "fa": "محرک درونی از پیوندی با یک احساس یا کار روزمره می‌آید. تکرار می‌تواند آن را به نشانه‌ای قابل اتکاتر از اعلان تبدیل کند."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Action",
+        "fa": "اقدام"
+      },
+      "gist": {
+        "en": "The action is the simple behavior someone takes in anticipation of a reward.",
+        "fa": "اقدام همان کار ساده‌ای است که فرد به انتظار پاداش انجام می‌دهد."
+      },
+      "more": {
+        "en": "A cue can lead to action when the person wants the outcome and the required behavior is easy enough.",
+        "fa": "نشانه زمانی به اقدام می‌انجامد که فرد خواهان نتیجه باشد و انجام رفتار به اندازهٔ کافی ساده باشد."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Variable reward",
+        "fa": "پاداش متغیر"
+      },
+      "gist": {
+        "en": "The book groups social recognition and connection under rewards of the tribe.",
+        "fa": "کتاب تأیید و ارتباط اجتماعی را در دستهٔ پاداش‌های جمعی قرار می‌دهد."
+      },
+      "more": {
+        "en": "Rewards of the hunt come from seeking and finding useful information or other resources.",
+        "fa": "پاداش جست‌وجو از تلاش برای یافتن اطلاعات مفید یا منابع دیگر به دست می‌آید."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "Investment and responsibility",
+        "fa": "سرمایه‌گذاری و مسئولیت"
+      },
+      "gist": {
+        "en": "Past contributions can make the product more useful on the next visit, for example through a library of saved work.",
+        "fa": "مشارکت قبلی می‌تواند استفادهٔ بعدی از محصول را مفیدتر کند، مثلاً از راه مجموعه‌ای از کارهای ذخیره‌شده."
+      },
+      "more": {
+        "en": "An investment can set up a future cue, as when a question a user posts later gets a reply.",
+        "fa": "سرمایه‌گذاری می‌تواند زمینهٔ محرک بعدی را فراهم کند، مثل وقتی پرسش کاربر بعداً پاسخ می‌گیرد."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "External prompts",
+        "fa": "محرک بیرونی"
+      },
+      "glabel": {
+        "en": "External prompts",
+        "fa": "محرک بیرونی"
+      },
+      "principle": {
+        "en": "An external trigger tells someone what to do next through a cue in their environment.",
+        "fa": "محرک بیرونی با نشانه‌ای در محیط به فرد می‌گوید قدم بعدی چیست."
+      },
+      "tip": {
+        "en": "Set an opt-in reminder at the time a user chose to practice.",
+        "fa": "برای همان زمانی که کاربر برای تمرین انتخاب کرده، یادآوریِ اختیاری تنظیم کن."
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "Internal associations",
+        "fa": "تداعی درونی"
+      },
+      "glabel": {
+        "en": "Internal associations",
+        "fa": "تداعی درونی"
+      },
+      "principle": {
+        "en": "An internal trigger comes from an association with a feeling or routine. Repetition can make it more reliable than an alert.",
+        "fa": "محرک درونی از پیوندی با یک احساس یا کار روزمره می‌آید. تکرار می‌تواند آن را به نشانه‌ای قابل اتکاتر از اعلان تبدیل کند."
+      },
+      "tip": {
+        "en": "Interview learners about what they do when they have ten idle minutes.",
+        "fa": "از یادگیرندگان بپرس وقتی ده دقیقه وقت آزاد دارند چه می‌کنند."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Context fit",
+        "fa": "تناسب با موقعیت"
+      },
+      "glabel": {
+        "en": "Context fit",
+        "fa": "تناسب با موقعیت"
+      },
+      "principle": {
+        "en": "A cue works when it arrives in a situation where the person has a reason and a real opportunity to act.",
+        "fa": "نشانه وقتی مؤثر است که فرد در آن موقعیت هم دلیلی برای اقدام داشته باشد و هم واقعاً بتواند اقدام کند."
+      },
+      "tip": {
+        "en": "Compare a cue after class with one during the commute.",
+        "fa": "نشانه‌ای را که بعد از کلاس می‌رسد با نشانه‌ای در مسیر رفت‌وآمد مقایسه کن."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "The smallest behavior",
+        "fa": "کوچک‌ترین رفتار"
+      },
+      "glabel": {
+        "en": "The smallest behavior",
+        "fa": "کوچک‌ترین رفتار"
+      },
+      "principle": {
+        "en": "The action is the simple behavior someone takes in anticipation of a reward.",
+        "fa": "اقدام همان کار ساده‌ای است که فرد به انتظار پاداش انجام می‌دهد."
+      },
+      "tip": {
+        "en": "Let someone preview a saved exercise in one tap.",
+        "fa": "بگذار کاربر تمرین ذخیره‌شده را با یک لمس ببیند."
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Ability and motivation",
+        "fa": "توانایی و انگیزه"
+      },
+      "glabel": {
+        "en": "Ability and motivation",
+        "fa": "توانایی و انگیزه"
+      },
+      "principle": {
+        "en": "A cue can lead to action when the person wants the outcome and the required behavior is easy enough.",
+        "fa": "نشانه زمانی به اقدام می‌انجامد که فرد خواهان نتیجه باشد و انجام رفتار به اندازهٔ کافی ساده باشد."
+      },
+      "tip": {
+        "en": "Count the steps from a reminder to the first practice question.",
+        "fa": "تعداد قدم‌ها از یادآوری تا اولین سؤال تمرین را بشمار."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Friction audit",
+        "fa": "بررسی موانع"
+      },
+      "glabel": {
+        "en": "Friction audit",
+        "fa": "بررسی موانع"
+      },
+      "principle": {
+        "en": "Time, effort, unfamiliarity, and distraction can all make the proposed action feel harder.",
+        "fa": "زمان، زحمت، ناآشنایی و حواس‌پرتی می‌توانند انجام اقدام را دشوارتر کنند."
+      },
+      "tip": {
+        "en": "Observe new users reopening a half-finished lesson and note where they pause.",
+        "fa": "هنگام باز کردن دوبارهٔ یک درس نیمه‌تمام، کاربران تازه را مشاهده کن و مکث‌هایشان را یادداشت کن."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Social rewards",
+        "fa": "پاداش اجتماعی"
+      },
+      "glabel": {
+        "en": "Social rewards",
+        "fa": "پاداش اجتماعی"
+      },
+      "principle": {
+        "en": "The book groups social recognition and connection under rewards of the tribe.",
+        "fa": "کتاب تأیید و ارتباط اجتماعی را در دستهٔ پاداش‌های جمعی قرار می‌دهد."
+      },
+      "tip": {
+        "en": "Give learners the option to exchange specific feedback with peers.",
+        "fa": "به یادگیرندگان امکان بده در صورت تمایل با همتایان بازخورد مشخص ردوبدل کنند."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Discovery rewards",
+        "fa": "پاداش کشف"
+      },
+      "glabel": {
+        "en": "Discovery rewards",
+        "fa": "پاداش کشف"
+      },
+      "principle": {
+        "en": "Rewards of the hunt come from seeking and finding useful information or other resources.",
+        "fa": "پاداش جست‌وجو از تلاش برای یافتن اطلاعات مفید یا منابع دیگر به دست می‌آید."
+      },
+      "tip": {
+        "en": "Offer a relevant challenge that changes with the skill someone is learning.",
+        "fa": "تمرینی مرتبط پیشنهاد کن که همراه با مهارتی که فرد می‌آموزد تغییر کند."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Mastery rewards",
+        "fa": "پاداش تسلط"
+      },
+      "glabel": {
+        "en": "Mastery rewards",
+        "fa": "پاداش تسلط"
+      },
+      "principle": {
+        "en": "Rewards of the self involve competence, completion, and personal progress.",
+        "fa": "پاداش فردی از احساس توانمندی، به پایان رساندن کار و دیدن پیشرفت شخصی می‌آید."
+      },
+      "tip": {
+        "en": "Show which problem the learner can now solve on their own.",
+        "fa": "نشان بده یادگیرنده حالا کدام مسئله را می‌تواند به‌تنهایی حل کند."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Stored value",
+        "fa": "ارزش انباشته"
+      },
+      "glabel": {
+        "en": "Stored value",
+        "fa": "ارزش انباشته"
+      },
+      "principle": {
+        "en": "Past contributions can make the product more useful on the next visit, for example through a library of saved work.",
+        "fa": "مشارکت قبلی می‌تواند استفادهٔ بعدی از محصول را مفیدتر کند، مثلاً از راه مجموعه‌ای از کارهای ذخیره‌شده."
+      },
+      "tip": {
+        "en": "Let learners save examples in a collection they can export.",
+        "fa": "بگذار یادگیرندگان مثال‌ها را در مجموعه‌ای ذخیره کنند که امکان خروجی گرفتن از آن هست."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "The next trigger",
+        "fa": "محرک بعدی"
+      },
+      "glabel": {
+        "en": "The next trigger",
+        "fa": "محرک بعدی"
+      },
+      "principle": {
+        "en": "An investment can set up a future cue, as when a question a user posts later gets a reply.",
+        "fa": "سرمایه‌گذاری می‌تواند زمینهٔ محرک بعدی را فراهم کند، مثل وقتی پرسش کاربر بعداً پاسخ می‌گیرد."
+      },
+      "tip": {
+        "en": "Offer a notification specifically for replies to a thread the user follows.",
+        "fa": "فقط برای پاسخ‌های گفت‌وگویی که کاربر دنبال می‌کند، امکان دریافت اعلان بده."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Ethical use",
+        "fa": "کاربرد اخلاقی"
+      },
+      "glabel": {
+        "en": "Ethical use",
+        "fa": "کاربرد اخلاقی"
+      },
+      "principle": {
+        "en": "Eyal’s manipulation matrix asks whether the maker uses the product and believes it improves users’ lives.",
+        "fa": "ماتریس دست‌کاری ایال می‌پرسد آیا سازنده خودش از محصول استفاده می‌کند و آیا باور دارد محصول زندگی کاربران را بهتر می‌کند."
+      },
+      "tip": {
+        "en": "Track whether users accomplish the goal they chose and make reminders easy to stop.",
+        "fa": "بسنج که آیا کاربران به هدفی که خودشان انتخاب کرده‌اند می‌رسند و قطع یادآوری‌ها را ساده کن."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Main idea",
+      "fa": "ایدهٔ اصلی"
+    },
+    "principle": {
+      "en": "The Hook Model describes how a trigger, action, variable reward, and investment can make a useful behavior repeat.",
+      "fa": "مدل قلاب توضیح می‌دهد که محرک، اقدام، پاداش متغیر و سرمایه‌گذاری کاربر چگونه می‌توانند یک رفتار مفید را تکرارپذیر کنند."
+    },
+    "example": {
+      "en": "A learner opens a saved exercise, sees progress, and flags the next challenge.",
+      "fa": "یادگیرنده تمرین ذخیره‌شده را باز می‌کند، پیشرفتش را می‌بیند و تمرین بعدی را علامت می‌زند."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Trace the cycle",
+        "fa": "چرخه را دنبال کن"
+      },
+      "body": {
+        "en": "Pick one recurring action and map the cue, the action, the reward, and what the person leaves behind.",
+        "fa": "یک رفتار تکرارشونده را انتخاب کن و محرک، اقدام، پاداش و چیزی را که فرد باقی می‌گذارد مشخص کن."
+      },
+      "example": {
+        "en": "A learner opens a saved exercise, sees progress, and flags the next challenge.",
+        "fa": "یادگیرنده تمرین ذخیره‌شده را باز می‌کند، پیشرفتش را می‌بیند و تمرین بعدی را علامت می‌زند."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Find the situation",
+        "fa": "موقعیت را پیدا کن"
+      },
+      "body": {
+        "en": "Ask for a recent instance of the need and identify where it arose.",
+        "fa": "بخواه فرد آخرین باری را که چنین نیازی داشته شرح دهد و موقعیتش را دقیق کن."
+      },
+      "example": {
+        "en": "Find out where learners were the last time they wanted a short review.",
+        "fa": "بپرس آخرین بار که می‌خواستند درس را کوتاه مرور کنند کجا بودند."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Make the action feasible",
+        "fa": "اقدام را آسان کن"
+      },
+      "body": {
+        "en": "Test the proposed action in the real context and remove one obstacle at a time.",
+        "fa": "اقدام پیشنهادی را در موقعیت واقعی آزمایش کن و هر بار یک مانع را بردار."
+      },
+      "example": {
+        "en": "Open the next exercise directly from a user-controlled reminder.",
+        "fa": "تمرین بعدی را مستقیماً از یادآوریِ تحت کنترل کاربر باز کن."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Test the return value",
+        "fa": "ارزش بازگشت را بسنج"
+      },
+      "body": {
+        "en": "Check whether a contribution makes the next visit better in a way the person can recognize.",
+        "fa": "بررسی کن مشارکت کاربر به شکلی که خودش می‌فهمد، استفادهٔ بعدی را بهتر می‌کند یا نه."
+      },
+      "example": {
+        "en": "Use saved errors to suggest a focused review session.",
+        "fa": "از خطاهای ذخیره‌شده برای پیشنهاد یک مرور هدفمند استفاده کن."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Audit user outcomes",
+        "fa": "نتیجهٔ کاربر را ارزیابی کن"
+      },
+      "body": {
+        "en": "Pair repeat-use metrics with evidence of user benefit and watch for feedback about pressure to return.",
+        "fa": "تکرار استفاده را کنار شواهد سود کاربر بگذار و به بازخورد دربارهٔ فشار برای بازگشت توجه کن."
+      },
+      "example": {
+        "en": "Review skill improvement, opt-outs, and regret reports in the same meeting.",
+        "fa": "پیشرفت مهارت، لغو اعلان و گزارش پشیمانی از استفاده را در یک جلسه مرور کن."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://www.penguinrandomhouse.com/books/317898/hooked-by-nir-eyal/",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Context fit",
+        "fa": "تناسب با موقعیت"
+      },
+      "d": {
+        "en": "Compare a cue after class with one during the commute.",
+        "fa": "نشانه‌ای را که بعد از کلاس می‌رسد با نشانه‌ای در مسیر رفت‌وآمد مقایسه کن."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Friction audit",
+        "fa": "بررسی موانع"
+      },
+      "d": {
+        "en": "Observe new users reopening a half-finished lesson and note where they pause.",
+        "fa": "هنگام باز کردن دوبارهٔ یک درس نیمه‌تمام، کاربران تازه را مشاهده کن و مکث‌هایشان را یادداشت کن."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Mastery rewards",
+        "fa": "پاداش تسلط"
+      },
+      "d": {
+        "en": "Show which problem the learner can now solve on their own.",
+        "fa": "نشان بده یادگیرنده حالا کدام مسئله را می‌تواند به‌تنهایی حل کند."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Ethical use",
+        "fa": "کاربرد اخلاقی"
+      },
+      "d": {
+        "en": "Track whether users accomplish the goal they chose and make reminders easy to stop.",
+        "fa": "بسنج که آیا کاربران به هدفی که خودشان انتخاب کرده‌اند می‌رسند و قطع یادآوری‌ها را ساده کن."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial guide to selected ideas. The applications and examples illustrate ways to use them.",
+    "fa": "این راهنما به ایده‌هایی منتخب از کتاب می‌پردازد. کاربردها و مثال‌ها راه‌هایی برای استفاده از آن‌ها نشان می‌دهند."
+  },
+  "flow": {
+    "en": [
+      "Trigger",
+      "Action",
+      "Variable reward",
+      "Investment and responsibility"
+    ],
+    "fa": [
+      "محرک",
+      "اقدام",
+      "پاداش متغیر",
+      "سرمایه‌گذاری و مسئولیت"
+    ]
+  }
+});
+</script>
+</body>
+</html>

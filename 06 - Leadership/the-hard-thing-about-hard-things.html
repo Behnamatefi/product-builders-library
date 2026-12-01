@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Hard Thing About Hard Things — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "the-hard-thing-about-hard-things",
+    "folder": "06 - Leadership",
+    "groupNum": 6,
+    "group": {
+      "en": "Leadership",
+      "fa": "رهبری"
+    },
+    "author": {
+      "en": "Ben Horowitz",
+      "fa": "بن هوروویتز"
+    },
+    "eyebrow_author": {
+      "en": "Ben Horowitz",
+      "fa": "بن هوروویتز"
+    },
+    "book": {
+      "en": "The Hard Thing About Hard Things",
+      "fa": "سختیِ کارهای سخت"
+    },
+    "hero_title": {
+      "en": "The Hard Thing About Hard Things",
+      "fa": "سختیِ کارهای سخت"
+    },
+    "dek": {
+      "en": "When a company is in trouble, leaders have to face the facts, make painful choices, and keep people equipped to do good work.",
+      "fa": "وقتی شرکت به مشکل می‌خورد، رهبر باید واقعیت را بپذیرد، تصمیم‌های دردناک بگیرد و به تیم امکان دهد کارش را خوب انجام دهد."
+    },
+    "published": {
+      "en": "2014",
+      "fa": "۲۰۱۴"
+    },
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "When a company is in trouble, leaders have to face the facts, make painful choices, and keep people equipped to do good work.",
+      "fa": "وقتی شرکت به مشکل می‌خورد، رهبر باید واقعیت را بپذیرد، تصمیم‌های دردناک بگیرد و به تیم امکان دهد کارش را خوب انجام دهد."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "State the current constraint in ordinary language and identify the first decision it forces.",
+      "fa": "محدودیت فعلی را به زبان ساده توضیح بده و اولین تصمیمی را که ناگزیر می‌کند مشخص کن."
+    }
+  },
+  "tldr": [
+    {
+      "en": "When a company is in trouble, leaders have to face the facts, make painful choices, and keep people equipped to do good work.",
+      "fa": "وقتی شرکت به مشکل می‌خورد، رهبر باید واقعیت را بپذیرد، تصمیم‌های دردناک بگیرد و به تیم امکان دهد کارش را خوب انجام دهد."
+    },
+    {
+      "en": "Horowitz calls the isolating period when the company seems to be failing the Struggle. Sharing the facts gives other people a chance to help solve the problem.",
+      "fa": "هوروویتز دورهٔ تنهایی و ترسی را که با احتمال شکست شرکت می‌آید «تقلا» می‌نامد. با در میان گذاشتن واقعیت‌ها، به دیگران فرصت می‌دهی در حل مشکل کمک کنند."
+    },
+    {
+      "en": "An executive can be effective in one company and struggle in a different context. Diagnose the hiring mismatch before attributing it to the person.",
+      "fa": "مدیر ارشدی که در یک شرکت موفق است ممکن است در محیطی دیگر به مشکل بخورد. پیش از مقصر دانستن فرد، ببین استخدام در کجا با نیاز شرکت هم‌خوان نبوده است."
+    },
+    {
+      "en": "Titles shape expectations about responsibility, authority, and career progression. Letting them drift can create mismatches across teams.",
+      "fa": "عنوان شغلی بر انتظارها از مسئولیت، اختیار و مسیر رشد اثر می‌گذارد. بی‌قاعدگی در عنوان‌ها می‌تواند بین تیم‌ها ناهماهنگی ایجاد کند."
+    },
+    {
+      "en": "People closest to a problem need a shared account of how serious it is before they can coordinate a response.",
+      "fa": "افرادی که به مسئله نزدیک‌ترند، برای هماهنگ شدن ابتدا باید برداشت مشترکی از جدیت آن داشته باشند."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "Leading through crisis",
+        "fa": "رهبری در بحران"
+      },
+      "gist": {
+        "en": "Horowitz calls the isolating period when the company seems to be failing the Struggle. Sharing the facts gives other people a chance to help solve the problem.",
+        "fa": "هوروویتز دورهٔ تنهایی و ترسی را که با احتمال شکست شرکت می‌آید «تقلا» می‌نامد. با در میان گذاشتن واقعیت‌ها، به دیگران فرصت می‌دهی در حل مشکل کمک کنند."
+      },
+      "more": {
+        "en": "A crisis compresses the time available for making decisions. An honest runway calculation makes the remaining choices visible.",
+        "fa": "بحران فرصت تصمیم‌گیری را کوتاه می‌کند. برآورد واقع‌بینانهٔ زمان باقی‌مانده تا اتمام نقدینگی، گزینه‌های موجود را روشن می‌کند."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Painful people decisions",
+        "fa": "تصمیم‌های سخت دربارهٔ افراد"
+      },
+      "gist": {
+        "en": "Once layoffs are decided, leaders should move promptly, own the reasons, and train managers for direct conversations.",
+        "fa": "بعد از تصمیم به تعدیل نیرو، مدیران باید سریع اقدام کنند، مسئولیت دلایل تصمیم را بپذیرند و مدیران تیم‌ها را برای گفت‌وگوی مستقیم آماده کنند."
+      },
+      "more": {
+        "en": "An executive can be effective in one company and struggle in a different context. Diagnose the hiring mismatch before attributing it to the person.",
+        "fa": "مدیر ارشدی که در یک شرکت موفق است ممکن است در محیطی دیگر به مشکل بخورد. پیش از مقصر دانستن فرد، ببین استخدام در کجا با نیاز شرکت هم‌خوان نبوده است."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Operating practices",
+        "fa": "روش‌های ادارهٔ شرکت"
+      },
+      "gist": {
+        "en": "Managers who teach how the work is done build a common standard and give new hires a better chance to succeed.",
+        "fa": "مدیرانی که شیوهٔ انجام کار را آموزش می‌دهند، استانداردی مشترک می‌سازند و به نیروهای تازه فرصت بیشتری برای موفقیت می‌دهند."
+      },
+      "more": {
+        "en": "One-on-ones give employees a place to raise what the normal reporting chain is missing.",
+        "fa": "جلسهٔ دونفره به کارکنان فرصت می‌دهد مسائلی را مطرح کنند که در گزارش‌های معمول دیده نمی‌شوند."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "The CEO’s judgment",
+        "fa": "قضاوت مدیرعامل"
+      },
+      "gist": {
+        "en": "People closest to a problem need a shared account of how serious it is before they can coordinate a response.",
+        "fa": "افرادی که به مسئله نزدیک‌ترند، برای هماهنگ شدن ابتدا باید برداشت مشترکی از جدیت آن داشته باشند."
+      },
+      "more": {
+        "en": "Horowitz evaluates CEOs on whether they can figure out what the company should do and whether they can get it done.",
+        "fa": "هوروویتز مدیرعامل را با دو سؤال می‌سنجد: آیا می‌تواند تشخیص دهد شرکت باید چه کند و آیا می‌تواند آن کار را به انجام برساند؟"
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "The Struggle",
+        "fa": "تقلا"
+      },
+      "glabel": {
+        "en": "The Struggle",
+        "fa": "تقلا"
+      },
+      "principle": {
+        "en": "Horowitz calls the isolating period when the company seems to be failing the Struggle. Sharing the facts gives other people a chance to help solve the problem.",
+        "fa": "هوروویتز دورهٔ تنهایی و ترسی را که با احتمال شکست شرکت می‌آید «تقلا» می‌نامد. با در میان گذاشتن واقعیت‌ها، به دیگران فرصت می‌دهی در حل مشکل کمک کنند."
+      },
+      "tip": {
+        "en": "Tell the team what changed in the forecast and ask which assumption they can verify this week.",
+        "fa": "به تیم بگو چه چیزی در پیش‌بینی تغییر کرده و بپرس این هفته کدام فرض را می‌توانند بررسی کنند."
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "Cash and time",
+        "fa": "نقدینگی و زمان"
+      },
+      "glabel": {
+        "en": "Cash and time",
+        "fa": "نقدینگی و زمان"
+      },
+      "principle": {
+        "en": "A crisis compresses the time available for making decisions. An honest runway calculation makes the remaining choices visible.",
+        "fa": "بحران فرصت تصمیم‌گیری را کوتاه می‌کند. برآورد واقع‌بینانهٔ زمان باقی‌مانده تا اتمام نقدینگی، گزینه‌های موجود را روشن می‌کند."
+      },
+      "tip": {
+        "en": "Recalculate runway for the base and downside forecasts and date the next decision.",
+        "fa": "زمان باقی‌مانده تا اتمام نقدینگی را در سناریوی پایه و بدبینانه حساب کن و برای تصمیم بعدی تاریخ بگذار."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Wartime leadership",
+        "fa": "رهبری در زمان بحران"
+      },
+      "glabel": {
+        "en": "Wartime leadership",
+        "fa": "رهبری در زمان بحران"
+      },
+      "principle": {
+        "en": "Horowitz contrasts the latitude a CEO can give during expansion with the concentrated attention an existential threat can demand.",
+        "fa": "هوروویتز میان آزادی عملی که مدیرعامل در دورهٔ رشد می‌دهد و تمرکز شدیدی که یک تهدید وجودی می‌طلبد تفاوت می‌گذارد."
+      },
+      "tip": {
+        "en": "Write down the one risk that justifies centralizing decisions and set a date to review the change.",
+        "fa": "ریسکی را که تصمیم‌گیری متمرکز را توجیه می‌کند بنویس و زمان بازبینی این شیوه را مشخص کن."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Layoffs",
+        "fa": "تعدیل نیرو"
+      },
+      "glabel": {
+        "en": "Layoffs",
+        "fa": "تعدیل نیرو"
+      },
+      "principle": {
+        "en": "Once layoffs are decided, leaders should move promptly, own the reasons, and train managers for direct conversations.",
+        "fa": "بعد از تصمیم به تعدیل نیرو، مدیران باید سریع اقدام کنند، مسئولیت دلایل تصمیم را بپذیرند و مدیران تیم‌ها را برای گفت‌وگوی مستقیم آماده کنند."
+      },
+      "tip": {
+        "en": "Give managers a factual explanation, a schedule and a clear handoff to people who can answer benefits questions.",
+        "fa": "توضیحی دقیق و برنامه‌ای زمانی به مدیران بده و مشخص کن چه کسی به پرسش‌های مربوط به مزایا پاسخ می‌دهد."
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Executive fit",
+        "fa": "تناسب مدیر ارشد"
+      },
+      "glabel": {
+        "en": "Executive fit",
+        "fa": "تناسب مدیر ارشد"
+      },
+      "principle": {
+        "en": "An executive can be effective in one company and struggle in a different context. Diagnose the hiring mismatch before attributing it to the person.",
+        "fa": "مدیر ارشدی که در یک شرکت موفق است ممکن است در محیطی دیگر به مشکل بخورد. پیش از مقصر دانستن فرد، ببین استخدام در کجا با نیاز شرکت هم‌خوان نبوده است."
+      },
+      "tip": {
+        "en": "Write the operating demands of the role today and compare them with the evidence used to hire.",
+        "fa": "نیازهای اجرایی امروز نقش را بنویس و با شواهدی مقایسه کن که موقع استخدام به آن‌ها تکیه کردی."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Demoting a friend",
+        "fa": "تنزل جایگاه یک دوست"
+      },
+      "glabel": {
+        "en": "Demoting a friend",
+        "fa": "تنزل جایگاه یک دوست"
+      },
+      "principle": {
+        "en": "A founder can owe a friend respect and still owe the company an honest decision about the role. The conversation needs clarity about the new responsibilities.",
+        "fa": "بنیان‌گذار می‌تواند به دوستش احترام بگذارد و هم‌زمان دربارهٔ نقش او تصمیمی صادقانه به نفع شرکت بگیرد. در گفت‌وگو باید مسئولیت‌های جدید روشن شوند."
+      },
+      "tip": {
+        "en": "Describe the new scope privately and explain to the team who now owns which decisions.",
+        "fa": "در گفت‌وگویی خصوصی دامنهٔ نقش جدید را توضیح بده و به تیم بگو از این پس هر تصمیم با چه کسی است."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Train for the job",
+        "fa": "آموزش متناسب با نقش"
+      },
+      "glabel": {
+        "en": "Train for the job",
+        "fa": "آموزش متناسب با نقش"
+      },
+      "principle": {
+        "en": "Managers who teach how the work is done build a common standard and give new hires a better chance to succeed.",
+        "fa": "مدیرانی که شیوهٔ انجام کار را آموزش می‌دهند، استانداردی مشترک می‌سازند و به نیروهای تازه فرصت بیشتری برای موفقیت می‌دهند."
+      },
+      "tip": {
+        "en": "Have the product lead teach a real launch review and show examples of acceptable evidence.",
+        "fa": "از مدیر محصول بخواه یک جلسهٔ واقعی بازبینی عرضه را آموزش دهد و نمونه‌هایی از شواهد قابل قبول نشان دهد."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "One-on-ones",
+        "fa": "جلسهٔ دونفره"
+      },
+      "glabel": {
+        "en": "One-on-ones",
+        "fa": "جلسهٔ دونفره"
+      },
+      "principle": {
+        "en": "One-on-ones give employees a place to raise what the normal reporting chain is missing.",
+        "fa": "جلسهٔ دونفره به کارکنان فرصت می‌دهد مسائلی را مطرح کنند که در گزارش‌های معمول دیده نمی‌شوند."
+      },
+      "tip": {
+        "en": "Ask the report to set the agenda and start with a problem they find hard to raise in a group.",
+        "fa": "از همکار مستقیمت بخواه دستور جلسه را تعیین کند و با مشکلی شروع کند که مطرح کردنش در جمع دشوار است."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Titles and scope",
+        "fa": "عنوان و دامنهٔ مسئولیت"
+      },
+      "glabel": {
+        "en": "Titles and scope",
+        "fa": "عنوان و دامنهٔ مسئولیت"
+      },
+      "principle": {
+        "en": "Titles shape expectations about responsibility, authority, and career progression. Letting them drift can create mismatches across teams.",
+        "fa": "عنوان شغلی بر انتظارها از مسئولیت، اختیار و مسیر رشد اثر می‌گذارد. بی‌قاعدگی در عنوان‌ها می‌تواند بین تیم‌ها ناهماهنگی ایجاد کند."
+      },
+      "tip": {
+        "en": "Compare two roles with the same title and align their decision authority or change the titles.",
+        "fa": "دو نقش با عنوان یکسان را مقایسه کن و اختیار تصمیم‌گیری‌شان را هم‌سطح کن یا عنوان‌ها را تغییر بده."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Tell it straight",
+        "fa": "حرف روشن"
+      },
+      "glabel": {
+        "en": "Tell it straight",
+        "fa": "حرف روشن"
+      },
+      "principle": {
+        "en": "People closest to a problem need a shared account of how serious it is before they can coordinate a response.",
+        "fa": "افرادی که به مسئله نزدیک‌ترند، برای هماهنگ شدن ابتدا باید برداشت مشترکی از جدیت آن داشته باشند."
+      },
+      "tip": {
+        "en": "Say what has happened, what remains uncertain, and what decision comes next.",
+        "fa": "بگو چه اتفاقی افتاده، چه چیزی هنوز معلوم نیست و تصمیم بعدی چیست."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "Know what needs doing",
+        "fa": "تشخیص کار لازم"
+      },
+      "glabel": {
+        "en": "Know what needs doing",
+        "fa": "تشخیص کار لازم"
+      },
+      "principle": {
+        "en": "Horowitz evaluates CEOs on whether they can figure out what the company should do and whether they can get it done.",
+        "fa": "هوروویتز مدیرعامل را با دو سؤال می‌سنجد: آیا می‌تواند تشخیص دهد شرکت باید چه کند و آیا می‌تواند آن کار را به انجام برساند؟"
+      },
+      "tip": {
+        "en": "Check separately whether the strategy is clear and whether the teams can carry it out.",
+        "fa": "جداگانه بررسی کن که آیا استراتژی روشن است و آیا تیم‌ها می‌توانند آن را اجرا کنند."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Manage your own mind",
+        "fa": "مدیریت ذهن خود"
+      },
+      "glabel": {
+        "en": "Manage your own mind",
+        "fa": "مدیریت ذهن خود"
+      },
+      "principle": {
+        "en": "The CEO experiences bad news repeatedly and often privately. Trusted peers can help put a setback in proportion and reduce isolation.",
+        "fa": "مدیرعامل بارها و اغلب در خلوت با خبر بد روبه‌رو می‌شود. همتایان قابل اعتماد کمک می‌کنند اندازهٔ واقعی یک شکست را ببینی و کمتر احساس تنهایی کنی."
+      },
+      "tip": {
+        "en": "Bring one difficult decision to a trusted peer and ask what evidence would change their mind.",
+        "fa": "یک تصمیم دشوار را با همتایی قابل اعتماد در میان بگذار و بپرس چه شواهدی نظرش را عوض می‌کند."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Main idea",
+      "fa": "ایدهٔ اصلی"
+    },
+    "principle": {
+      "en": "When a company is in trouble, leaders have to face the facts, make painful choices, and keep people equipped to do good work.",
+      "fa": "وقتی شرکت به مشکل می‌خورد، رهبر باید واقعیت را بپذیرد، تصمیم‌های دردناک بگیرد و به تیم امکان دهد کارش را خوب انجام دهد."
+    },
+    "example": {
+      "en": "A lower renewal forecast moves the hiring decision forward by a month.",
+      "fa": "پیش‌بینی پایین‌تر برای تمدید قراردادها، تصمیم استخدام را یک ماه جلو می‌اندازد."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Face the situation",
+        "fa": "با موقعیت روبه‌رو شو"
+      },
+      "body": {
+        "en": "State the current constraint in ordinary language and identify the first decision it forces.",
+        "fa": "محدودیت فعلی را به زبان ساده توضیح بده و اولین تصمیمی را که ناگزیر می‌کند مشخص کن."
+      },
+      "example": {
+        "en": "A lower renewal forecast moves the hiring decision forward by a month.",
+        "fa": "پیش‌بینی پایین‌تر برای تمدید قراردادها، تصمیم استخدام را یک ماه جلو می‌اندازد."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Invite useful information",
+        "fa": "اطلاعات مفید جمع کن"
+      },
+      "body": {
+        "en": "Share enough facts for the team to contribute and ask for evidence from the people closest to the problem.",
+        "fa": "واقعیت‌ها را به اندازه‌ای با تیم در میان بگذار که بتواند کمک کند و از افراد نزدیک به مسئله شواهد بخواه."
+      },
+      "example": {
+        "en": "Ask the account team to review the next ten renewals individually.",
+        "fa": "از تیم حساب‌های مشتریان بخواه ده تمدید بعدی را تک‌تک بررسی کند."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Handle a difficult change",
+        "fa": "تغییری دشوار را مدیریت کن"
+      },
+      "body": {
+        "en": "Plan the sequence of conversations, operational handoffs, and support for affected people.",
+        "fa": "ترتیب گفت‌وگوها، انتقال مسئولیت‌ها و حمایت از افراد درگیر را از پیش مشخص کن."
+      },
+      "example": {
+        "en": "Rehearse how each manager will explain the same restructuring decision.",
+        "fa": "تمرین کنید هر مدیر تصمیم مشترک دربارهٔ تغییر ساختار را چطور توضیح می‌دهد."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Match style to conditions",
+        "fa": "سبک را با موقعیت هماهنگ کن"
+      },
+      "body": {
+        "en": "Use concentrated authority for an explicit urgent risk and make the conditions for returning it visible.",
+        "fa": "برای ریسکی فوری و مشخص، اختیار را متمرکز کن و شرایط بازگرداندن آن را روشن بگو."
+      },
+      "example": {
+        "en": "Give one incident lead release authority until the recovery metric stabilizes.",
+        "fa": "تا وقتی شاخص بازیابی پایدار شود، تصمیم انتشار را به مسئول رخداد بسپار."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Review judgment and execution",
+        "fa": "قضاوت و اجرا را مرور کن"
+      },
+      "body": {
+        "en": "After the crisis, revisit the original evidence, subsequent decisions, and how the team executed each one.",
+        "fa": "پس از بحران، شواهد اولیه، تصمیم‌های بعدی و شیوهٔ اجرای هر تصمیم را مرور کن."
+      },
+      "example": {
+        "en": "Separate the wrong forecast from the delays caused by unclear approval rights.",
+        "fa": "اشتباه در پیش‌بینی را از تأخیری جدا کن که ابهام در حق تأیید ایجاد کرد."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://a16z.com/books/the-hard-thing-about-hard-things/",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Wartime leadership",
+        "fa": "رهبری در زمان بحران"
+      },
+      "d": {
+        "en": "Write down the one risk that justifies centralizing decisions and set a date to review the change.",
+        "fa": "ریسکی را که تصمیم‌گیری متمرکز را توجیه می‌کند بنویس و زمان بازبینی این شیوه را مشخص کن."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Demoting a friend",
+        "fa": "تنزل جایگاه یک دوست"
+      },
+      "d": {
+        "en": "Describe the new scope privately and explain to the team who now owns which decisions.",
+        "fa": "در گفت‌وگویی خصوصی دامنهٔ نقش جدید را توضیح بده و به تیم بگو از این پس هر تصمیم با چه کسی است."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Titles and scope",
+        "fa": "عنوان و دامنهٔ مسئولیت"
+      },
+      "d": {
+        "en": "Compare two roles with the same title and align their decision authority or change the titles.",
+        "fa": "دو نقش با عنوان یکسان را مقایسه کن و اختیار تصمیم‌گیری‌شان را هم‌سطح کن یا عنوان‌ها را تغییر بده."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Manage your own mind",
+        "fa": "مدیریت ذهن خود"
+      },
+      "d": {
+        "en": "Bring one difficult decision to a trusted peer and ask what evidence would change their mind.",
+        "fa": "یک تصمیم دشوار را با همتایی قابل اعتماد در میان بگذار و بپرس چه شواهدی نظرش را عوض می‌کند."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial guide to selected ideas. The applications and examples illustrate ways to use them.",
+    "fa": "این راهنما به ایده‌هایی منتخب از کتاب می‌پردازد. کاربردها و مثال‌ها راه‌هایی برای استفاده از آن‌ها نشان می‌دهند."
+  },
+  "flow": {
+    "en": [
+      "Leading through crisis",
+      "Painful people decisions",
+      "Operating practices",
+      "The CEO’s judgment"
+    ],
+    "fa": [
+      "رهبری در بحران",
+      "تصمیم‌های سخت دربارهٔ افراد",
+      "روش‌های ادارهٔ شرکت",
+      "قضاوت مدیرعامل"
+    ]
+  }
+});
+</script>
+</body>
+</html>

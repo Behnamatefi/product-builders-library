@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atomic Habits — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "atomic-habits",
+    "folder": "16 - Self Mastery",
+    "groupNum": 16,
+    "group": {
+      "en": "Self Mastery",
+      "fa": "تسلط بر خود"
+    },
+    "author": {
+      "en": "James Clear",
+      "fa": "جیمز کلیر"
+    },
+    "eyebrow_author": {
+      "en": "James Clear",
+      "fa": "جیمز کلیر"
+    },
+    "book": {
+      "en": "Atomic Habits",
+      "fa": "عادت‌های اتمی"
+    },
+    "hero_title": {
+      "en": "Atomic Habits",
+      "fa": "عادت‌های اتمی"
+    },
+    "dek": {
+      "en": "Build habits through small repetitions and design the cues, friction, and rewards that determine whether you repeat them.",
+      "fa": "با تکرارهای کوچک عادت بساز و نشانه‌ها، موانع و پاداش‌هایی را طراحی کن که بر تکرار رفتار اثر می‌گذارند."
+    },
+    "published": {
+      "en": "2018",
+      "fa": "۲۰۱۸"
+    },
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "Build habits through small repetitions and design the cues, friction, and rewards that determine whether you repeat them.",
+      "fa": "با تکرارهای کوچک عادت بساز و نشانه‌ها، موانع و پاداش‌هایی را طراحی کن که بر تکرار رفتار اثر می‌گذارند."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Name a behavior you can actually do today and give it a clear endpoint.",
+      "fa": "کاری را مشخص کن که امروز واقعاً بتوانی انجام دهی و نقطهٔ پایان روشنی برایش بگذار."
+    }
+  },
+  "tldr": [
+    {
+      "en": "Build habits through small repetitions and design the cues, friction, and rewards that determine whether you repeat them.",
+      "fa": "با تکرارهای کوچک عادت بساز و نشانه‌ها، موانع و پاداش‌هایی را طراحی کن که بر تکرار رفتار اثر می‌گذارند."
+    },
+    {
+      "en": "Frequent small behaviors can accumulate into meaningful changes over time.",
+      "fa": "رفتارهای کوچک و پرتکرار می‌توانند با گذشت زمان به تغییراتی محسوس بینجامند."
+    },
+    {
+      "en": "A reliable existing routine can serve as the cue for a new action.",
+      "fa": "یک کار روزمرهٔ جاافتاده می‌تواند نشانهٔ شروع عادت تازه باشد."
+    },
+    {
+      "en": "A quick visible reward can bridge the wait for long-term results.",
+      "fa": "پاداش کوچک و فوری می‌تواند انتظار برای نتیجهٔ بلندمدت را آسان‌تر کند."
+    },
+    {
+      "en": "To weaken an unwanted habit, hide its cues and make the behavior less attractive, harder, and less satisfying.",
+      "fa": "برای ضعیف کردن عادتی ناخواسته، نشانه‌اش را از دید دور کن و رفتارش را کم‌جاذبه‌تر، دشوارتر و کم‌لذت‌تر کن."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "Build a system",
+        "fa": "سیستم بساز"
+      },
+      "gist": {
+        "en": "Frequent small behaviors can accumulate into meaningful changes over time.",
+        "fa": "رفتارهای کوچک و پرتکرار می‌توانند با گذشت زمان به تغییراتی محسوس بینجامند."
+      },
+      "more": {
+        "en": "Clear suggests using repeated actions as evidence for the identity you want to develop.",
+        "fa": "کلیر پیشنهاد می‌کند از کارهای تکرارشونده به‌عنوان شاهدی برای هویتی استفاده کنی که می‌خواهی بسازی."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Make it obvious and attractive",
+        "fa": "رفتار را آشکار و جذاب کن"
+      },
+      "gist": {
+        "en": "A specific cue makes the intended response easier to remember when the moment comes.",
+        "fa": "نشانهٔ روشن کمک می‌کند در لحظهٔ مناسب رفتار مورد نظر به یادت بیاید."
+      },
+      "more": {
+        "en": "A reliable existing routine can serve as the cue for a new action.",
+        "fa": "یک کار روزمرهٔ جاافتاده می‌تواند نشانهٔ شروع عادت تازه باشد."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Make it easy and satisfying",
+        "fa": "رفتار را آسان و رضایت‌بخش کن"
+      },
+      "gist": {
+        "en": "Make the desired action the easy choice by preparing materials and removing steps.",
+        "fa": "با آماده کردن وسایل و کم کردن مراحل، رفتار مطلوب را به انتخابی آسان تبدیل کن."
+      },
+      "more": {
+        "en": "Shrink a new habit to an entry step easy enough to start consistently.",
+        "fa": "عادت تازه را به قدم اولی برسان که بتوانی مرتب و به‌آسانی شروعش کنی."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "Maintain and revise",
+        "fa": "حفظ و بازبینی"
+      },
+      "gist": {
+        "en": "To weaken an unwanted habit, hide its cues and make the behavior less attractive, harder, and less satisfying.",
+        "fa": "برای ضعیف کردن عادتی ناخواسته، نشانه‌اش را از دید دور کن و رفتارش را کم‌جاذبه‌تر، دشوارتر و کم‌لذت‌تر کن."
+      },
+      "more": {
+        "en": "A prompt return helps keep a skipped session from settling into a new pattern.",
+        "fa": "بازگشت سریع کمک می‌کند جا افتادن یک جلسه به الگویی تازه تبدیل نشود."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "Small repetitions",
+        "fa": "تکرارهای کوچک"
+      },
+      "glabel": {
+        "en": "Small repetitions",
+        "fa": "تکرارهای کوچک"
+      },
+      "principle": {
+        "en": "Frequent small behaviors can accumulate into meaningful changes over time.",
+        "fa": "رفتارهای کوچک و پرتکرار می‌توانند با گذشت زمان به تغییراتی محسوس بینجامند."
+      },
+      "tip": {
+        "en": "Read two pages after lunch for a week and record when it happens.",
+        "fa": "یک هفته بعد از ناهار دو صفحه بخوان و ثبت کن چه روزهایی انجام شد."
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "Identity",
+        "fa": "هویت"
+      },
+      "glabel": {
+        "en": "Identity",
+        "fa": "هویت"
+      },
+      "principle": {
+        "en": "Clear suggests using repeated actions as evidence for the identity you want to develop.",
+        "fa": "کلیر پیشنهاد می‌کند از کارهای تکرارشونده به‌عنوان شاهدی برای هویتی استفاده کنی که می‌خواهی بسازی."
+      },
+      "tip": {
+        "en": "After each session record one piece of evidence that you practice regularly.",
+        "fa": "بعد از هر جلسه یک شاهد ثبت کن که نشان می‌دهد مرتب تمرین می‌کنی."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Process over time",
+        "fa": "فرایند در طول زمان"
+      },
+      "glabel": {
+        "en": "Process over time",
+        "fa": "فرایند در طول زمان"
+      },
+      "principle": {
+        "en": "Goals identify an outcome. A repeatable system determines how you work toward it on an ordinary day.",
+        "fa": "هدف نتیجه را مشخص می‌کند. سیستم تکرارپذیر تعیین می‌کند در یک روز عادی چطور به‌سوی آن پیش می‌روی."
+      },
+      "tip": {
+        "en": "Reserve the first ten minutes on Friday for a writing draft.",
+        "fa": "ده دقیقهٔ اول جمعه را به پیش‌نویس اختصاص بده."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Clear cues",
+        "fa": "نشانهٔ روشن"
+      },
+      "glabel": {
+        "en": "Clear cues",
+        "fa": "نشانهٔ روشن"
+      },
+      "principle": {
+        "en": "A specific cue makes the intended response easier to remember when the moment comes.",
+        "fa": "نشانهٔ روشن کمک می‌کند در لحظهٔ مناسب رفتار مورد نظر به یادت بیاید."
+      },
+      "tip": {
+        "en": "Put the notebook on the table before going to bed.",
+        "fa": "پیش از خواب دفترچه را روی میز بگذار."
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Habit stacking",
+        "fa": "زنجیرهٔ عادت‌ها"
+      },
+      "glabel": {
+        "en": "Habit stacking",
+        "fa": "زنجیرهٔ عادت‌ها"
+      },
+      "principle": {
+        "en": "A reliable existing routine can serve as the cue for a new action.",
+        "fa": "یک کار روزمرهٔ جاافتاده می‌تواند نشانهٔ شروع عادت تازه باشد."
+      },
+      "tip": {
+        "en": "After making tea, write the first sentence of tomorrow’s plan.",
+        "fa": "بعد از دم کردن چای، جملهٔ اول برنامهٔ فردا را بنویس."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Temptation bundling",
+        "fa": "پیوند با کاری دلخواه"
+      },
+      "glabel": {
+        "en": "Temptation bundling",
+        "fa": "پیوند با کاری دلخواه"
+      },
+      "principle": {
+        "en": "Pair a behavior you want to do more often with something you already look forward to.",
+        "fa": "رفتاری را که می‌خواهی بیشتر انجام دهی با کاری همراه کن که از قبل منتظرش هستی."
+      },
+      "tip": {
+        "en": "Save a favorite podcast for the evening walk.",
+        "fa": "پادکست دلخواهت را برای پیاده‌روی عصر نگه دار."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Reduce friction",
+        "fa": "موانع را کم کن"
+      },
+      "glabel": {
+        "en": "Reduce friction",
+        "fa": "موانع را کم کن"
+      },
+      "principle": {
+        "en": "Make the desired action the easy choice by preparing materials and removing steps.",
+        "fa": "با آماده کردن وسایل و کم کردن مراحل، رفتار مطلوب را به انتخابی آسان تبدیل کن."
+      },
+      "tip": {
+        "en": "Lay out the walking shoes beside the door.",
+        "fa": "کفش پیاده‌روی را کنار در بگذار."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Two-minute start",
+        "fa": "شروعِ دو دقیقه‌ای"
+      },
+      "glabel": {
+        "en": "Two-minute start",
+        "fa": "شروعِ دو دقیقه‌ای"
+      },
+      "principle": {
+        "en": "Shrink a new habit to an entry step easy enough to start consistently.",
+        "fa": "عادت تازه را به قدم اولی برسان که بتوانی مرتب و به‌آسانی شروعش کنی."
+      },
+      "tip": {
+        "en": "Open the draft and rewrite one sentence.",
+        "fa": "پیش‌نویس را باز کن و یک جمله را بازنویسی کن."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Immediate satisfaction",
+        "fa": "رضایت فوری"
+      },
+      "glabel": {
+        "en": "Immediate satisfaction",
+        "fa": "رضایت فوری"
+      },
+      "principle": {
+        "en": "A quick visible reward can bridge the wait for long-term results.",
+        "fa": "پاداش کوچک و فوری می‌تواند انتظار برای نتیجهٔ بلندمدت را آسان‌تر کند."
+      },
+      "tip": {
+        "en": "Mark a practice session on a visible calendar.",
+        "fa": "جلسهٔ تمرین را روی تقویمی که جلوی چشم است علامت بزن."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Invert the laws",
+        "fa": "وارونه کردن قانون‌ها"
+      },
+      "glabel": {
+        "en": "Invert the laws",
+        "fa": "وارونه کردن قانون‌ها"
+      },
+      "principle": {
+        "en": "To weaken an unwanted habit, hide its cues and make the behavior less attractive, harder, and less satisfying.",
+        "fa": "برای ضعیف کردن عادتی ناخواسته، نشانه‌اش را از دید دور کن و رفتارش را کم‌جاذبه‌تر، دشوارتر و کم‌لذت‌تر کن."
+      },
+      "tip": {
+        "en": "Remove the social app from your home screen and sign out after using it.",
+        "fa": "برنامهٔ شبکهٔ اجتماعی را از صفحهٔ اصلی بردار و بعد از استفاده از حساب خارج شو."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "Recovery after a miss",
+        "fa": "بازگشت بعد از وقفه"
+      },
+      "glabel": {
+        "en": "Recovery after a miss",
+        "fa": "بازگشت بعد از وقفه"
+      },
+      "principle": {
+        "en": "A prompt return helps keep a skipped session from settling into a new pattern.",
+        "fa": "بازگشت سریع کمک می‌کند جا افتادن یک جلسه به الگویی تازه تبدیل نشود."
+      },
+      "tip": {
+        "en": "When you miss an evening walk, take a short walk the next available evening.",
+        "fa": "اگر پیاده‌روی عصر را از دست دادی، اولین عصر آزاد یک پیاده‌روی کوتاه برو."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Track what matters",
+        "fa": "سنجش چیزی که مهم است"
+      },
+      "glabel": {
+        "en": "Track what matters",
+        "fa": "سنجش چیزی که مهم است"
+      },
+      "principle": {
+        "en": "A tracker makes behavior visible. Review whether the tracked action still serves the reason you started.",
+        "fa": "ثبت عادت رفتار را قابل مشاهده می‌کند. بررسی کن که اقدام ثبت‌شده هنوز به دلیل اولیه‌ات برای شروع خدمت می‌کند یا نه."
+      },
+      "tip": {
+        "en": "Pair a count of writing days with a draft you actually wanted to finish.",
+        "fa": "تعداد روزهای نوشتن را کنار پیش‌نویسی بگذار که واقعاً می‌خواستی تمامش کنی."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Main idea",
+      "fa": "ایدهٔ اصلی"
+    },
+    "principle": {
+      "en": "Build habits through small repetitions and design the cues, friction, and rewards that determine whether you repeat them.",
+      "fa": "با تکرارهای کوچک عادت بساز و نشانه‌ها، موانع و پاداش‌هایی را طراحی کن که بر تکرار رفتار اثر می‌گذارند."
+    },
+    "example": {
+      "en": "Read a single page before putting the book down.",
+      "fa": "قبل از بستن کتاب فقط یک صفحه بخوان."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Choose a small action",
+        "fa": "کاری کوچک انتخاب کن"
+      },
+      "body": {
+        "en": "Name a behavior you can actually do today and give it a clear endpoint.",
+        "fa": "کاری را مشخص کن که امروز واقعاً بتوانی انجام دهی و نقطهٔ پایان روشنی برایش بگذار."
+      },
+      "example": {
+        "en": "Read a single page before putting the book down.",
+        "fa": "قبل از بستن کتاب فقط یک صفحه بخوان."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Place a reliable cue",
+        "fa": "نشانه‌ای قابل اتکا بگذار"
+      },
+      "body": {
+        "en": "Attach your action to a moment that already happens most days.",
+        "fa": "کارت را به زمانی پیوند بزن که بیشتر روزها از قبل تکرار می‌شود."
+      },
+      "example": {
+        "en": "Read after setting your lunch plate in the sink.",
+        "fa": "بعد از گذاشتن ظرف ناهار در سینک، یک صفحه بخوان."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Design friction",
+        "fa": "اصطکاک را طراحی کن"
+      },
+      "body": {
+        "en": "Remove a step from the useful routine and add a step to the competing one.",
+        "fa": "از کار مفید یک مرحله کم کن و به کار رقیب یک مرحله بیفزا."
+      },
+      "example": {
+        "en": "Leave the book open and put your phone in another room.",
+        "fa": "کتاب را باز بگذار و گوشی را به اتاق دیگری ببر."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Plan a restart",
+        "fa": "برای بازگشت برنامه داشته باش"
+      },
+      "body": {
+        "en": "Decide in advance what a reduced version looks like on an unusually busy day.",
+        "fa": "از قبل تعیین کن نسخهٔ کوتاه‌تر عادت در روزی خیلی شلوغ چه شکلی دارد."
+      },
+      "example": {
+        "en": "On a travel day, read one paragraph after breakfast.",
+        "fa": "روز سفر بعد از صبحانه یک پاراگراف بخوان."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Review the system",
+        "fa": "سیستم را بازبینی کن"
+      },
+      "body": {
+        "en": "Compare the pattern across contexts and adjust the cue, difficulty, or reward that is keeping the habit from working.",
+        "fa": "الگوی تکرار را در موقعیت‌های مختلف مقایسه کن و نشانه، میزان سختی یا پاداشی را که مانع شکل‌گیری عادت است تغییر بده."
+      },
+      "example": {
+        "en": "If reading drops on weekends, move the cue from lunch to the first morning coffee.",
+        "fa": "اگر آخر هفته کمتر می‌خوانی، نشانه را از ناهار به اولین قهوهٔ صبح منتقل کن."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://jamesclear.com/atomic-habits",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Process over time",
+        "fa": "فرایند در طول زمان"
+      },
+      "d": {
+        "en": "Reserve the first ten minutes on Friday for a writing draft.",
+        "fa": "ده دقیقهٔ اول جمعه را به پیش‌نویس اختصاص بده."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Temptation bundling",
+        "fa": "پیوند با کاری دلخواه"
+      },
+      "d": {
+        "en": "Save a favorite podcast for the evening walk.",
+        "fa": "پادکست دلخواهت را برای پیاده‌روی عصر نگه دار."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Immediate satisfaction",
+        "fa": "رضایت فوری"
+      },
+      "d": {
+        "en": "Mark a practice session on a visible calendar.",
+        "fa": "جلسهٔ تمرین را روی تقویمی که جلوی چشم است علامت بزن."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Track what matters",
+        "fa": "سنجش چیزی که مهم است"
+      },
+      "d": {
+        "en": "Pair a count of writing days with a draft you actually wanted to finish.",
+        "fa": "تعداد روزهای نوشتن را کنار پیش‌نویسی بگذار که واقعاً می‌خواستی تمامش کنی."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial guide to selected ideas. The applications and examples illustrate ways to use them.",
+    "fa": "این راهنما به ایده‌هایی منتخب از کتاب می‌پردازد. کاربردها و مثال‌ها راه‌هایی برای استفاده از آن‌ها نشان می‌دهند."
+  },
+  "flow": {
+    "en": [
+      "Build a system",
+      "Make it obvious and attractive",
+      "Make it easy and satisfying",
+      "Maintain and revise"
+    ],
+    "fa": [
+      "سیستم بساز",
+      "رفتار را آشکار و جذاب کن",
+      "رفتار را آسان و رضایت‌بخش کن",
+      "حفظ و بازبینی"
+    ]
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Good to Great — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "good-to-great",
+    "folder": "06 - Leadership",
+    "groupNum": 6,
+    "group": {
+      "en": "Leadership",
+      "fa": "رهبری"
+    },
+    "author": {
+      "en": "Jim Collins",
+      "fa": "جیم کالینز"
+    },
+    "eyebrow_author": {
+      "en": "Jim Collins",
+      "fa": "جیم کالینز"
+    },
+    "book": {
+      "en": "Good to Great",
+      "fa": "از خوب به عالی"
+    },
+    "hero_title": {
+      "en": "Good to Great",
+      "fa": "از خوب به عالی"
+    },
+    "dek": {
+      "en": "Collins compares companies that made a sustained leap in performance with comparison firms and distills patterns of leadership, focus and disciplined execution.",
+      "fa": "کالینز شرکت‌هایی را که جهشی پایدار در عملکرد داشتند با شرکت‌های مشابه مقایسه می‌کند و الگوهای رهبری، تمرکز و اجرای منضبط را از دل آن بیرون می‌کشد."
+    },
+    "published": {
+      "en": "2001",
+      "fa": "۲۰۰۱"
+    },
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "Collins compares companies that made a sustained leap in performance with comparison firms and distills patterns of leadership, focus and disciplined execution.",
+      "fa": "کالینز شرکت‌هایی را که جهشی پایدار در عملکرد داشتند با شرکت‌های مشابه مقایسه می‌کند و الگوهای رهبری، تمرکز و اجرای منضبط را از دل آن بیرون می‌کشد."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Explain why the book looks for sustained performance across years and uses comparison companies.",
+      "fa": "توضیح دهید کتاب چرا عملکرد پایدار در طول سال‌ها را بررسی می‌کند و سراغ شرکت‌های مشابه می‌رود."
+    }
+  },
+  "tldr": [
+    {
+      "en": "Collins compares companies that made a sustained leap in performance with comparison firms and distills patterns of leadership, focus and disciplined execution.",
+      "fa": "کالینز شرکت‌هایی را که جهشی پایدار در عملکرد داشتند با شرکت‌های مشابه مقایسه می‌کند و الگوهای رهبری، تمرکز و اجرای منضبط را از دل آن بیرون می‌کشد."
+    },
+    {
+      "en": "Collins’s Level 5 leaders combine personal humility with an intense will to advance the institution. Succession tests whether that ambition lives beyond the individual.",
+      "fa": "رهبران سطح پنج در مدل کالینز فروتنی شخصی را با اراده‌ای جدی برای پیشرفت سازمان ترکیب می‌کنند. جانشین‌پروری نشان می‌دهد این اراده تا چه حد پس از رفتن فرد باقی می‌ماند."
+    },
+    {
+      "en": "The principle couples commitment to eventual success with an unsparing view of present conditions. Leaders must hold both while making decisions.",
+      "fa": "این اصل امید به موفقیت نهایی را با نگاه بی‌پرده به شرایط فعلی همراه می‌کند. رهبر باید هر دو را هنگام تصمیم‌گیری در نظر بگیرد."
+    },
+    {
+      "en": "The third circle asks what the people in the institution care deeply about. The concept lies in the overlap of all three circles.",
+      "fa": "دایرهٔ سوم می‌پرسد کارکنان واقعاً به چه چیزی اهمیت می‌دهند. مفهوم جوجه‌تیغی در محل تلاقی هر سه دایره شکل می‌گیرد."
+    },
+    {
+      "en": "Disciplined people exercise judgment within a coherent set of priorities. A stop-doing list protects resources for what fits those priorities.",
+      "fa": "افراد منضبط در چارچوب اولویت‌هایی روشن از قضاوت خود استفاده می‌کنند. فهرست کارهایی که باید متوقف شوند، منابع را برای همان اولویت‌ها آزاد می‌کند."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "Build the leadership team",
+        "fa": "ساختن تیم رهبری"
+      },
+      "gist": {
+        "en": "Collins’s Level 5 leaders combine personal humility with an intense will to advance the institution. Succession tests whether that ambition lives beyond the individual.",
+        "fa": "رهبران سطح پنج در مدل کالینز فروتنی شخصی را با اراده‌ای جدی برای پیشرفت سازمان ترکیب می‌کنند. جانشین‌پروری نشان می‌دهد این اراده تا چه حد پس از رفتن فرد باقی می‌ماند."
+      },
+      "more": {
+        "en": "The study emphasizes getting capable people into key roles before locking in the plan. A strong team can adapt as its understanding changes.",
+        "fa": "این مطالعه بر سپردن نقش‌های کلیدی به افراد شایسته پیش از قطعی‌کردن برنامه تأکید دارد. تیم توانمند با تغییر شناختش می‌تواند مسیر را عوض کند."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Face the facts",
+        "fa": "رویارویی با واقعیت"
+      },
+      "gist": {
+        "en": "Teams learn when leaders invite questions, debate interpretations and examine failures openly. Collins emphasizes creating a climate in which facts reach decision makers.",
+        "fa": "تیم زمانی یاد می‌گیرد که مدیران از پرسش استقبال کنند، برداشت‌ها را به بحث بگذارند و شکست‌ها را علنی بررسی کنند. کالینز بر فضایی تأکید دارد که واقعیت در آن به تصمیم‌گیرندگان برسد."
+      },
+      "more": {
+        "en": "The principle couples commitment to eventual success with an unsparing view of present conditions. Leaders must hold both while making decisions.",
+        "fa": "این اصل امید به موفقیت نهایی را با نگاه بی‌پرده به شرایط فعلی همراه می‌کند. رهبر باید هر دو را هنگام تصمیم‌گیری در نظر بگیرد."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Find the Hedgehog Concept",
+        "fa": "یافتن مفهوم جوجه‌تیغی"
+      },
+      "gist": {
+        "en": "One circle asks where the organization could become exceptionally capable. Current competence is a starting point for investigation.",
+        "fa": "یکی از دایره‌ها می‌پرسد سازمان در چه کاری می‌تواند به توانمندی ممتاز برسد. مهارت فعلی نقطهٔ شروع بررسی است."
+      },
+      "more": {
+        "en": "A focused measure such as profit per customer or per visit can reveal what drives the economic engine and how decisions affect it.",
+        "fa": "معیاری متمرکز مانند سود به‌ازای هر مشتری یا هر مراجعه می‌تواند نشان دهد چه چیزی موتور اقتصادی را می‌گرداند و تصمیم‌ها چه اثری دارند."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "Compound disciplined action",
+        "fa": "انباشتن اثر کار منضبط"
+      },
+      "gist": {
+        "en": "Disciplined people exercise judgment within a coherent set of priorities. A stop-doing list protects resources for what fits those priorities.",
+        "fa": "افراد منضبط در چارچوب اولویت‌هایی روشن از قضاوت خود استفاده می‌کنند. فهرست کارهایی که باید متوقف شوند، منابع را برای همان اولویت‌ها آزاد می‌کند."
+      },
+      "more": {
+        "en": "The study portrays technology as a way to accelerate a sound concept. The selection starts with a clear understanding of the value the organization intends to deliver.",
+        "fa": "در این مطالعه، فناوری راهی برای سرعت‌دادن به یک مفهوم سنجیده است. انتخاب فناوری از شناخت روشن ارزشی شروع می‌شود که سازمان می‌خواهد ایجاد کند."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "Level 5 leadership",
+        "fa": "رهبری سطح پنج"
+      },
+      "glabel": {
+        "en": "Level 5 leadership",
+        "fa": "رهبری سطح پنج"
+      },
+      "principle": {
+        "en": "Collins’s Level 5 leaders combine personal humility with an intense will to advance the institution. Succession tests whether that ambition lives beyond the individual.",
+        "fa": "رهبران سطح پنج در مدل کالینز فروتنی شخصی را با اراده‌ای جدی برای پیشرفت سازمان ترکیب می‌کنند. جانشین‌پروری نشان می‌دهد این اراده تا چه حد پس از رفتن فرد باقی می‌ماند."
+      },
+      "tip": {
+        "en": "Document two decisions your successor should be equipped to own in the first month.",
+        "fa": "دو تصمیم را ثبت کنید که جانشینتان باید بتواند در ماه نخست خودش بگیرد."
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "First who, then what",
+        "fa": "اول افراد، سپس مسیر"
+      },
+      "glabel": {
+        "en": "First who, then what",
+        "fa": "اول افراد، سپس مسیر"
+      },
+      "principle": {
+        "en": "The study emphasizes getting capable people into key roles before locking in the plan. A strong team can adapt as its understanding changes.",
+        "fa": "این مطالعه بر سپردن نقش‌های کلیدی به افراد شایسته پیش از قطعی‌کردن برنامه تأکید دارد. تیم توانمند با تغییر شناختش می‌تواند مسیر را عوض کند."
+      },
+      "tip": {
+        "en": "Fill the operations lead role before fixing next year’s expansion plan.",
+        "fa": "پیش از نهایی‌کردن طرح توسعهٔ سال آینده، مسئول عملیات را انتخاب کنید."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Put your best people on opportunities",
+        "fa": "سپردن فرصت‌ها به توانمندترین افراد"
+      },
+      "glabel": {
+        "en": "Put your best people…",
+        "fa": "سپردن فرصت‌ها به…"
+      },
+      "principle": {
+        "en": "Collins describes leaders placing their strongest people where future upside is greatest. Those choices can change which parts of the business grow.",
+        "fa": "کالینز از رهبرانی می‌گوید که قوی‌ترین افرادشان را به فرصت‌هایی با بیشترین ظرفیت رشد می‌گماردند. این انتخاب روی اینکه کدام بخش کسب‌وکار رشد کند اثر می‌گذارد."
+      },
+      "tip": {
+        "en": "Assign a strong manager to validate a promising sales channel and give the existing queue a clear owner.",
+        "fa": "بررسی یک کانال فروش امیدبخش را به مدیری توانمند بسپارید و مسئول رسیدگی به صف فعلی کارها را هم مشخص کنید."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Make bad news visible",
+        "fa": "آشکارشدن خبرهای بد"
+      },
+      "glabel": {
+        "en": "Make bad news visible",
+        "fa": "آشکارشدن خبرهای بد"
+      },
+      "principle": {
+        "en": "Teams learn when leaders invite questions, debate interpretations and examine failures openly. Collins emphasizes creating a climate in which facts reach decision makers.",
+        "fa": "تیم زمانی یاد می‌گیرد که مدیران از پرسش استقبال کنند، برداشت‌ها را به بحث بگذارند و شکست‌ها را علنی بررسی کنند. کالینز بر فضایی تأکید دارد که واقعیت در آن به تصمیم‌گیرندگان برسد."
+      },
+      "tip": {
+        "en": "Open the retention review with lost accounts and invite support staff to explain the patterns they see.",
+        "fa": "جلسهٔ ماندگاری را با حساب‌های ازدست‌رفته شروع کنید و از تیم پشتیبانی بخواهید الگوهای مشاهده‌شده را توضیح دهد."
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "The Stockdale paradox",
+        "fa": "تناقض استاکدیل"
+      },
+      "glabel": {
+        "en": "The Stockdale paradox",
+        "fa": "تناقض استاکدیل"
+      },
+      "principle": {
+        "en": "The principle couples commitment to eventual success with an unsparing view of present conditions. Leaders must hold both while making decisions.",
+        "fa": "این اصل امید به موفقیت نهایی را با نگاه بی‌پرده به شرایط فعلی همراه می‌کند. رهبر باید هر دو را هنگام تصمیم‌گیری در نظر بگیرد."
+      },
+      "tip": {
+        "en": "Keep the turnaround goal while updating the cash runway and the weekly sales requirement.",
+        "fa": "هدف بازگشت به مسیر رشد را حفظ کنید و هم‌زمان مدت دوام نقدینگی و فروش هفتگی لازم را به‌روز کنید."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Red flags",
+        "fa": "علامت‌های هشدار"
+      },
+      "glabel": {
+        "en": "Red flags",
+        "fa": "علامت‌های هشدار"
+      },
+      "principle": {
+        "en": "A designated escalation mechanism can surface facts that would otherwise be missed or downplayed in routine reporting.",
+        "fa": "سازوکاری مشخص برای گزارش مسئله به مدیران می‌تواند واقعیت‌هایی را آشکار کند که در گزارش‌های عادی گم می‌شوند یا کم‌اهمیت جلوه می‌کنند."
+      },
+      "tip": {
+        "en": "Give every support lead a direct escalation route when the same failure recurs during a pilot.",
+        "fa": "برای هر سرپرست پشتیبانی مسیری مستقیم برای گزارش خرابی تکرارشونده در طرح آزمایشی فراهم کنید."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Distinctive capability",
+        "fa": "توانمندی متمایز"
+      },
+      "glabel": {
+        "en": "Distinctive capability",
+        "fa": "توانمندی متمایز"
+      },
+      "principle": {
+        "en": "One circle asks where the organization could become exceptionally capable. Current competence is a starting point for investigation.",
+        "fa": "یکی از دایره‌ها می‌پرسد سازمان در چه کاری می‌تواند به توانمندی ممتاز برسد. مهارت فعلی نقطهٔ شروع بررسی است."
+      },
+      "tip": {
+        "en": "Compare your repair turnaround with the strongest regional specialists and interview customers about the gap.",
+        "fa": "سرعت تعمیر خود را با بهترین متخصصان منطقه مقایسه کنید و دربارهٔ این اختلاف با مشتریان حرف بزنید."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Economic denominator",
+        "fa": "مخرج اقتصادی"
+      },
+      "glabel": {
+        "en": "Economic denominator",
+        "fa": "مخرج اقتصادی"
+      },
+      "principle": {
+        "en": "A focused measure such as profit per customer or per visit can reveal what drives the economic engine and how decisions affect it.",
+        "fa": "معیاری متمرکز مانند سود به‌ازای هر مشتری یا هر مراجعه می‌تواند نشان دهد چه چیزی موتور اقتصادی را می‌گرداند و تصمیم‌ها چه اثری دارند."
+      },
+      "tip": {
+        "en": "Recalculate service economics once per repair and once per technician-hour to see which measure guides staffing.",
+        "fa": "اقتصاد خدمات را یک‌بار به‌ازای هر تعمیر و یک‌بار به‌ازای هر ساعت کار تعمیرکار حساب کنید و ببینید کدام معیار به تصمیم استخدام کمک بیشتری می‌کند."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Genuine passion",
+        "fa": "علاقهٔ واقعی"
+      },
+      "glabel": {
+        "en": "Genuine passion",
+        "fa": "علاقهٔ واقعی"
+      },
+      "principle": {
+        "en": "The third circle asks what the people in the institution care deeply about. The concept lies in the overlap of all three circles.",
+        "fa": "دایرهٔ سوم می‌پرسد کارکنان واقعاً به چه چیزی اهمیت می‌دهند. مفهوم جوجه‌تیغی در محل تلاقی هر سه دایره شکل می‌گیرد."
+      },
+      "tip": {
+        "en": "Ask which assignments people volunteer for and compare those answers with the economics and capability evidence.",
+        "fa": "بپرسید افراد برای چه کارهایی داوطلب می‌شوند و پاسخ‌ها را با شواهد اقتصادی و توانمندی مقایسه کنید."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Culture of discipline",
+        "fa": "فرهنگ انضباط"
+      },
+      "glabel": {
+        "en": "Culture of discipline",
+        "fa": "فرهنگ انضباط"
+      },
+      "principle": {
+        "en": "Disciplined people exercise judgment within a coherent set of priorities. A stop-doing list protects resources for what fits those priorities.",
+        "fa": "افراد منضبط در چارچوب اولویت‌هایی روشن از قضاوت خود استفاده می‌کنند. فهرست کارهایی که باید متوقف شوند، منابع را برای همان اولویت‌ها آزاد می‌کند."
+      },
+      "tip": {
+        "en": "End a promotion that ties up repair staff without increasing profit per technician-hour.",
+        "fa": "تبلیغی را متوقف کنید که وقت تعمیرکاران را می‌گیرد و سود به‌ازای ساعت کارشان را بالا نمی‌برد."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "Technology accelerators",
+        "fa": "فناوری به‌عنوان شتاب‌دهنده"
+      },
+      "glabel": {
+        "en": "Technology accelerators",
+        "fa": "فناوری به‌عنوان…"
+      },
+      "principle": {
+        "en": "The study portrays technology as a way to accelerate a sound concept. The selection starts with a clear understanding of the value the organization intends to deliver.",
+        "fa": "در این مطالعه، فناوری راهی برای سرعت‌دادن به یک مفهوم سنجیده است. انتخاب فناوری از شناخت روشن ارزشی شروع می‌شود که سازمان می‌خواهد ایجاد کند."
+      },
+      "tip": {
+        "en": "Pilot routing software only after defining how faster dispatch affects the service promise and economics.",
+        "fa": "وقتی اثر اعزام سریع‌تر بر وعدهٔ خدمات و درآمد و هزینه روشن شد، نرم‌افزار مسیریابی را به‌صورت آزمایشی اجرا کنید."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "The flywheel",
+        "fa": "چرخ طیار"
+      },
+      "glabel": {
+        "en": "The flywheel",
+        "fa": "چرخ طیار"
+      },
+      "principle": {
+        "en": "Related actions can reinforce each other over many repetitions. Collins contrasts that cumulative effect with repeated changes of direction that dissipate momentum.",
+        "fa": "کارهای مرتبط اگر بارها تکرار شوند می‌توانند اثر یکدیگر را تقویت کنند. کالینز نشان می‌دهد تغییر پی‌درپی مسیر چگونه نیرویی را که به‌مرور جمع شده از بین می‌برد."
+      },
+      "tip": {
+        "en": "Map how faster repairs lead to referrals, denser routes and still faster repairs. Check each link with data.",
+        "fa": "نشان دهید تعمیر سریع‌تر چطور معرفی به دیگران و تراکم مسیر را بالا می‌برد و دوباره تعمیرها را سریع‌تر می‌کند. هر پیوند را با داده بسنجید."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Main idea",
+      "fa": "ایدهٔ اصلی"
+    },
+    "principle": {
+      "en": "Collins compares companies that made a sustained leap in performance with comparison firms and distills patterns of leadership, focus and disciplined execution.",
+      "fa": "کالینز شرکت‌هایی را که جهشی پایدار در عملکرد داشتند با شرکت‌های مشابه مقایسه می‌کند و الگوهای رهبری، تمرکز و اجرای منضبط را از دل آن بیرون می‌کشد."
+    },
+    "example": {
+      "en": "Compare five years of results for two service firms before attributing one strong quarter to a turnaround.",
+      "fa": "پیش از نسبت‌دادن یک فصل قوی به تحول شرکت، نتایج پنج‌سالهٔ دو شرکت خدماتی را مقایسه کنید."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Describe the leap",
+        "fa": "شرح جهش"
+      },
+      "body": {
+        "en": "Explain why the book looks for sustained performance across years and uses comparison companies.",
+        "fa": "توضیح دهید کتاب چرا عملکرد پایدار در طول سال‌ها را بررسی می‌کند و سراغ شرکت‌های مشابه می‌رود."
+      },
+      "example": {
+        "en": "Compare five years of results for two service firms before attributing one strong quarter to a turnaround.",
+        "fa": "پیش از نسبت‌دادن یک فصل قوی به تحول شرکت، نتایج پنج‌سالهٔ دو شرکت خدماتی را مقایسه کنید."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Run a facts review",
+        "fa": "مرور واقعیت‌ها"
+      },
+      "body": {
+        "en": "Collect a hard fact and invite people close to the work to challenge the prevailing explanation.",
+        "fa": "واقعیتی ناخوشایند را مطرح کنید و از افراد نزدیک به کار بخواهید توضیح رایج را به چالش بکشند."
+      },
+      "example": {
+        "en": "Review missed repair appointments with dispatchers and separate booking errors from staffing gaps.",
+        "fa": "نوبت‌های تعمیر ازدست‌رفته را با مسئولان اعزام مرور کنید و خطای رزرو را از کمبود نیرو جدا کنید."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Draft your three circles",
+        "fa": "ترسیم سه دایره"
+      },
+      "body": {
+        "en": "Use observed strengths, a candidate economic denominator and team motivation to write a focused concept.",
+        "fa": "با تکیه بر توانمندی‌های مشاهده‌شده، یک مخرج اقتصادی پیشنهادی و انگیزهٔ تیم، مفهوم متمرکز خود را بنویسید."
+      },
+      "example": {
+        "en": "Test whether urgent local repairs meet your capability, passion and profit-per-hour criteria.",
+        "fa": "بررسی کنید تعمیرات فوری محلی با معیارهای توانمندی، علاقه و سود به‌ازای ساعت هم‌خوانی دارد یا نه."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Cut a distraction",
+        "fa": "حذف کار حاشیه‌ای"
+      },
+      "body": {
+        "en": "Identify one activity outside the overlap and reallocate its capacity to a reinforcing activity.",
+        "fa": "یک کار خارج از نقطهٔ تلاقی سه دایره را پیدا کنید و ظرفیتش را به کاری بدهید که مسیر اصلی را تقویت می‌کند."
+      },
+      "example": {
+        "en": "Move dispatch hours from low-use long-distance coverage to neighborhoods with high referral potential.",
+        "fa": "ساعت‌های اعزام را از پوشش دوردست و کم‌تقاضا به محله‌هایی منتقل کنید که ظرفیت معرفی به مشتریان تازه دارند."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Measure the flywheel",
+        "fa": "سنجش چرخ طیار"
+      },
+      "body": {
+        "en": "Track the links quarterly and revise your explanation when the expected reinforcement fails to appear.",
+        "fa": "پیوندها را هر فصل بسنجید و اگر اثر تقویتی مورد انتظار دیده نشد، توضیح خود را بازبینی کنید."
+      },
+      "example": {
+        "en": "Track repair times, referrals and route density. If referrals rise without better density, inspect where the new requests originate.",
+        "fa": "زمان تعمیر، معرفی‌ها و تراکم مسیر را ثبت کنید. اگر معرفی بیشتر شد و تراکم بالا نرفت، محل درخواست‌های تازه را بررسی کنید."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://www.jimcollins.com/article_topics/articles/good-to-great.html",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Put your best people on opportunities",
+        "fa": "سپردن فرصت‌ها به توانمندترین افراد"
+      },
+      "d": {
+        "en": "Assign a strong manager to validate a promising sales channel and give the existing queue a clear owner.",
+        "fa": "بررسی یک کانال فروش امیدبخش را به مدیری توانمند بسپارید و مسئول رسیدگی به صف فعلی کارها را هم مشخص کنید."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Red flags",
+        "fa": "علامت‌های هشدار"
+      },
+      "d": {
+        "en": "Give every support lead a direct escalation route when the same failure recurs during a pilot.",
+        "fa": "برای هر سرپرست پشتیبانی مسیری مستقیم برای گزارش خرابی تکرارشونده در طرح آزمایشی فراهم کنید."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Genuine passion",
+        "fa": "علاقهٔ واقعی"
+      },
+      "d": {
+        "en": "Ask which assignments people volunteer for and compare those answers with the economics and capability evidence.",
+        "fa": "بپرسید افراد برای چه کارهایی داوطلب می‌شوند و پاسخ‌ها را با شواهد اقتصادی و توانمندی مقایسه کنید."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "The flywheel",
+        "fa": "چرخ طیار"
+      },
+      "d": {
+        "en": "Map how faster repairs lead to referrals, denser routes and still faster repairs. Check each link with data.",
+        "fa": "نشان دهید تعمیر سریع‌تر چطور معرفی به دیگران و تراکم مسیر را بالا می‌برد و دوباره تعمیرها را سریع‌تر می‌کند. هر پیوند را با داده بسنجید."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial guide to selected ideas. The applications and examples illustrate ways to use them.",
+    "fa": "این راهنما به ایده‌هایی منتخب از کتاب می‌پردازد. کاربردها و مثال‌ها راه‌هایی برای استفاده از آن‌ها نشان می‌دهند."
+  },
+  "flow": {
+    "en": [
+      "Build the leadership team",
+      "Face the facts",
+      "Find the Hedgehog Concept",
+      "Compound disciplined action"
+    ],
+    "fa": [
+      "ساختن تیم رهبری",
+      "رویارویی با واقعیت",
+      "یافتن مفهوم جوجه‌تیغی",
+      "انباشتن اثر کار منضبط"
+    ]
+  }
+});
+</script>
+</body>
+</html>

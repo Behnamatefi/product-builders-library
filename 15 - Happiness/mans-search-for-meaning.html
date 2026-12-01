@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Man’s Search for Meaning — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "mans-search-for-meaning",
+    "folder": "15 - Happiness",
+    "groupNum": 15,
+    "group": {
+      "en": "Happiness",
+      "fa": "شادکامی"
+    },
+    "author": {
+      "en": "Viktor E. Frankl",
+      "fa": "ویکتور ای. فرانکل"
+    },
+    "eyebrow_author": {
+      "en": "Viktor E. Frankl",
+      "fa": "ویکتور ای. فرانکل"
+    },
+    "book": {
+      "en": "Man’s Search for Meaning",
+      "fa": "انسان در جست‌وجوی معنا"
+    },
+    "hero_title": {
+      "en": "Man’s Search for Meaning",
+      "fa": "انسان در جست‌وجوی معنا"
+    },
+    "dek": {
+      "en": "Viktor Frankl recounts his imprisonment in Nazi concentration camps and introduces logotherapy, his approach to the human search for meaning. His account moves between memories of individual lives under persecution and reflections on work, love, and responsibility.",
+      "fa": "ویکتور فرانکل از زندانی‌شدنش در اردوگاه‌های نازی‌ها می‌گوید و معنادرمانی، رویکردش به جست‌وجوی معنا، را معرفی می‌کند. کتاب میان خاطرهٔ زندگی افراد زیر آزار نازی‌ها و تأمل دربارهٔ کار، عشق و مسئولیت رفت‌وآمد می‌کند."
+    },
+    "published": {
+      "en": "1946",
+      "fa": "۱۹۴۶"
+    },
+    "discussion": true,
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "Viktor Frankl recounts his imprisonment in Nazi concentration camps and introduces logotherapy, his approach to the human search for meaning. His account moves between memories of individual lives under persecution and reflections on work, love, and responsibility.",
+      "fa": "ویکتور فرانکل از زندانی‌شدنش در اردوگاه‌های نازی‌ها می‌گوید و معنادرمانی، رویکردش به جست‌وجوی معنا، را معرفی می‌کند. کتاب میان خاطرهٔ زندگی افراد زیر آزار نازی‌ها و تأمل دربارهٔ کار، عشق و مسئولیت رفت‌وآمد می‌کند."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Read the first part as a survivor’s account and the second as Frankl’s introduction to logotherapy.",
+      "fa": "بخش اول را روایت یک بازمانده بخوانید و بخش دوم را معرفی معنادرمانی از زبان فرانکل."
+    }
+  },
+  "tldr": [
+    {
+      "en": "Viktor Frankl recounts his imprisonment in Nazi concentration camps and introduces logotherapy, his approach to the human search for meaning. His account moves between memories of individual lives under persecution and reflections on work, love, and responsibility.",
+      "fa": "ویکتور فرانکل از زندانی‌شدنش در اردوگاه‌های نازی‌ها می‌گوید و معنادرمانی، رویکردش به جست‌وجوی معنا، را معرفی می‌کند. کتاب میان خاطرهٔ زندگی افراد زیر آزار نازی‌ها و تأمل دربارهٔ کار، عشق و مسئولیت رفت‌وآمد می‌کند."
+    },
+    {
+      "en": "Frankl describes the shock of arrival, separation, and the loss of personal possessions. The narrative records the camp’s assault on the ordinary markers of a person’s identity.",
+      "fa": "فرانکل از شوک ورود، جدایی و از دست دادن وسایل شخصی می‌گوید. روایتش نشان می‌دهد اردوگاه چطور نشانه‌های عادی هویت فردی را از آدم‌ها می‌گرفت."
+    },
+    {
+      "en": "During forced labor, Frankl recalls his wife and reflects on how the image of a loved person can remain vivid in their absence. He also identifies encounters with beauty and nature as experiences that can carry meaning.",
+      "fa": "فرانکل هنگام کار اجباری همسرش را به یاد می‌آورد و به این فکر می‌کند که تصویر عزیزان چگونه در غیابشان زنده می‌ماند. او دیدن زیبایی و مواجهه با طبیعت را هم تجربه‌هایی می‌داند که می‌توانند معنا داشته باشند."
+    },
+    {
+      "en": "Frankl asks what a particular situation calls for from the person in it. The emphasis makes meaning concrete and allows the answer to change over a person’s life.",
+      "fa": "فرانکل می‌پرسد هر موقعیت مشخص از فردی که در آن قرار گرفته چه می‌طلبد. این پرسش معنا را ملموس می‌کند و جا می‌گذارد تا پاسخ در طول زندگی تغییر کند."
+    },
+    {
+      "en": "The book moves from individual episodes to a more systematic explanation of logotherapy. That structure lets readers connect a concept to the remembered scenes that illuminate it.",
+      "fa": "کتاب از خاطره‌های شخصی به توضیح منظم‌تر معنادرمانی می‌رسد. این ساختار به خواننده اجازه می‌دهد هر مفهوم را به خاطره‌هایی پیوند دهد که آن را روشن‌تر می‌کنند."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "Frankl’s testimony",
+        "fa": "شهادت فرانکل"
+      },
+      "gist": {
+        "en": "Frankl describes the shock of arrival, separation, and the loss of personal possessions. The narrative records the camp’s assault on the ordinary markers of a person’s identity.",
+        "fa": "فرانکل از شوک ورود، جدایی و از دست دادن وسایل شخصی می‌گوید. روایتش نشان می‌دهد اردوگاه چطور نشانه‌های عادی هویت فردی را از آدم‌ها می‌گرفت."
+      },
+      "more": {
+        "en": "Frankl describes emotional numbness developing amid hunger, exhaustion, and repeated violence. He interprets it as a way some prisoners endured the immediate demands of camp life.",
+        "fa": "فرانکل از کرختی عاطفی در میان گرسنگی، خستگی و خشونت مکرر می‌گوید. در برداشت او، این یکی از راه‌هایی بود که برخی زندانی‌ها با آن روزهای اردوگاه را تاب می‌آوردند."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Sources of meaning",
+        "fa": "سرچشمه‌های معنا"
+      },
+      "gist": {
+        "en": "Frankl treats doing a deed or creating something as one route to meaning. In the memoir, imagining future work gives him a particular responsibility to live toward.",
+        "fa": "فرانکل انجام کاری یا آفریدن چیزی را یکی از راه‌های یافتن معنا می‌داند. در خاطراتش، فکرکردن به کاری که در آینده می‌خواهد انجام دهد به او مسئولیتی مشخص می‌دهد تا به سوی آن پیش برود."
+      },
+      "more": {
+        "en": "During forced labor, Frankl recalls his wife and reflects on how the image of a loved person can remain vivid in their absence. He also identifies encounters with beauty and nature as experiences that can carry meaning.",
+        "fa": "فرانکل هنگام کار اجباری همسرش را به یاد می‌آورد و به این فکر می‌کند که تصویر عزیزان چگونه در غیابشان زنده می‌ماند. او دیدن زیبایی و مواجهه با طبیعت را هم تجربه‌هایی می‌داند که می‌توانند معنا داشته باشند."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "The vocabulary of logotherapy",
+        "fa": "مفهوم‌های معنادرمانی"
+      },
+      "gist": {
+        "en": "Frankl gives a central place to the search for meaning in his account of motivation. A specific person, task, or commitment can orient decisions when several options are available.",
+        "fa": "فرانکل در توضیح انگیزهٔ انسان برای جست‌وجوی معنا جایگاهی محوری قائل است. وقتی چند گزینه پیش روست، توجه به فردی خاص، کاری مشخص یا تعهدی شخصی می‌تواند به تصمیم جهت بدهد."
+      },
+      "more": {
+        "en": "Frankl uses the existential vacuum to describe an experience of emptiness and a loss of direction. He discusses boredom as one way this may become noticeable when routine stops filling the day.",
+        "fa": "فرانکل «خلأ وجودی» را برای توصیف احساس پوچی و از دست دادن جهت به کار می‌برد. از ملال به‌عنوان یکی از نشانه‌هایی می‌گوید که وقتی روز دیگر با عادت‌های همیشگی پر نمی‌شود، ممکن است به چشم بیاید."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "Reading memoir and theory together",
+        "fa": "خواندن خاطره و نظریه در کنار هم"
+      },
+      "gist": {
+        "en": "The book moves from individual episodes to a more systematic explanation of logotherapy. That structure lets readers connect a concept to the remembered scenes that illuminate it.",
+        "fa": "کتاب از خاطره‌های شخصی به توضیح منظم‌تر معنادرمانی می‌رسد. این ساختار به خواننده اجازه می‌دهد هر مفهوم را به خاطره‌هایی پیوند دهد که آن را روشن‌تر می‌کنند."
+      },
+      "more": {
+        "en": "Frankl describes small choices some people found even in the camps. These episodes occur amid extreme force, deprivation, and chance, conditions that profoundly shaped who survived.",
+        "fa": "فرانکل از انتخاب‌های کوچکی می‌گوید که بعضی افراد حتی در اردوگاه پیش روی خود می‌دیدند. این خاطره‌ها در دل خشونت شدید، محرومیت و اتفاق‌هایی رخ می‌دهند که بر زنده‌ماندن آدم‌ها اثر تعیین‌کننده داشتند."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "Arrival and shock",
+        "fa": "ورود و شوک"
+      },
+      "glabel": {
+        "en": "Arrival and shock",
+        "fa": "ورود و شوک"
+      },
+      "principle": {
+        "en": "Frankl describes the shock of arrival, separation, and the loss of personal possessions. The narrative records the camp’s assault on the ordinary markers of a person’s identity.",
+        "fa": "فرانکل از شوک ورود، جدایی و از دست دادن وسایل شخصی می‌گوید. روایتش نشان می‌دهد اردوگاه چطور نشانه‌های عادی هویت فردی را از آدم‌ها می‌گرفت."
+      },
+      "example": {
+        "en": "Find one object a prisoner loses on arrival. What part of their life outside the camp did it represent?",
+        "fa": "وسیله‌ای را پیدا کنید که یکی از زندانی‌ها هنگام ورود از دست می‌دهد. آن وسیله یادآور کدام بخش از زندگی‌اش بیرون اردوگاه است؟"
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "Numbness in the camp",
+        "fa": "کرختی در اردوگاه"
+      },
+      "glabel": {
+        "en": "Numbness in the camp",
+        "fa": "کرختی در اردوگاه"
+      },
+      "principle": {
+        "en": "Frankl describes emotional numbness developing amid hunger, exhaustion, and repeated violence. He interprets it as a way some prisoners endured the immediate demands of camp life.",
+        "fa": "فرانکل از کرختی عاطفی در میان گرسنگی، خستگی و خشونت مکرر می‌گوید. در برداشت او، این یکی از راه‌هایی بود که برخی زندانی‌ها با آن روزهای اردوگاه را تاب می‌آوردند."
+      },
+      "example": {
+        "en": "In one episode, identify what the narrator describes seeing and what he infers about the prisoners’ reactions.",
+        "fa": "در یکی از خاطره‌ها مشخص کنید راوی چه چیزی را دیده و چه برداشتی از واکنش زندانی‌ها کرده است."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "After liberation",
+        "fa": "پس از آزادی"
+      },
+      "glabel": {
+        "en": "After liberation",
+        "fa": "پس از آزادی"
+      },
+      "principle": {
+        "en": "The account follows prisoners into the disorientation of liberation. Frankl describes joy returning slowly as people reckon with lost relationships and expectations.",
+        "fa": "روایت پس از آزادی هم زندانی‌ها را در دل سردرگمی‌شان دنبال می‌کند. فرانکل از بازگشت آهستهٔ شادی می‌گوید، در حالی که آدم‌ها با از دست دادن عزیزان و برآورده‌نشدن انتظارهایشان روبه‌رو می‌شوند."
+      },
+      "example": {
+        "en": "Choose a detail from the liberation section that complicates the expectation of immediate relief.",
+        "fa": "از بخش آزادی جزئیاتی پیدا کنید که نشان دهد آسودگی بلافاصله از راه نمی‌رسد."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Work and contribution",
+        "fa": "کار و سهم‌داشتن"
+      },
+      "glabel": {
+        "en": "Work and contribution",
+        "fa": "کار و سهم‌داشتن"
+      },
+      "principle": {
+        "en": "Frankl treats doing a deed or creating something as one route to meaning. In the memoir, imagining future work gives him a particular responsibility to live toward.",
+        "fa": "فرانکل انجام کاری یا آفریدن چیزی را یکی از راه‌های یافتن معنا می‌داند. در خاطراتش، فکرکردن به کاری که در آینده می‌خواهد انجام دهد به او مسئولیتی مشخص می‌دهد تا به سوی آن پیش برود."
+      },
+      "example": {
+        "en": "Name a piece of unfinished work that matters to a particular person. Who would benefit if that person finished it?",
+        "fa": "کار ناتمامی را در نظر بگیرید که برای کسی اهمیت دارد. اگر آن را تمام کند، چه کسی از نتیجه‌اش بهره می‌برد؟"
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Love and encounter",
+        "fa": "عشق و دیدار"
+      },
+      "glabel": {
+        "en": "Love and encounter",
+        "fa": "عشق و دیدار"
+      },
+      "principle": {
+        "en": "During forced labor, Frankl recalls his wife and reflects on how the image of a loved person can remain vivid in their absence. He also identifies encounters with beauty and nature as experiences that can carry meaning.",
+        "fa": "فرانکل هنگام کار اجباری همسرش را به یاد می‌آورد و به این فکر می‌کند که تصویر عزیزان چگونه در غیابشان زنده می‌ماند. او دیدن زیبایی و مواجهه با طبیعت را هم تجربه‌هایی می‌داند که می‌توانند معنا داشته باشند."
+      },
+      "example": {
+        "en": "Read the passage about his wife and note what the memory changes in that moment of the narrative.",
+        "fa": "بخشی را که دربارهٔ همسرش است بخوانید و بنویسید یاد او در همان لحظه چه تغییری در تجربهٔ فرانکل ایجاد می‌کند."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Facing unavoidable suffering",
+        "fa": "مواجهه با رنج ناگزیر"
+      },
+      "glabel": {
+        "en": "Facing unavoidable…",
+        "fa": "مواجهه با رنج ناگزیر"
+      },
+      "principle": {
+        "en": "Frankl describes the attitude someone takes toward unavoidable suffering as a possible source of meaning. He also says that when the cause can be changed, taking action to change it is meaningful.",
+        "fa": "فرانکل نحوهٔ مواجهه با رنج ناگزیر را یکی از سرچشمه‌های ممکن معنا می‌داند. می‌گوید اگر بتوان علت رنج را تغییر داد، اقدام برای تغییر آن خودش معنادار است."
+      },
+      "example": {
+        "en": "Discuss how these two ideas apply to the loss of a loved one and to conditions at work that could be improved.",
+        "fa": "گفت‌وگو کنید که این دو ایده دربارهٔ از دست دادن عزیزان و دربارهٔ شرایط کاریِ قابل‌بهبود چگونه معنا پیدا می‌کنند."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "The will to meaning",
+        "fa": "خواستِ معنا"
+      },
+      "glabel": {
+        "en": "The will to meaning",
+        "fa": "خواستِ معنا"
+      },
+      "principle": {
+        "en": "Frankl gives a central place to the search for meaning in his account of motivation. A specific person, task, or commitment can orient decisions when several options are available.",
+        "fa": "فرانکل در توضیح انگیزهٔ انسان برای جست‌وجوی معنا جایگاهی محوری قائل است. وقتی چند گزینه پیش روست، توجه به فردی خاص، کاری مشخص یا تعهدی شخصی می‌تواند به تصمیم جهت بدهد."
+      },
+      "example": {
+        "en": "Describe a choice someone might make differently after identifying the person who depends on them.",
+        "fa": "تصمیمی را در نظر بگیرید که ممکن است وقتی کسی می‌فهمد فرد دیگری به او اتکا دارد، شکل دیگری پیدا کند."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "The existential vacuum",
+        "fa": "خلأ وجودی"
+      },
+      "glabel": {
+        "en": "The existential vacuum",
+        "fa": "خلأ وجودی"
+      },
+      "principle": {
+        "en": "Frankl uses the existential vacuum to describe an experience of emptiness and a loss of direction. He discusses boredom as one way this may become noticeable when routine stops filling the day.",
+        "fa": "فرانکل «خلأ وجودی» را برای توصیف احساس پوچی و از دست دادن جهت به کار می‌برد. از ملال به‌عنوان یکی از نشانه‌هایی می‌گوید که وقتی روز دیگر با عادت‌های همیشگی پر نمی‌شود، ممکن است به چشم بیاید."
+      },
+      "example": {
+        "en": "Imagine a free Sunday after a busy month. What detail would help distinguish a welcome rest from the kind of emptiness Frankl describes?",
+        "fa": "یک یکشنبهٔ آزاد بعد از ماهی پرکار را تصور کنید. چه جزئیاتی کمک می‌کند استراحت دلپذیر را از حس پوچی‌ای که فرانکل توصیف می‌کند تشخیص دهید؟"
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Responsibility in a situation",
+        "fa": "مسئولیت در یک موقعیت مشخص"
+      },
+      "glabel": {
+        "en": "Responsibility in a…",
+        "fa": "مسئولیت در یک موقعیت…"
+      },
+      "principle": {
+        "en": "Frankl asks what a particular situation calls for from the person in it. The emphasis makes meaning concrete and allows the answer to change over a person’s life.",
+        "fa": "فرانکل می‌پرسد هر موقعیت مشخص از فردی که در آن قرار گرفته چه می‌طلبد. این پرسش معنا را ملموس می‌کند و جا می‌گذارد تا پاسخ در طول زندگی تغییر کند."
+      },
+      "example": {
+        "en": "Give an example of a responsibility that could matter this week and change after a family member recovers.",
+        "fa": "مسئولیتی را مثال بزنید که این هفته اهمیت دارد و پس از بهبودی یکی از اعضای خانواده ممکن است تغییر کند."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Lived experience and explanation",
+        "fa": "تجربهٔ زیسته و توضیح"
+      },
+      "glabel": {
+        "en": "Lived experience and…",
+        "fa": "تجربهٔ زیسته و توضیح"
+      },
+      "principle": {
+        "en": "The book moves from individual episodes to a more systematic explanation of logotherapy. That structure lets readers connect a concept to the remembered scenes that illuminate it.",
+        "fa": "کتاب از خاطره‌های شخصی به توضیح منظم‌تر معنادرمانی می‌رسد. این ساختار به خواننده اجازه می‌دهد هر مفهوم را به خاطره‌هایی پیوند دهد که آن را روشن‌تر می‌کنند."
+      },
+      "example": {
+        "en": "Pair one camp episode with a claim made in the theory section. Describe what the episode can show directly.",
+        "fa": "خاطره‌ای از اردوگاه را کنار یکی از ادعاهای بخش نظری بگذارید. بگویید آن خاطره چه چیزی را مستقیم نشان می‌دهد."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "Agency under coercion",
+        "fa": "اختیار در شرایط اجبار"
+      },
+      "glabel": {
+        "en": "Agency under coercion",
+        "fa": "اختیار در شرایط اجبار"
+      },
+      "principle": {
+        "en": "Frankl describes small choices some people found even in the camps. These episodes occur amid extreme force, deprivation, and chance, conditions that profoundly shaped who survived.",
+        "fa": "فرانکل از انتخاب‌های کوچکی می‌گوید که بعضی افراد حتی در اردوگاه پیش روی خود می‌دیدند. این خاطره‌ها در دل خشونت شدید، محرومیت و اتفاق‌هایی رخ می‌دهند که بر زنده‌ماندن آدم‌ها اثر تعیین‌کننده داشتند."
+      },
+      "example": {
+        "en": "In an episode of one prisoner helping another, identify the available choice and two constraints imposed by the camp.",
+        "fa": "در خاطره‌ای که زندانی‌ای به دیگری کمک می‌کند، انتخاب ممکن و دو محدودیتی را که اردوگاه تحمیل کرده مشخص کنید."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Tragic optimism",
+        "fa": "خوش‌بینی در دل تراژدی"
+      },
+      "glabel": {
+        "en": "Tragic optimism",
+        "fa": "خوش‌بینی در دل تراژدی"
+      },
+      "principle": {
+        "en": "In the later postscript, Frankl considers how meaning can remain possible in the face of pain, guilt, and death. Each calls for a different response, including change after wrongdoing and action while time remains.",
+        "fa": "فرانکل در پی‌گفتارِ بعدی بررسی می‌کند چگونه حتی در برابر درد، احساس گناه و مرگ امکان معنا باقی می‌ماند. هر کدام پاسخی متفاوت می‌طلبد، از جبران پس از خطا تا عمل‌کردن تا وقتی هنوز فرصت هست."
+      },
+      "example": {
+        "en": "Take an example of an apology and repair. Explain how it fits Frankl’s account of responding to guilt.",
+        "fa": "نمونه‌ای از عذرخواهی و جبران را در نظر بگیرید و توضیح دهید چه ربطی به برداشت فرانکل از مواجهه با احساس گناه دارد."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Reading lenses",
+      "fa": "زاویه‌های خواندن"
+    },
+    "principle": {
+      "en": "Viktor Frankl recounts his imprisonment in Nazi concentration camps and introduces logotherapy, his approach to the human search for meaning. His account moves between memories of individual lives under persecution and reflections on work, love, and responsibility.",
+      "fa": "ویکتور فرانکل از زندانی‌شدنش در اردوگاه‌های نازی‌ها می‌گوید و معنادرمانی، رویکردش به جست‌وجوی معنا، را معرفی می‌کند. کتاب میان خاطرهٔ زندگی افراد زیر آزار نازی‌ها و تأمل دربارهٔ کار، عشق و مسئولیت رفت‌وآمد می‌کند."
+    },
+    "example": {
+      "en": "Name a concrete event in the first part and a question about meaning in the second.",
+      "fa": "رخدادی مشخص از بخش اول و پرسشی دربارهٔ معنا از بخش دوم نام ببرید."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Identify the two parts",
+        "fa": "دو بخش کتاب را بشناسید"
+      },
+      "body": {
+        "en": "Read the first part as a survivor’s account and the second as Frankl’s introduction to logotherapy.",
+        "fa": "بخش اول را روایت یک بازمانده بخوانید و بخش دوم را معرفی معنادرمانی از زبان فرانکل."
+      },
+      "example": {
+        "en": "Name a concrete event in the first part and a question about meaning in the second.",
+        "fa": "رخدادی مشخص از بخش اول و پرسشی دربارهٔ معنا از بخش دوم نام ببرید."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Find meaning in specifics",
+        "fa": "معنا را در جزئیات پیدا کنید"
+      },
+      "body": {
+        "en": "Track what matters to an individual in a remembered scene. Notice how a person, a task, or a remembered experience gives the scene direction.",
+        "fa": "در یکی از خاطره‌ها دنبال کنید چه چیزی برای یک فرد اهمیت دارد. ببینید یک شخص، یک کار یا یاد یک تجربه چگونه به صحنه جهت می‌دهد."
+      },
+      "example": {
+        "en": "Find what the memory of his wife lets Frankl focus on during forced labor.",
+        "fa": "ببینید یاد همسرش در هنگام کار اجباری توجه فرانکل را به چه چیزی جلب می‌کند."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Read choices in context",
+        "fa": "انتخاب را در بسترش بخوانید"
+      },
+      "body": {
+        "en": "When Frankl describes a choice, identify both what a prisoner can do and the conditions imposed by the camp.",
+        "fa": "وقتی فرانکل از انتخابی می‌گوید، هم کاری را که زندانی می‌تواند انجام دهد مشخص کنید و هم شرایطی را که اردوگاه به او تحمیل کرده است."
+      },
+      "example": {
+        "en": "In a scene about sharing food, map the immediate choice and the scarcity that gives it weight.",
+        "fa": "در صحنه‌ای دربارهٔ تقسیم غذا، انتخاب همان لحظه و کمبودی را که به آن اهمیت می‌دهد مشخص کنید."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Evaluate how a claim is supported",
+        "fa": "پشتوانهٔ هر ادعا را بسنجید"
+      },
+      "body": {
+        "en": "Separate remembered observation, Frankl’s interpretation, and the broader claims he makes about motivation. Each supports a different kind of conclusion.",
+        "fa": "مشاهدهٔ به‌یادمانده، برداشت فرانکل و ادعاهای کلی‌ترش دربارهٔ انگیزه را از هم تشخیص دهید. از هر کدام می‌شود نوع متفاوتی نتیجه گرفت."
+      },
+      "example": {
+        "en": "Mark which parts of an episode describe behavior and which explain it. Say what further evidence a general claim would need.",
+        "fa": "مشخص کنید کدام بخش خاطره رفتار را شرح می‌دهد و کدام بخش آن را توضیح می‌دهد. بگویید یک ادعای کلی چه شواهد بیشتری می‌خواهد."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Carry one question into the present",
+        "fa": "یک پرسش را به امروز بیاورید"
+      },
+      "body": {
+        "en": "Use Frankl’s question about responsibility in a specific everyday case. Keep attention on the people involved and on conditions that can be changed.",
+        "fa": "پرسش فرانکل دربارهٔ مسئولیت را در موقعیتی مشخص از زندگی روزمره به کار ببرید. به آدم‌های درگیر و شرایطی که می‌شود تغییر داد توجه کنید."
+      },
+      "example": {
+        "en": "After a community project loses funding, identify one commitment the group can still honor and one condition it could work to change.",
+        "fa": "فرض کنید یک طرح محلی بودجه‌اش را از دست داده است. یک تعهد را که گروه هنوز می‌تواند به آن عمل کند و یکی از شرایطی را که می‌تواند برای تغییرش تلاش کند مشخص کنید."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://www.beacon.org/Mans-Search-for-Meaning-P2247.aspx",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "After liberation",
+        "fa": "پس از آزادی"
+      },
+      "d": {
+        "en": "Choose a detail from the liberation section that complicates the expectation of immediate relief.",
+        "fa": "از بخش آزادی جزئیاتی پیدا کنید که نشان دهد آسودگی بلافاصله از راه نمی‌رسد."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Facing unavoidable suffering",
+        "fa": "مواجهه با رنج ناگزیر"
+      },
+      "d": {
+        "en": "Discuss how these two ideas apply to the loss of a loved one and to conditions at work that could be improved.",
+        "fa": "گفت‌وگو کنید که این دو ایده دربارهٔ از دست دادن عزیزان و دربارهٔ شرایط کاریِ قابل‌بهبود چگونه معنا پیدا می‌کنند."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Responsibility in a situation",
+        "fa": "مسئولیت در یک موقعیت مشخص"
+      },
+      "d": {
+        "en": "Give an example of a responsibility that could matter this week and change after a family member recovers.",
+        "fa": "مسئولیتی را مثال بزنید که این هفته اهمیت دارد و پس از بهبودی یکی از اعضای خانواده ممکن است تغییر کند."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Tragic optimism",
+        "fa": "خوش‌بینی در دل تراژدی"
+      },
+      "d": {
+        "en": "Take an example of an apology and repair. Explain how it fits Frankl’s account of responding to guilt.",
+        "fa": "نمونه‌ای از عذرخواهی و جبران را در نظر بگیرید و توضیح دهید چه ربطی به برداشت فرانکل از مواجهه با احساس گناه دارد."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial reading guide. The themes and prompts offer ways to discuss the book.",
+    "fa": "این راهنمای خواندن، درون‌مایه‌ها و پرسش‌هایی برای گفت‌وگو دربارهٔ کتاب پیشنهاد می‌کند."
+  },
+  "flow": {
+    "en": [
+      "Frankl’s testimony",
+      "Sources of meaning",
+      "The vocabulary of logotherapy",
+      "Reading memoir and theory together"
+    ],
+    "fa": [
+      "شهادت فرانکل",
+      "سرچشمه‌های معنا",
+      "مفهوم‌های معنادرمانی",
+      "خواندن خاطره و نظریه در کنار هم"
+    ]
+  }
+});
+</script>
+</body>
+</html>

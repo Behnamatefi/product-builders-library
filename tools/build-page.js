@@ -61,9 +61,11 @@ function validate(d) {
   arr(m.chips, 3, 'meta.chips');
   arr(m.kboxes, 4, 'meta.kboxes');
   arr(d.tldr, 5, 'tldr') && d.tldr.forEach((t, i) => pair(t, `tldr[${i}]`));
-  arr(d.quotes, 6, 'quotes') && d.quotes.forEach((q, i) => pair(q, `quotes[${i}]`));
-  arr(d.media, 2, 'media');
-  arr(d.go, 3, 'go');
+  for (const key of ['quotes', 'media', 'go']) {
+    if (!Array.isArray(d[key])) bad(key, 'must be an array');
+  }
+  if (Array.isArray(d.go) && d.go.length === 0) bad('go', 'expected at least one source link');
+  (Array.isArray(d.quotes) ? d.quotes : []).forEach((q, i) => pair(q, `quotes[${i}]`));
   arr(d.stages, 5, 'stages');
 
   /* the graph draws parts + chapters + one core node; book.js assumes 4 + 12 */
@@ -79,7 +81,8 @@ function validate(d) {
     if (partKeys.has(p.key)) bad(`parts[${i}].key`, `duplicate "${p.key}"`);
     partKeys.add(p.key);
     if (p.varc !== TONES[i]) bad(`parts[${i}].varc`, `expected ${TONES[i]}, got ${p.varc}`);
-    ['name', 'tag', 'gist', 'more'].forEach(k => pair(p[k], `parts[${i}].${k}`));
+    ['name', 'gist'].forEach(k => pair(p[k], `parts[${i}].${k}`));
+    ['tag', 'more'].filter(k => k in p).forEach(k => pair(p[k], `parts[${i}].${k}`));
     if (!Array.isArray(p.chapters) || p.chapters.length !== 3) {
       bad(`parts[${i}].chapters`, 'expected 3 chapter keys');
     } else {
@@ -96,7 +99,10 @@ function validate(d) {
      a clean 1..12 with no gaps or repeats */
   const seen = new Map();
   Object.entries(chapters).forEach(([k, c]) => {
-    ['name', 'glabel', 'principle', 'more', 'example', 'tip', 'pitfall']
+    ['name', 'glabel', 'principle']
+      .forEach(f => pair(c[f], `chapters.${k}.${f}`));
+    if (!c.example && !c.tip) bad(`chapters.${k}`, 'expected an example or a prompt');
+    ['example', 'more', 'tip', 'pitfall'].filter(f => f in c)
       .forEach(f => pair(c[f], `chapters.${k}.${f}`));
     if (!Number.isInteger(c.n) || c.n < 1 || c.n > 12) bad(`chapters.${k}.n`, `out of range: ${c.n}`);
     else if (seen.has(c.n)) bad(`chapters.${k}.n`, `duplicate of chapters.${seen.get(c.n)}`);
@@ -104,15 +110,17 @@ function validate(d) {
   });
   for (let n = 1; n <= 12; n++) if (!seen.has(n)) bad('chapters', `no chapter numbered ${n}`);
 
-  ['name', 'principle', 'more', 'example'].forEach(k => pair((d.core || {})[k], `core.${k}`));
+  ['name', 'principle', 'example'].forEach(k => pair((d.core || {})[k], `core.${k}`));
+  if (d.core && 'more' in d.core) pair(d.core.more, 'core.more');
 
   (d.stages || []).forEach((s, i) => {
     if (s.level !== i + 1) bad(`stages[${i}].level`, `expected ${i + 1}, got ${s.level}`);
-    ['badge', 'title', 'tagline', 'body', 'example', 'gain']
+    ['badge', 'title', 'body', 'example']
       .forEach(k => pair(s[k], `stages[${i}].${k}`));
+    ['tagline', 'gain'].filter(k => k in s).forEach(k => pair(s[k], `stages[${i}].${k}`));
   });
 
-  (d.media || []).forEach((x, i) => {
+  (Array.isArray(d.media) ? d.media : []).forEach((x, i) => {
     if (!/^https?:\/\//.test(x.url || '')) bad(`media[${i}].url`, 'must be an absolute http(s) url');
     ['src', 'title', 'desc', 'best'].forEach(k => pair(x[k], `media[${i}].${k}`));
     ['en', 'fa'].forEach(l => {
@@ -121,7 +129,7 @@ function validate(d) {
     });
   });
 
-  (d.go || []).forEach((g, i) => {
+  (Array.isArray(d.go) ? d.go : []).forEach((g, i) => {
     if (!/^https?:\/\//.test(g.url || '')) bad(`go[${i}].url`, 'must be an absolute http(s) url');
     pair(g.label, `go[${i}].label`);
   });

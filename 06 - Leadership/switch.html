@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Switch — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "switch",
+    "folder": "06 - Leadership",
+    "groupNum": 6,
+    "group": {
+      "en": "Leadership",
+      "fa": "رهبری"
+    },
+    "author": {
+      "en": "Chip Heath and Dan Heath",
+      "fa": "چیپ هیث و دن هیث"
+    },
+    "eyebrow_author": {
+      "en": "Chip Heath and Dan Heath",
+      "fa": "چیپ هیث و دن هیث"
+    },
+    "book": {
+      "en": "Switch",
+      "fa": "کلید تغییر"
+    },
+    "hero_title": {
+      "en": "Switch",
+      "fa": "کلید تغییر"
+    },
+    "dek": {
+      "en": "The Heath brothers explain how to make a difficult change easier by giving people clear direction, building motivation, and shaping the setting where the behavior happens.",
+      "fa": "برادران هیث توضیح می‌دهند چطور می‌شود با روشن‌کردن مسیر، تقویت انگیزه و تغییر شرایط انجام کار، یک تغییر دشوار را ساده‌تر کرد."
+    },
+    "published": {
+      "en": "2010",
+      "fa": "۲۰۱۰"
+    },
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "The Heath brothers explain how to make a difficult change easier by giving people clear direction, building motivation, and shaping the setting where the behavior happens.",
+      "fa": "برادران هیث توضیح می‌دهند چطور می‌شود با روشن‌کردن مسیر، تقویت انگیزه و تغییر شرایط انجام کار، یک تغییر دشوار را ساده‌تر کرد."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Turn your change goal into a behavior someone can perform today.",
+      "fa": "هدف تغییر را به کاری تبدیل کنید که یک نفر همین امروز بتواند انجامش دهد."
+    }
+  },
+  "tldr": [
+    {
+      "en": "The Heath brothers explain how to make a difficult change easier by giving people clear direction, building motivation, and shaping the setting where the behavior happens.",
+      "fa": "برادران هیث توضیح می‌دهند چطور می‌شود با روشن‌کردن مسیر، تقویت انگیزه و تغییر شرایط انجام کار، یک تغییر دشوار را ساده‌تر کرد."
+    },
+    {
+      "en": "A bright spot is an instance where the desired change already works under comparable constraints. Finding what people do differently can reveal a behavior worth spreading.",
+      "fa": "نمونه موفق جایی است که تغییر دلخواه با محدودیت‌هایی مشابه عملی شده است. بررسی رفتار آن افراد می‌تواند کاری را نشان دهد که ارزش گسترش دارد."
+    },
+    {
+      "en": "A small early milestone makes the work feel achievable and lets progress become visible. The authors describe this as shrinking the change.",
+      "fa": "نقطه عطفی کوچک در ابتدای مسیر، کار را شدنی جلوه می‌دهد و پیشرفت را قابل‌دیدن می‌کند. نویسندگان این کار را کوچک‌کردن تغییر می‌نامند."
+    },
+    {
+      "en": "In ambiguous situations, people look at what peers do. Making real examples of the new behavior visible supplies a social cue.",
+      "fa": "در موقعیت مبهم، افراد به رفتار همکارانشان نگاه می‌کنند. نشان‌دادن نمونه‌های واقعی رفتار تازه، نشانه‌ای از روال گروه به دست می‌دهد."
+    },
+    {
+      "en": "Resistance can follow from unclear instructions, weak emotional investment, or a situation that makes old habits easy. Each calls for a different intervention.",
+      "fa": "مقاومت می‌تواند از دستور مبهم، انگیزه کم یا شرایطی بیاید که تکرار عادت قدیمی را آسان می‌کند. هرکدام راه‌حل متفاوتی دارد."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "Give clear direction",
+        "fa": "مسیر را روشن کنید"
+      },
+      "gist": {
+        "en": "A bright spot is an instance where the desired change already works under comparable constraints. Finding what people do differently can reveal a behavior worth spreading.",
+        "fa": "نمونه موفق جایی است که تغییر دلخواه با محدودیت‌هایی مشابه عملی شده است. بررسی رفتار آن افراد می‌تواند کاری را نشان دهد که ارزش گسترش دارد."
+      },
+      "more": {
+        "en": "Broad instructions leave people sorting through choices at the moment of action. A critical move specifies one behavior that can be observed and repeated.",
+        "fa": "دستور کلی افراد را درست موقع عمل با چند انتخاب روبه‌رو می‌کند. گام تعیین‌کننده یک رفتار مشخص است که می‌شود آن را دید و تکرار کرد."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Build motivation",
+        "fa": "انگیزه ایجاد کنید"
+      },
+      "gist": {
+        "en": "The Elephant represents the emotional side of action. Seeing a problem's effects firsthand can make a change feel more urgent than an abstract report does.",
+        "fa": "«فیل» نماینده بخش احساسی رفتار است. دیدن مستقیم پیامدهای یک مشکل می‌تواند ضرورت تغییر را بیش از یک گزارش کلی ملموس کند."
+      },
+      "more": {
+        "en": "A small early milestone makes the work feel achievable and lets progress become visible. The authors describe this as shrinking the change.",
+        "fa": "نقطه عطفی کوچک در ابتدای مسیر، کار را شدنی جلوه می‌دهد و پیشرفت را قابل‌دیدن می‌کند. نویسندگان این کار را کوچک‌کردن تغییر می‌نامند."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Shape the path",
+        "fa": "مسیر را هموار کنید"
+      },
+      "gist": {
+        "en": "The Path is the setting in which people act. Altering the immediate situation can remove friction or make the desired action the easy choice.",
+        "fa": "«مسیر» همان شرایطی است که افراد در آن دست به عمل می‌زنند. تغییر این شرایط می‌تواند اصطکاک را کم کند یا انتخاب رفتار مطلوب را آسان‌تر کند."
+      },
+      "more": {
+        "en": "An action trigger sets a specific time or situation for a behavior. An established event can prompt a fresh action until it becomes routine.",
+        "fa": "محرک عمل زمان یا موقعیتی مشخص برای یک رفتار تعیین می‌کند. اتفاقی که از قبل تکرار می‌شود می‌تواند یادآور کار تازه باشد تا به عادت تبدیل شود."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "Keep the change going",
+        "fa": "تغییر را ادامه دهید"
+      },
+      "gist": {
+        "en": "Resistance can follow from unclear instructions, weak emotional investment, or a situation that makes old habits easy. Each calls for a different intervention.",
+        "fa": "مقاومت می‌تواند از دستور مبهم، انگیزه کم یا شرایطی بیاید که تکرار عادت قدیمی را آسان می‌کند. هرکدام راه‌حل متفاوتی دارد."
+      },
+      "more": {
+        "en": "A clear move can start the change, while motivation and a supportive environment help it survive repeated use. The three parts can reinforce one another.",
+        "fa": "گامی روشن می‌تواند تغییر را شروع کند. انگیزه و شرایط مناسب کمک می‌کنند رفتار تازه در استفاده مکرر دوام بیاورد. این سه بخش می‌توانند همدیگر را تقویت کنند."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "Find the bright spots",
+        "fa": "نمونه‌های موفق را پیدا کنید"
+      },
+      "glabel": {
+        "en": "Find the bright spots",
+        "fa": "نمونه‌های موفق را…"
+      },
+      "principle": {
+        "en": "A bright spot is an instance where the desired change already works under comparable constraints. Finding what people do differently can reveal a behavior worth spreading.",
+        "fa": "نمونه موفق جایی است که تغییر دلخواه با محدودیت‌هایی مشابه عملی شده است. بررسی رفتار آن افراد می‌تواند کاری را نشان دهد که ارزش گسترش دارد."
+      },
+      "tip": {
+        "en": "Watch a team that closes support handoffs on time and identify the step the other teams could copy.",
+        "fa": "کار تیمی را ببینید که درخواست‌های پشتیبانی را به‌موقع تحویل می‌دهد. مرحله‌ای را پیدا کنید که تیم‌های دیگر بتوانند تکرار کنند."
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "Script a critical move",
+        "fa": "گام تعیین‌کننده را مشخص کنید"
+      },
+      "glabel": {
+        "en": "Script a critical move",
+        "fa": "گام تعیین‌کننده را…"
+      },
+      "principle": {
+        "en": "Broad instructions leave people sorting through choices at the moment of action. A critical move specifies one behavior that can be observed and repeated.",
+        "fa": "دستور کلی افراد را درست موقع عمل با چند انتخاب روبه‌رو می‌کند. گام تعیین‌کننده یک رفتار مشخص است که می‌شود آن را دید و تکرار کرد."
+      },
+      "tip": {
+        "en": "Replace a broad handoff goal with an instruction to assign an owner before moving a ticket to review.",
+        "fa": "هدف کلی بهبود تحویل کار را به اقدامی روشن تبدیل کنید. پیش از فرستادن هر درخواست برای بررسی، مسئول آن را تعیین کنید."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Point to the destination",
+        "fa": "مقصد را نشان دهید"
+      },
+      "glabel": {
+        "en": "Point to the…",
+        "fa": "مقصد را نشان دهید"
+      },
+      "principle": {
+        "en": "The Rider is the book's metaphor for deliberate thought. A concrete picture of the destination gives the Rider a way to judge which next steps lead toward it.",
+        "fa": "«سوارکار» در کتاب استعاره‌ای برای بخش سنجیده فکر است. تصویر روشن مقصد کمک می‌کند بفهمیم کدام گام ما را به آن نزدیک می‌کند."
+      },
+      "tip": {
+        "en": "Describe a Friday handoff where every open request has a named owner and a next step.",
+        "fa": "وضعیت تحویل کار در پایان هفته را طوری تعریف کنید که هر درخواست باز، مسئول و گام بعدی مشخصی داشته باشد."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Make the problem felt",
+        "fa": "مسئله را ملموس کنید"
+      },
+      "glabel": {
+        "en": "Make the problem felt",
+        "fa": "مسئله را ملموس کنید"
+      },
+      "principle": {
+        "en": "The Elephant represents the emotional side of action. Seeing a problem's effects firsthand can make a change feel more urgent than an abstract report does.",
+        "fa": "«فیل» نماینده بخش احساسی رفتار است. دیدن مستقیم پیامدهای یک مشکل می‌تواند ضرورت تغییر را بیش از یک گزارش کلی ملموس کند."
+      },
+      "tip": {
+        "en": "Play a short, permissioned clip of a customer trying to find their order status.",
+        "fa": "با اجازه مشتری، بخش کوتاهی از تلاش او برای پیداکردن وضعیت سفارش را پخش کنید."
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Shrink the change",
+        "fa": "تغییر را کوچک کنید"
+      },
+      "glabel": {
+        "en": "Shrink the change",
+        "fa": "تغییر را کوچک کنید"
+      },
+      "principle": {
+        "en": "A small early milestone makes the work feel achievable and lets progress become visible. The authors describe this as shrinking the change.",
+        "fa": "نقطه عطفی کوچک در ابتدای مسیر، کار را شدنی جلوه می‌دهد و پیشرفت را قابل‌دیدن می‌کند. نویسندگان این کار را کوچک‌کردن تغییر می‌نامند."
+      },
+      "tip": {
+        "en": "Start with a single team and one required handoff field for its first week.",
+        "fa": "هفته اول از یک تیم شروع کنید و تنها یک فیلد را هنگام تحویل کار اجباری کنید."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Grow the people",
+        "fa": "اعتماد به توان تغییر را تقویت کنید"
+      },
+      "glabel": {
+        "en": "Grow the people",
+        "fa": "اعتماد به توان تغییر…"
+      },
+      "principle": {
+        "en": "An identity that fits the new behavior can support motivation. Treating unfamiliar tasks as skills people can develop also prepares them for bumps during practice.",
+        "fa": "اگر رفتار تازه با هویت حرفه‌ای افراد جور باشد، انگیزه می‌گیرند. دیدن کار ناآشنا به‌عنوان مهارتی آموختنی هم کمک می‌کند برای دشواری‌های تمرین آماده باشند."
+      },
+      "tip": {
+        "en": "Invite experienced support staff to model the new handoff and coach a colleague through a real case.",
+        "fa": "از اعضای باتجربه پشتیبانی بخواهید تحویل تازه را نشان دهند و در یک درخواست واقعی کنار همکارشان باشند."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Tweak the environment",
+        "fa": "شرایط انجام کار را تغییر دهید"
+      },
+      "glabel": {
+        "en": "Tweak the environment",
+        "fa": "شرایط انجام کار را…"
+      },
+      "principle": {
+        "en": "The Path is the setting in which people act. Altering the immediate situation can remove friction or make the desired action the easy choice.",
+        "fa": "«مسیر» همان شرایطی است که افراد در آن دست به عمل می‌زنند. تغییر این شرایط می‌تواند اصطکاک را کم کند یا انتخاب رفتار مطلوب را آسان‌تر کند."
+      },
+      "tip": {
+        "en": "Put the next-owner field beside the button that sends a ticket to review.",
+        "fa": "فیلد مسئول بعدی را کنار دکمه ارسال درخواست برای بررسی بگذارید."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Attach action to a cue",
+        "fa": "برای عمل نشانه بگذارید"
+      },
+      "glabel": {
+        "en": "Attach action to a cue",
+        "fa": "برای عمل نشانه بگذارید"
+      },
+      "principle": {
+        "en": "An action trigger sets a specific time or situation for a behavior. An established event can prompt a fresh action until it becomes routine.",
+        "fa": "محرک عمل زمان یا موقعیتی مشخص برای یک رفتار تعیین می‌کند. اتفاقی که از قبل تکرار می‌شود می‌تواند یادآور کار تازه باشد تا به عادت تبدیل شود."
+      },
+      "tip": {
+        "en": "Use the end of the daily triage meeting as the cue to verify ownership of open requests.",
+        "fa": "پایان جلسه روزانه اولویت‌بندی را نشانه بررسی مسئول درخواست‌های باز قرار دهید."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Rally the herd",
+        "fa": "از رفتار جمع کمک بگیرید"
+      },
+      "glabel": {
+        "en": "Rally the herd",
+        "fa": "از رفتار جمع کمک بگیرید"
+      },
+      "principle": {
+        "en": "In ambiguous situations, people look at what peers do. Making real examples of the new behavior visible supplies a social cue.",
+        "fa": "در موقعیت مبهم، افراد به رفتار همکارانشان نگاه می‌کنند. نشان‌دادن نمونه‌های واقعی رفتار تازه، نشانه‌ای از روال گروه به دست می‌دهد."
+      },
+      "tip": {
+        "en": "Let two early adopters demonstrate their real handoffs in the weekly team meeting.",
+        "fa": "در جلسه هفتگی از دو نفر که زودتر روش تازه را پذیرفته‌اند بخواهید نمونه واقعی تحویل کارشان را نشان دهند."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Diagnose the barrier",
+        "fa": "مانع را تشخیص دهید"
+      },
+      "glabel": {
+        "en": "Diagnose the barrier",
+        "fa": "مانع را تشخیص دهید"
+      },
+      "principle": {
+        "en": "Resistance can follow from unclear instructions, weak emotional investment, or a situation that makes old habits easy. Each calls for a different intervention.",
+        "fa": "مقاومت می‌تواند از دستور مبهم، انگیزه کم یا شرایطی بیاید که تکرار عادت قدیمی را آسان می‌کند. هرکدام راه‌حل متفاوتی دارد."
+      },
+      "tip": {
+        "en": "Observe one missed handoff to see whether people knew what to do, cared about the outcome, and had the right tools.",
+        "fa": "یک تحویل ناموفق را بررسی کنید. ببینید افراد می‌دانستند چه کنند، نتیجه برایشان مهم بود و ابزار لازم را داشتند."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "Combine direction and support",
+        "fa": "دستور روشن را با حمایت همراه کنید"
+      },
+      "glabel": {
+        "en": "Combine direction and…",
+        "fa": "دستور روشن را با…"
+      },
+      "principle": {
+        "en": "A clear move can start the change, while motivation and a supportive environment help it survive repeated use. The three parts can reinforce one another.",
+        "fa": "گامی روشن می‌تواند تغییر را شروع کند. انگیزه و شرایط مناسب کمک می‌کنند رفتار تازه در استفاده مکرر دوام بیاورد. این سه بخش می‌توانند همدیگر را تقویت کنند."
+      },
+      "tip": {
+        "en": "Show the recurring customer problem, specify the ownership step, and put the needed field in the workflow.",
+        "fa": "مشکل تکراری مشتری را نشان دهید، گام تعیین مسئول را روشن کنید و فیلد لازم را داخل روال کار بگذارید."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Reinforce early wins",
+        "fa": "موفقیت‌های اولیه را تقویت کنید"
+      },
+      "glabel": {
+        "en": "Reinforce early wins",
+        "fa": "موفقیت‌های اولیه را…"
+      },
+      "principle": {
+        "en": "Visible progress can build confidence in the new behavior. Specific recognition also shows observers which behavior produced the improvement.",
+        "fa": "پیشرفت قابل‌مشاهده می‌تواند اعتماد به رفتار تازه را بیشتر کند. قدردانی مشخص به دیگران هم نشان می‌دهد چه کاری باعث بهبود شده است."
+      },
+      "tip": {
+        "en": "Share a case where assigning an owner early kept a customer from making a second call.",
+        "fa": "نمونه‌ای را به اشتراک بگذارید که تعیین زودهنگام مسئول، مشتری را از تماس دوم بی‌نیاز کرد."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Main idea",
+      "fa": "ایدهٔ اصلی"
+    },
+    "principle": {
+      "en": "The Heath brothers explain how to make a difficult change easier by giving people clear direction, building motivation, and shaping the setting where the behavior happens.",
+      "fa": "برادران هیث توضیح می‌دهند چطور می‌شود با روشن‌کردن مسیر، تقویت انگیزه و تغییر شرایط انجام کار، یک تغییر دشوار را ساده‌تر کرد."
+    },
+    "example": {
+      "en": "On every urgent ticket, enter the next owner before sending it onward.",
+      "fa": "پیش از ارجاع هر درخواست فوری، مسئول بعدی را وارد کنید."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Specify one action",
+        "fa": "یک اقدام را دقیق کنید"
+      },
+      "body": {
+        "en": "Turn your change goal into a behavior someone can perform today.",
+        "fa": "هدف تغییر را به کاری تبدیل کنید که یک نفر همین امروز بتواند انجامش دهد."
+      },
+      "example": {
+        "en": "On every urgent ticket, enter the next owner before sending it onward.",
+        "fa": "پیش از ارجاع هر درخواست فوری، مسئول بعدی را وارد کنید."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Find a working example",
+        "fa": "نمونه‌ای را پیدا کنید که جواب داده"
+      },
+      "body": {
+        "en": "Look for people who already manage the behavior in similar conditions.",
+        "fa": "افرادی را پیدا کنید که همین رفتار را در شرایط مشابه انجام می‌دهند."
+      },
+      "example": {
+        "en": "Observe the team whose urgent tickets rarely lose an owner.",
+        "fa": "کار تیمی را مشاهده کنید که درخواست‌های فوری‌اش به‌ندرت بی‌مسئول می‌ماند."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Give people a reason to start",
+        "fa": "دلیلی برای شروع بسازید"
+      },
+      "body": {
+        "en": "Make the human consequence visible and offer a first step that feels manageable.",
+        "fa": "پیامد تغییر برای افراد را ملموس کنید و گام اولی پیشنهاد دهید که شدنی به نظر برسد."
+      },
+      "example": {
+        "en": "Share a real customer delay and pilot the ownership step on urgent tickets for one week.",
+        "fa": "نمونه واقعی معطلی مشتری را نشان دهید و یک هفته تعیین مسئول را فقط روی درخواست‌های فوری امتحان کنید."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Change the moment of action",
+        "fa": "لحظه اقدام را تغییر دهید"
+      },
+      "body": {
+        "en": "Put a prompt or a better default exactly where the old habit takes over.",
+        "fa": "یادآور یا پیش‌فرض بهتر را همان جایی بگذارید که عادت قدیمی دوباره به کار می‌افتد."
+      },
+      "example": {
+        "en": "Make the ownership field visible before the ticket can move to review.",
+        "fa": "فیلد مسئول را پیش از انتقال درخواست به مرحله بررسی نشان دهید."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Investigate stalled progress",
+        "fa": "علت توقف پیشرفت را بررسی کنید"
+      },
+      "body": {
+        "en": "Compare where the new behavior sticks and stalls. Use missed cases to decide whether to clarify, motivate, or adjust the workflow.",
+        "fa": "جاهایی را که رفتار تازه جا افتاده با جاهایی که متوقف شده مقایسه کنید. از موارد ناموفق بفهمید کجا به توضیح، انگیزه یا تغییر روال نیاز است."
+      },
+      "example": {
+        "en": "If one shift keeps missing owners, observe its end-of-day workflow and test the smallest relevant adjustment.",
+        "fa": "اگر یک شیفت همچنان درخواست بی‌مسئول می‌گذارد، روال پایان شیفت را ببینید و کوچک‌ترین تغییر مرتبط را امتحان کنید."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://heathbrothers.com/books/switch/",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Point to the destination",
+        "fa": "مقصد را نشان دهید"
+      },
+      "d": {
+        "en": "Describe a Friday handoff where every open request has a named owner and a next step.",
+        "fa": "وضعیت تحویل کار در پایان هفته را طوری تعریف کنید که هر درخواست باز، مسئول و گام بعدی مشخصی داشته باشد."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Grow the people",
+        "fa": "اعتماد به توان تغییر را تقویت کنید"
+      },
+      "d": {
+        "en": "Invite experienced support staff to model the new handoff and coach a colleague through a real case.",
+        "fa": "از اعضای باتجربه پشتیبانی بخواهید تحویل تازه را نشان دهند و در یک درخواست واقعی کنار همکارشان باشند."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Rally the herd",
+        "fa": "از رفتار جمع کمک بگیرید"
+      },
+      "d": {
+        "en": "Let two early adopters demonstrate their real handoffs in the weekly team meeting.",
+        "fa": "در جلسه هفتگی از دو نفر که زودتر روش تازه را پذیرفته‌اند بخواهید نمونه واقعی تحویل کارشان را نشان دهند."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Reinforce early wins",
+        "fa": "موفقیت‌های اولیه را تقویت کنید"
+      },
+      "d": {
+        "en": "Share a case where assigning an owner early kept a customer from making a second call.",
+        "fa": "نمونه‌ای را به اشتراک بگذارید که تعیین زودهنگام مسئول، مشتری را از تماس دوم بی‌نیاز کرد."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial guide to selected ideas. The applications and examples illustrate ways to use them.",
+    "fa": "این راهنما به ایده‌هایی منتخب از کتاب می‌پردازد. کاربردها و مثال‌ها راه‌هایی برای استفاده از آن‌ها نشان می‌دهند."
+  },
+  "flow": {
+    "en": [
+      "Give clear direction",
+      "Build motivation",
+      "Shape the path",
+      "Keep the change going"
+    ],
+    "fa": [
+      "مسیر را روشن کنید",
+      "انگیزه ایجاد کنید",
+      "مسیر را هموار کنید",
+      "تغییر را ادامه دهید"
+    ]
+  }
+});
+</script>
+</body>
+</html>

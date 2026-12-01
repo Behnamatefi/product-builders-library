@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thinking, Fast and Slow — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "thinking-fast-and-slow",
+    "folder": "08 - Product Org",
+    "groupNum": 8,
+    "group": {
+      "en": "Product Org",
+      "fa": "سازمانِ محصول"
+    },
+    "author": {
+      "en": "Daniel Kahneman",
+      "fa": "دنیل کانمن"
+    },
+    "eyebrow_author": {
+      "en": "Daniel Kahneman",
+      "fa": "دنیل کانمن"
+    },
+    "book": {
+      "en": "Thinking, Fast and Slow",
+      "fa": "تفکر، سریع و کند"
+    },
+    "hero_title": {
+      "en": "Thinking, Fast and Slow",
+      "fa": "تفکر، سریع و کند"
+    },
+    "dek": {
+      "en": "Kahneman describes how intuitive judgment and deliberate reasoning interact, where systematic errors arise, and how to structure decisions to catch them.",
+      "fa": "کانمن توضیح می‌دهد قضاوت شهودی و استدلال سنجیده چطور بر هم اثر می‌گذارند، خطاهای نظام‌مند کجا شکل می‌گیرند و چگونه می‌توان فرایند تصمیم‌گیری را طوری چید که این خطاها آشکار شوند."
+    },
+    "published": {
+      "en": "2011",
+      "fa": "۲۰۱۱"
+    },
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "Kahneman describes how intuitive judgment and deliberate reasoning interact, where systematic errors arise, and how to structure decisions to catch them.",
+      "fa": "کانمن توضیح می‌دهد قضاوت شهودی و استدلال سنجیده چطور بر هم اثر می‌گذارند، خطاهای نظام‌مند کجا شکل می‌گیرند و چگونه می‌توان فرایند تصمیم‌گیری را طوری چید که این خطاها آشکار شوند."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Treat your instant answer as a hypothesis that can be checked.",
+      "fa": "پاسخ فوری را فرضیه‌ای بدانید که می‌شود آن را آزمود."
+    }
+  },
+  "tldr": [
+    {
+      "en": "Kahneman describes how intuitive judgment and deliberate reasoning interact, where systematic errors arise, and how to structure decisions to catch them.",
+      "fa": "کانمن توضیح می‌دهد قضاوت شهودی و استدلال سنجیده چطور بر هم اثر می‌گذارند، خطاهای نظام‌مند کجا شکل می‌گیرند و چگونه می‌توان فرایند تصمیم‌گیری را طوری چید که این خطاها آشکار شوند."
+    },
+    {
+      "en": "System 1 produces impressions and associations automatically. This speed helps with familiar tasks and can supply a convincing answer before a person has examined the evidence.",
+      "fa": "سیستم ۱ برداشت‌ها و تداعی‌ها را خودکار شکل می‌دهد. این سرعت در کارهای آشنا مفید است و گاهی پیش از بررسی شواهد، جوابی قانع‌کننده پیش چشم می‌آورد."
+    },
+    {
+      "en": "Ease of recall can stand in for frequency. An unusually vivid or recent case may feel common because it comes to mind quickly.",
+      "fa": "سهولت یادآوری گاهی جای فراوانی واقعی را می‌گیرد. اتفاقی پررنگ یا تازه ممکن است رایج به نظر برسد، چون زود به ذهن می‌آید."
+    },
+    {
+      "en": "Equivalent outcomes can prompt different choices depending on which side is made salient. A gain frame can direct attention to a different part of the trade-off than a loss frame.",
+      "fa": "نحوه بیان پیامدهای هم‌ارز می‌تواند انتخاب را تغییر دهد. چارچوب سود و چارچوب زیان توجه را به بخش‌های متفاوتی از همان انتخاب می‌برند."
+    },
+    {
+      "en": "Reliable expertise needs reasonably stable patterns and enough practice with informative feedback. Confidence alone offers weak evidence that these conditions hold.",
+      "fa": "شهود قابل‌اتکا به الگوهای نسبتاً پایدار و تمرین کافی با بازخورد روشنگر نیاز دارد. احساس اطمینان به‌تنهایی شاهد ضعیفی برای وجود این شرایط است."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "Two modes of thinking",
+        "fa": "دو شیوه فکرکردن"
+      },
+      "gist": {
+        "en": "System 1 produces impressions and associations automatically. This speed helps with familiar tasks and can supply a convincing answer before a person has examined the evidence.",
+        "fa": "سیستم ۱ برداشت‌ها و تداعی‌ها را خودکار شکل می‌دهد. این سرعت در کارهای آشنا مفید است و گاهی پیش از بررسی شواهد، جوابی قانع‌کننده پیش چشم می‌آورد."
+      },
+      "more": {
+        "en": "System 2 covers deliberate mental work such as comparing options and checking calculations. Attention is limited, so sustained scrutiny takes effort.",
+        "fa": "سیستم ۲ کارهای ذهنی سنجیده، مثل مقایسه گزینه‌ها و وارسی محاسبات را بر عهده دارد. ظرفیت توجه محدود است و بررسی دقیق به تلاش نیاز دارد."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Heuristics in judgment",
+        "fa": "میان‌برهای قضاوت"
+      },
+      "gist": {
+        "en": "An initial number can pull a later estimate toward it even when the number provides little information. Anchors can influence experts as well as novices.",
+        "fa": "عدد اولیه ممکن است برآورد بعدی را به سمت خود بکشد، حتی وقتی اطلاعات چندانی ندارد. این اثر می‌تواند بر متخصص و تازه‌کار هر دو اثر بگذارد."
+      },
+      "more": {
+        "en": "Ease of recall can stand in for frequency. An unusually vivid or recent case may feel common because it comes to mind quickly.",
+        "fa": "سهولت یادآوری گاهی جای فراوانی واقعی را می‌گیرد. اتفاقی پررنگ یا تازه ممکن است رایج به نظر برسد، چون زود به ذهن می‌آید."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Forecasts and choices",
+        "fa": "پیش‌بینی و انتخاب"
+      },
+      "gist": {
+        "en": "The planning fallacy makes a detailed story about the current project feel persuasive. An outside view starts from actual outcomes of comparable projects.",
+        "fa": "در خطای برنامه‌ریزی، روایت پرجزئیات پروژه فعلی قانع‌کننده به نظر می‌رسد. نگاه بیرونی از نتیجه واقعی پروژه‌های مشابه شروع می‌کند."
+      },
+      "more": {
+        "en": "Prospect theory describes how gains and losses are experienced relative to a reference point. In many choices, a loss weighs more than an equal-sized gain.",
+        "fa": "نظریه چشم‌انداز توضیح می‌دهد سود و زیان را نسبت به یک نقطه مرجع تجربه می‌کنیم. در بسیاری از انتخاب‌ها، زیان از سودی هم‌اندازه اثر بیشتری دارد."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "Design a better review",
+        "fa": "طراحی بررسی دقیق‌تر"
+      },
+      "gist": {
+        "en": "Reliable expertise needs reasonably stable patterns and enough practice with informative feedback. Confidence alone offers weak evidence that these conditions hold.",
+        "fa": "شهود قابل‌اتکا به الگوهای نسبتاً پایدار و تمرین کافی با بازخورد روشنگر نیاز دارد. احساس اطمینان به‌تنهایی شاهد ضعیفی برای وجود این شرایط است."
+      },
+      "more": {
+        "en": "A premortem assumes the plan has failed and asks participants to reconstruct why. The setup gives reservations a place in the discussion before the team commits.",
+        "fa": "در پیش‌مرگ‌نگری، تیم فرض می‌کند طرح شکست خورده و علت‌های احتمالی را بازسازی می‌کند. این تمرین پیش از تعهد، جایی برای طرح نگرانی‌ها باز می‌کند."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "System 1",
+        "fa": "سیستم ۱"
+      },
+      "glabel": {
+        "en": "System 1",
+        "fa": "سیستم ۱"
+      },
+      "principle": {
+        "en": "System 1 produces impressions and associations automatically. This speed helps with familiar tasks and can supply a convincing answer before a person has examined the evidence.",
+        "fa": "سیستم ۱ برداشت‌ها و تداعی‌ها را خودکار شکل می‌دهد. این سرعت در کارهای آشنا مفید است و گاهی پیش از بررسی شواهد، جوابی قانع‌کننده پیش چشم می‌آورد."
+      },
+      "tip": {
+        "en": "Write down your first impression of a prototype before checking which tasks users actually finish.",
+        "fa": "برداشت اولتان از نمونه اولیه را بنویسید. بعد بررسی کنید کاربران کدام کارها را واقعاً به پایان می‌رسانند."
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "System 2",
+        "fa": "سیستم ۲"
+      },
+      "glabel": {
+        "en": "System 2",
+        "fa": "سیستم ۲"
+      },
+      "principle": {
+        "en": "System 2 covers deliberate mental work such as comparing options and checking calculations. Attention is limited, so sustained scrutiny takes effort.",
+        "fa": "سیستم ۲ کارهای ذهنی سنجیده، مثل مقایسه گزینه‌ها و وارسی محاسبات را بر عهده دارد. ظرفیت توجه محدود است و بررسی دقیق به تلاش نیاز دارد."
+      },
+      "tip": {
+        "en": "Review an annual quote in a quiet block and calculate the full cost for the number of seats you need.",
+        "fa": "زمانی را به مرور پیشنهاد سالانه اختصاص دهید و هزینه کل تعداد حساب‌های موردنیاز را حساب کنید."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Question substitution",
+        "fa": "جایگزینی پرسش"
+      },
+      "glabel": {
+        "en": "Question substitution",
+        "fa": "جایگزینی پرسش"
+      },
+      "principle": {
+        "en": "When a judgment is difficult, intuition may answer an easier question without noticing the switch. An appealing presenter can make a weak proposal feel more credible.",
+        "fa": "وقتی قضاوت دشوار است، ذهن ممکن است بی‌آنکه متوجه شود به پرسشی ساده‌تر جواب دهد. ارائه‌دهنده خوش‌بیان می‌تواند طرحی ضعیف را معتبرتر جلوه دهد."
+      },
+      "tip": {
+        "en": "Before a pitch, write the actual decision question and name the evidence it requires.",
+        "fa": "پیش از جلسه ارائه، پرسش اصلی تصمیم و شواهد لازم برای پاسخ به آن را بنویسید."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Anchoring",
+        "fa": "اثر لنگر"
+      },
+      "glabel": {
+        "en": "Anchoring",
+        "fa": "اثر لنگر"
+      },
+      "principle": {
+        "en": "An initial number can pull a later estimate toward it even when the number provides little information. Anchors can influence experts as well as novices.",
+        "fa": "عدد اولیه ممکن است برآورد بعدی را به سمت خود بکشد، حتی وقتی اطلاعات چندانی ندارد. این اثر می‌تواند بر متخصص و تازه‌کار هر دو اثر بگذارد."
+      },
+      "tip": {
+        "en": "Write independent cost estimates before opening a vendor's price sheet.",
+        "fa": "پیش از دیدن فهرست قیمت فروشنده، برآوردهای مستقل هزینه را بنویسید."
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Availability",
+        "fa": "دسترس‌پذیری ذهنی"
+      },
+      "glabel": {
+        "en": "Availability",
+        "fa": "دسترس‌پذیری ذهنی"
+      },
+      "principle": {
+        "en": "Ease of recall can stand in for frequency. An unusually vivid or recent case may feel common because it comes to mind quickly.",
+        "fa": "سهولت یادآوری گاهی جای فراوانی واقعی را می‌گیرد. اتفاقی پررنگ یا تازه ممکن است رایج به نظر برسد، چون زود به ذهن می‌آید."
+      },
+      "tip": {
+        "en": "Check three months of issue logs before prioritizing the defect everyone remembers from yesterday.",
+        "fa": "قبل از اولویت‌دادن به خطایی که همه از دیروز به یاد دارند، گزارش خطاهای سه ماه را بررسی کنید."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Representativeness and base rates",
+        "fa": "شباهت و نرخ پایه"
+      },
+      "glabel": {
+        "en": "Representativeness…",
+        "fa": "شباهت و نرخ پایه"
+      },
+      "principle": {
+        "en": "People may estimate probability from how well a description fits a category. The category's prevalence still matters when judging how likely membership is.",
+        "fa": "گاهی احتمال را از روی شباهت یک توصیف به نمونه آشنای یک دسته حدس می‌زنیم. فراوانی خود آن دسته هم در ارزیابی احتمال اهمیت دارد."
+      },
+      "tip": {
+        "en": "Compare a convincing buyer profile with the observed purchase rate for accounts of that size.",
+        "fa": "پرونده مشتری ظاهراً راغب را با نرخ خرید ثبت‌شده برای شرکت‌های هم‌اندازه مقایسه کنید."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Outside view",
+        "fa": "نگاه بیرونی"
+      },
+      "glabel": {
+        "en": "Outside view",
+        "fa": "نگاه بیرونی"
+      },
+      "principle": {
+        "en": "The planning fallacy makes a detailed story about the current project feel persuasive. An outside view starts from actual outcomes of comparable projects.",
+        "fa": "در خطای برنامه‌ریزی، روایت پرجزئیات پروژه فعلی قانع‌کننده به نظر می‌رسد. نگاه بیرونی از نتیجه واقعی پروژه‌های مشابه شروع می‌کند."
+      },
+      "tip": {
+        "en": "Pull delivery dates for comparable migrations before forecasting the current one.",
+        "fa": "قبل از پیش‌بینی زمان مهاجرت فعلی، تاریخ واقعی تحویل مهاجرت‌های مشابه را پیدا کنید."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Reference points",
+        "fa": "نقطه مرجع"
+      },
+      "glabel": {
+        "en": "Reference points",
+        "fa": "نقطه مرجع"
+      },
+      "principle": {
+        "en": "Prospect theory describes how gains and losses are experienced relative to a reference point. In many choices, a loss weighs more than an equal-sized gain.",
+        "fa": "نظریه چشم‌انداز توضیح می‌دهد سود و زیان را نسبت به یک نقطه مرجع تجربه می‌کنیم. در بسیاری از انتخاب‌ها، زیان از سودی هم‌اندازه اثر بیشتری دارد."
+      },
+      "tip": {
+        "en": "Ask existing customers what allowance they expect before changing a plan's usage limit.",
+        "fa": "پیش از تغییر سقف مصرف پلن، از مشتریان فعلی بپرسید چه میزانی را حق معمول خود می‌دانند."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Framing effects",
+        "fa": "اثر چارچوب‌بندی"
+      },
+      "glabel": {
+        "en": "Framing effects",
+        "fa": "اثر چارچوب‌بندی"
+      },
+      "principle": {
+        "en": "Equivalent outcomes can prompt different choices depending on which side is made salient. A gain frame can direct attention to a different part of the trade-off than a loss frame.",
+        "fa": "نحوه بیان پیامدهای هم‌ارز می‌تواند انتخاب را تغییر دهد. چارچوب سود و چارچوب زیان توجه را به بخش‌های متفاوتی از همان انتخاب می‌برند."
+      },
+      "tip": {
+        "en": "Show the same result as 90 percent completed and 10 percent incomplete, then compare how reviewers respond.",
+        "fa": "یک نتیجه را هم با عبارت «۹۰ درصد تکمیل‌شده» و هم با «۱۰ درصد ناتمام» نشان دهید و واکنش‌ها را مقایسه کنید."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Expert intuition",
+        "fa": "شهود تخصصی"
+      },
+      "glabel": {
+        "en": "Expert intuition",
+        "fa": "شهود تخصصی"
+      },
+      "principle": {
+        "en": "Reliable expertise needs reasonably stable patterns and enough practice with informative feedback. Confidence alone offers weak evidence that these conditions hold.",
+        "fa": "شهود قابل‌اتکا به الگوهای نسبتاً پایدار و تمرین کافی با بازخورد روشنگر نیاز دارد. احساس اطمینان به‌تنهایی شاهد ضعیفی برای وجود این شرایط است."
+      },
+      "tip": {
+        "en": "For a confident sales forecast, ask how often this buyer signal preceded a signed contract.",
+        "fa": "برای پیش‌بینی مطمئن فروش، بررسی کنید این نشانه در گذشته چند بار به قرارداد امضاشده رسیده است."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "The premortem",
+        "fa": "بررسی شکست فرضی پیش از اجرا"
+      },
+      "glabel": {
+        "en": "The premortem",
+        "fa": "بررسی شکست فرضی پیش…"
+      },
+      "principle": {
+        "en": "A premortem assumes the plan has failed and asks participants to reconstruct why. The setup gives reservations a place in the discussion before the team commits.",
+        "fa": "در پیش‌مرگ‌نگری، تیم فرض می‌کند طرح شکست خورده و علت‌های احتمالی را بازسازی می‌کند. این تمرین پیش از تعهد، جایی برای طرح نگرانی‌ها باز می‌کند."
+      },
+      "tip": {
+        "en": "Ask everyone to write two reasons a rollout failed before anyone shares an opinion aloud.",
+        "fa": "پیش از گفت‌وگو، از هر نفر بخواهید دو علت برای شکست فرضی عرضه بنویسد."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Experience and memory",
+        "fa": "تجربه و خاطره"
+      },
+      "glabel": {
+        "en": "Experience and memory",
+        "fa": "تجربه و خاطره"
+      },
+      "principle": {
+        "en": "In the episodes Kahneman discusses, memory can put disproportionate weight on intense moments and endings. A later evaluation can therefore differ from the experience as it unfolded.",
+        "fa": "در نمونه‌های کانمن، خاطره ممکن است به لحظه‌های شدید و پایان تجربه وزن بیشتری بدهد. برای همین ارزیابی بعدی می‌تواند با آنچه در طول تجربه گذشته فرق کند."
+      },
+      "tip": {
+        "en": "Compare final ratings for a support call with friction logged at each step of the call.",
+        "fa": "امتیاز پایانی تماس پشتیبانی را با دشواری‌های ثبت‌شده در هر مرحله تماس مقایسه کنید."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Main idea",
+      "fa": "ایدهٔ اصلی"
+    },
+    "principle": {
+      "en": "Kahneman describes how intuitive judgment and deliberate reasoning interact, where systematic errors arise, and how to structure decisions to catch them.",
+      "fa": "کانمن توضیح می‌دهد قضاوت شهودی و استدلال سنجیده چطور بر هم اثر می‌گذارند، خطاهای نظام‌مند کجا شکل می‌گیرند و چگونه می‌توان فرایند تصمیم‌گیری را طوری چید که این خطاها آشکار شوند."
+    },
+    "example": {
+      "en": "Record which signup screen seems hardest, then watch where new users pause.",
+      "fa": "بنویسید کدام صفحه ثبت‌نام سخت‌تر به نظر می‌رسد، بعد مکث کاربران تازه را ببینید."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Catch the first impression",
+        "fa": "برداشت اول را ثبت کنید"
+      },
+      "body": {
+        "en": "Treat your instant answer as a hypothesis that can be checked.",
+        "fa": "پاسخ فوری را فرضیه‌ای بدانید که می‌شود آن را آزمود."
+      },
+      "example": {
+        "en": "Record which signup screen seems hardest, then watch where new users pause.",
+        "fa": "بنویسید کدام صفحه ثبت‌نام سخت‌تر به نظر می‌رسد، بعد مکث کاربران تازه را ببینید."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Name the shortcut",
+        "fa": "میان‌بر را پیدا کنید"
+      },
+      "body": {
+        "en": "Check whether a vivid example, a familiar type, or a starting number is doing the work.",
+        "fa": "ببینید نمونه‌ای پررنگ، شباهت ظاهری یا عدد اولیه چقدر در قضاوتتان سهم دارد."
+      },
+      "example": {
+        "en": "Compare the memorable outage with the full incident list before predicting recurrence.",
+        "fa": "پیش‌بینی تکرار قطعی را به بررسی فهرست کامل رخدادها موکول کنید."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Take the outside view",
+        "fa": "از بیرون به پروژه نگاه کنید"
+      },
+      "body": {
+        "en": "Build the first estimate from completed reference cases, then make explicit adjustments for relevant differences.",
+        "fa": "برآورد اولیه را از نمونه‌های پایان‌یافته بگیرید و بعد آن را بر اساس تفاوت‌های مرتبط تنظیم کنید."
+      },
+      "example": {
+        "en": "Use past migration durations and state how the larger dataset may affect the range.",
+        "fa": "زمان مهاجرت‌های گذشته را مبنا بگیرید و اثر حجم بیشتر داده را بر بازه تخمین توضیح دهید."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Preserve the trade-off",
+        "fa": "دادوستد را روشن نگه دارید"
+      },
+      "body": {
+        "en": "Express each option with the same baseline and show both outcomes when evaluating a frame.",
+        "fa": "گزینه‌ها را با مبنایی یکسان بیان کنید و برای سنجش اثر چارچوب، هر دو پیامد را نشان دهید."
+      },
+      "example": {
+        "en": "State both the share likely to finish and the share likely to drop off before choosing a design.",
+        "fa": "پیش از انتخاب طرح، هم سهم افرادی را که احتمالاً کار را تمام می‌کنند بیان کنید و هم سهم کسانی را که رها می‌کنند."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Build independent checks",
+        "fa": "بررسی مستقل را وارد فرایند کنید"
+      },
+      "body": {
+        "en": "Gather estimates independently, stress-test the preferred plan, and compare the recorded forecast with the eventual result.",
+        "fa": "برآوردها را مستقل بگیرید، طرح منتخب را در شرایط سخت فرضی بسنجید و در پایان پیش‌بینی ثبت‌شده را با نتیجه واقعی مقایسه کنید."
+      },
+      "example": {
+        "en": "For a launch review, file individual risk estimates, run a premortem, and schedule an after-action check.",
+        "fa": "برای بررسی عرضه، تخمین ریسک هر نفر را ثبت کنید، شکست فرضی را بررسی کنید و زمان مرور پس از عرضه را تعیین کنید."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://us.macmillan.com/books/9780374275631/thinkingfastandslow/",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Question substitution",
+        "fa": "جایگزینی پرسش"
+      },
+      "d": {
+        "en": "Before a pitch, write the actual decision question and name the evidence it requires.",
+        "fa": "پیش از جلسه ارائه، پرسش اصلی تصمیم و شواهد لازم برای پاسخ به آن را بنویسید."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Representativeness and base rates",
+        "fa": "شباهت و نرخ پایه"
+      },
+      "d": {
+        "en": "Compare a convincing buyer profile with the observed purchase rate for accounts of that size.",
+        "fa": "پرونده مشتری ظاهراً راغب را با نرخ خرید ثبت‌شده برای شرکت‌های هم‌اندازه مقایسه کنید."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Framing effects",
+        "fa": "اثر چارچوب‌بندی"
+      },
+      "d": {
+        "en": "Show the same result as 90 percent completed and 10 percent incomplete, then compare how reviewers respond.",
+        "fa": "یک نتیجه را هم با عبارت «۹۰ درصد تکمیل‌شده» و هم با «۱۰ درصد ناتمام» نشان دهید و واکنش‌ها را مقایسه کنید."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Experience and memory",
+        "fa": "تجربه و خاطره"
+      },
+      "d": {
+        "en": "Compare final ratings for a support call with friction logged at each step of the call.",
+        "fa": "امتیاز پایانی تماس پشتیبانی را با دشواری‌های ثبت‌شده در هر مرحله تماس مقایسه کنید."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial guide to selected ideas. The applications and examples illustrate ways to use them.",
+    "fa": "این راهنما به ایده‌هایی منتخب از کتاب می‌پردازد. کاربردها و مثال‌ها راه‌هایی برای استفاده از آن‌ها نشان می‌دهند."
+  },
+  "flow": {
+    "en": [
+      "Two modes of thinking",
+      "Heuristics in judgment",
+      "Forecasts and choices",
+      "Design a better review"
+    ],
+    "fa": [
+      "دو شیوه فکرکردن",
+      "میان‌برهای قضاوت",
+      "پیش‌بینی و انتخاب",
+      "طراحی بررسی دقیق‌تر"
+    ]
+  }
+});
+</script>
+</body>
+</html>

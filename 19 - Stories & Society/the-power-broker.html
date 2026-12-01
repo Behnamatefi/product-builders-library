@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Power Broker — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "the-power-broker",
+    "folder": "19 - Stories & Society",
+    "groupNum": 19,
+    "group": {
+      "en": "Stories & Society",
+      "fa": "داستان و جامعه"
+    },
+    "author": {
+      "en": "Robert A. Caro",
+      "fa": "رابرت اِی. کارو"
+    },
+    "eyebrow_author": {
+      "en": "Robert A. Caro",
+      "fa": "رابرت اِی. کارو"
+    },
+    "book": {
+      "en": "The Power Broker",
+      "fa": "دلال قدرت"
+    },
+    "hero_title": {
+      "en": "The Power Broker",
+      "fa": "دلال قدرت"
+    },
+    "dek": {
+      "en": "Robert Caro follows Robert Moses from civil-service reformer to a builder who shaped New York through public authorities, financing, and political alliances. The biography traces how he gathered power and who lived with the consequences of his projects.",
+      "fa": "رابرت کارو مسیر رابرت موزس را از اصلاح نظام اداری تا ساخت‌وسازهایی دنبال می‌کند که با کمک نهادهای عمومی، منابع مالی و ائتلاف‌های سیاسی چهرهٔ نیویورک را عوض کردند. زندگی‌نامه نشان می‌دهد موزس چگونه قدرت گرفت و چه کسانی با پیامدهای طرح‌هایش زندگی کردند."
+    },
+    "published": {
+      "en": "1974",
+      "fa": "۱۹۷۴"
+    },
+    "discussion": true,
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "Robert Caro follows Robert Moses from civil-service reformer to a builder who shaped New York through public authorities, financing, and political alliances. The biography traces how he gathered power and who lived with the consequences of his projects.",
+      "fa": "رابرت کارو مسیر رابرت موزس را از اصلاح نظام اداری تا ساخت‌وسازهایی دنبال می‌کند که با کمک نهادهای عمومی، منابع مالی و ائتلاف‌های سیاسی چهرهٔ نیویورک را عوض کردند. زندگی‌نامه نشان می‌دهد موزس چگونه قدرت گرفت و چه کسانی با پیامدهای طرح‌هایش زندگی کردند."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Read the biography as an inquiry into how an administrator acquired enough power to shape New York.",
+      "fa": "زندگی‌نامه را به‌عنوان تحقیقی بخوانید دربارهٔ اینکه یک مدیر اجرایی چگونه آن‌قدر قدرت پیدا کرد که نیویورک را شکل دهد."
+    }
+  },
+  "tldr": [
+    {
+      "en": "Robert Caro follows Robert Moses from civil-service reformer to a builder who shaped New York through public authorities, financing, and political alliances. The biography traces how he gathered power and who lived with the consequences of his projects.",
+      "fa": "رابرت کارو مسیر رابرت موزس را از اصلاح نظام اداری تا ساخت‌وسازهایی دنبال می‌کند که با کمک نهادهای عمومی، منابع مالی و ائتلاف‌های سیاسی چهرهٔ نیویورک را عوض کردند. زندگی‌نامه نشان می‌دهد موزس چگونه قدرت گرفت و چه کسانی با پیامدهای طرح‌هایش زندگی کردند."
+    },
+    {
+      "en": "Moses begins in civil-service reform, where he confronts entrenched patronage. Caro follows the shift from drafting reforms on principle to learning which people and offices can make a proposal stick.",
+      "fa": "موزس کارش را با اصلاح نظام اداری آغاز می‌کند و با شبکه‌های جاافتادهٔ بده‌بستان روبه‌رو می‌شود. کارو دنبال می‌کند که او چگونه از تدوین اصلاحات بر پایهٔ اصول به شناخت افراد و مقام‌هایی می‌رسد که می‌توانند طرحی را به نتیجه برسانند."
+    },
+    {
+      "en": "Toll revenue gave Triborough a recurring source of funds, and bond agreements shaped what officials could do with that stream of money. Financing arrangements helped sustain institutional independence.",
+      "fa": "درآمد عوارض به تری‌بورو منبع مالی پیوسته‌ای می‌داد و قراردادهای اوراق قرضه تعیین می‌کرد مسئولان چگونه می‌توانند آن پول را خرج کنند. این سازوکار مالی به حفظ استقلال نهاد کمک می‌کرد."
+    },
+    {
+      "en": "Caro links the highway network and emphasis on automobiles to the way the metropolitan region spread. Decisions about where to invest also shaped which forms of travel became practical.",
+      "fa": "کارو گسترش منطقهٔ کلان‌شهری را به شبکهٔ بزرگراه‌ها و اولویت‌دادن به خودرو پیوند می‌دهد. تصمیم‌های سرمایه‌گذاری همچنین تعیین می‌کردند کدام شیوه‌های رفت‌وآمد عملی‌تر شوند."
+    },
+    {
+      "en": "Caro moves between official decisions and the people displaced by them. That change of scale shows how a route marked on a planning document can alter the daily life of a neighborhood.",
+      "fa": "کارو میان تصمیم‌های رسمی و روایت مردمی که ناچار به جابه‌جایی شدند رفت‌وآمد می‌کند. این تغییر مقیاس نشان می‌دهد خطی روی نقشهٔ طرح چطور زندگی روزمرهٔ یک محله را عوض می‌کند."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "Learning how government works",
+        "fa": "یادگیری سازوکار دولت"
+      },
+      "gist": {
+        "en": "Moses begins in civil-service reform, where he confronts entrenched patronage. Caro follows the shift from drafting reforms on principle to learning which people and offices can make a proposal stick.",
+        "fa": "موزس کارش را با اصلاح نظام اداری آغاز می‌کند و با شبکه‌های جاافتادهٔ بده‌بستان روبه‌رو می‌شود. کارو دنبال می‌کند که او چگونه از تدوین اصلاحات بر پایهٔ اصول به شناخت افراد و مقام‌هایی می‌رسد که می‌توانند طرحی را به نتیجه برسانند."
+      },
+      "more": {
+        "en": "Governor Al Smith gives Moses room to work and shows him how public administration and political bargaining fit together. Their relationship helps explain the role of political sponsorship in his rise.",
+        "fa": "ال اسمیت، فرماندار نیویورک، به موزس میدان می‌دهد و به او نشان می‌دهد ادارهٔ امور دولتی چگونه با چانه‌زنی سیاسی پیش می‌رود. رابطهٔ آن‌ها نقش حمایت سیاسی را در پیشرفت موزس روشن می‌کند."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Making power durable",
+        "fa": "ماندگارکردن قدرت"
+      },
+      "gist": {
+        "en": "Caro shows how the Triborough authority gave Moses control over major bridge operations and investment decisions at a distance from ordinary electoral oversight.",
+        "fa": "کارو نشان می‌دهد نهاد تری‌بورو چگونه ادارهٔ پل‌های مهم و تصمیم‌های سرمایه‌گذاری را در اختیار موزس گذاشت، با نظارتی محدود از مسیر نهادهای انتخابی."
+      },
+      "more": {
+        "en": "Toll revenue gave Triborough a recurring source of funds, and bond agreements shaped what officials could do with that stream of money. Financing arrangements helped sustain institutional independence.",
+        "fa": "درآمد عوارض به تری‌بورو منبع مالی پیوسته‌ای می‌داد و قراردادهای اوراق قرضه تعیین می‌کرد مسئولان چگونه می‌توانند آن پول را خرج کنند. این سازوکار مالی به حفظ استقلال نهاد کمک می‌کرد."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "What gets built and who pays",
+        "fa": "چه چیزی ساخته می‌شود و به هزینهٔ چه کسانی؟"
+      },
+      "gist": {
+        "en": "Projects such as Jones Beach made Moses’s ability to deliver public amenities visible. These early achievements helped him win public support and political backing for later plans.",
+        "fa": "طرح‌هایی مثل ساحل جونز توانایی موزس را در ساخت امکانات عمومی به چشم مردم آوردند. موفقیت‌های اولیه کمکش کردند برای طرح‌های بعدی حمایت مردم و سیاست‌مداران را جلب کند."
+      },
+      "more": {
+        "en": "Caro follows the route through East Tremont and documents how a transportation project displaces residents and breaks up existing neighborhood ties.",
+        "fa": "کارو مسیر بزرگراه را در ایست ترمونت دنبال می‌کند و نشان می‌دهد یک طرح حمل‌ونقل چگونه مردم را از خانه‌هایشان بیرون می‌راند و پیوندهای محله را از هم می‌گسلد."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "How Caro investigates power",
+        "fa": "کارو چگونه قدرت را بررسی می‌کند؟"
+      },
+      "gist": {
+        "en": "Caro moves between official decisions and the people displaced by them. That change of scale shows how a route marked on a planning document can alter the daily life of a neighborhood.",
+        "fa": "کارو میان تصمیم‌های رسمی و روایت مردمی که ناچار به جابه‌جایی شدند رفت‌وآمد می‌کند. این تغییر مقیاس نشان می‌دهد خطی روی نقشهٔ طرح چطور زندگی روزمرهٔ یک محله را عوض می‌کند."
+      },
+      "more": {
+        "en": "The biography follows Moses’s relationships with politicians, banks, labor, and the press. The ability to sustain public approval and assemble allies helped convert official powers into projects.",
+        "fa": "زندگی‌نامه رابطهٔ موزس را با سیاست‌مداران، بانک‌ها، اتحادیه‌های کارگری و مطبوعات دنبال می‌کند. حفظ حمایت مردم و همراه‌کردن متحدان کمک کرد اختیار قانونی به پروژه‌های اجرایی تبدیل شود."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "The young reformer",
+        "fa": "اصلاح‌طلب جوان"
+      },
+      "glabel": {
+        "en": "The young reformer",
+        "fa": "اصلاح‌طلب جوان"
+      },
+      "principle": {
+        "en": "Moses begins in civil-service reform, where he confronts entrenched patronage. Caro follows the shift from drafting reforms on principle to learning which people and offices can make a proposal stick.",
+        "fa": "موزس کارش را با اصلاح نظام اداری آغاز می‌کند و با شبکه‌های جاافتادهٔ بده‌بستان روبه‌رو می‌شود. کارو دنبال می‌کند که او چگونه از تدوین اصلاحات بر پایهٔ اصول به شناخت افراد و مقام‌هایی می‌رسد که می‌توانند طرحی را به نتیجه برسانند."
+      },
+      "example": {
+        "en": "Name two people a young reformer would need to win over to change a public hiring rule.",
+        "fa": "دو نفر را نام ببرید که یک اصلاح‌طلب جوان برای تغییر قاعدهٔ استخدام دولتی باید همراه کند."
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "Learning from Al Smith",
+        "fa": "آموختن از ال اسمیت"
+      },
+      "glabel": {
+        "en": "Learning from Al Smith",
+        "fa": "آموختن از ال اسمیت"
+      },
+      "principle": {
+        "en": "Governor Al Smith gives Moses room to work and shows him how public administration and political bargaining fit together. Their relationship helps explain the role of political sponsorship in his rise.",
+        "fa": "ال اسمیت، فرماندار نیویورک، به موزس میدان می‌دهد و به او نشان می‌دهد ادارهٔ امور دولتی چگونه با چانه‌زنی سیاسی پیش می‌رود. رابطهٔ آن‌ها نقش حمایت سیاسی را در پیشرفت موزس روشن می‌کند."
+      },
+      "example": {
+        "en": "For an early parks proposal, list one thing a governor can offer and one thing a skilled administrator can offer.",
+        "fa": "برای یک طرح اولیهٔ پارک، یک امکان از طرف فرماندار و یک امکان از طرف مدیر اجرایی ماهر در نظر بگیرید."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Power in the fine print",
+        "fa": "قدرت در بندهای ریز"
+      },
+      "glabel": {
+        "en": "Power in the fine print",
+        "fa": "قدرت در بندهای ریز"
+      },
+      "principle": {
+        "en": "Caro follows bills and administrative language because seemingly technical clauses determine who can direct funds, hold office, and approve a project.",
+        "fa": "کارو متن لایحه‌ها و مقررات اداری را دنبال می‌کند، چون بندهایی که فنی به نظر می‌رسند تعیین می‌کنند چه کسی خرج بودجه، تصدی مقام یا تصویب طرح را در دست دارد."
+      },
+      "example": {
+        "en": "Write a one-sentence approval rule for a road project. Change one phrase so a different institution gains the final say.",
+        "fa": "قاعدهٔ تصویب طرح یک جاده را در یک جمله بنویسید. عبارتی را عوض کنید تا تصمیم نهایی به نهاد دیگری برسد."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "The public authority",
+        "fa": "نهاد عمومی مستقل"
+      },
+      "glabel": {
+        "en": "The public authority",
+        "fa": "نهاد عمومی مستقل"
+      },
+      "principle": {
+        "en": "Caro shows how the Triborough authority gave Moses control over major bridge operations and investment decisions at a distance from ordinary electoral oversight.",
+        "fa": "کارو نشان می‌دهد نهاد تری‌بورو چگونه ادارهٔ پل‌های مهم و تصمیم‌های سرمایه‌گذاری را در اختیار موزس گذاشت، با نظارتی محدود از مسیر نهادهای انتخابی."
+      },
+      "example": {
+        "en": "Sketch who answers to voters and who can authorize spending in the same project.",
+        "fa": "طرحی بکشید که نشان دهد در یک پروژه چه کسی به رأی‌دهندگان پاسخ می‌دهد و چه کسی اجازهٔ خرج‌کردن می‌دهد."
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Tolls and bonds",
+        "fa": "عوارض و اوراق قرضه"
+      },
+      "glabel": {
+        "en": "Tolls and bonds",
+        "fa": "عوارض و اوراق قرضه"
+      },
+      "principle": {
+        "en": "Toll revenue gave Triborough a recurring source of funds, and bond agreements shaped what officials could do with that stream of money. Financing arrangements helped sustain institutional independence.",
+        "fa": "درآمد عوارض به تری‌بورو منبع مالی پیوسته‌ای می‌داد و قراردادهای اوراق قرضه تعیین می‌کرد مسئولان چگونه می‌توانند آن پول را خرج کنند. این سازوکار مالی به حفظ استقلال نهاد کمک می‌کرد."
+      },
+      "example": {
+        "en": "When bridge tolls are pledged to bondholders, what options would remain to a mayor seeking to redirect the surplus?",
+        "fa": "اگر عوارض پل پشتوانهٔ تعهد به دارندگان اوراق باشد، شهرداری که می‌خواهد درآمد مازاد را جای دیگری خرج کند چه گزینه‌هایی دارد؟"
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Holding several offices",
+        "fa": "تصدی چند مقام هم‌زمان"
+      },
+      "glabel": {
+        "en": "Holding several offices",
+        "fa": "تصدی چند مقام هم‌زمان"
+      },
+      "principle": {
+        "en": "Moses holds overlapping city and state posts. Caro traces how a project can gain access to land, money, and approvals through different offices held by the same person.",
+        "fa": "موزس هم‌زمان چند سمت در شهر و ایالت دارد. کارو نشان می‌دهد که یک پروژه چگونه از راه مقام‌های مختلف، که همه در دست یک نفرند، به زمین، بودجه و مجوز دسترسی پیدا می‌کند."
+      },
+      "example": {
+        "en": "For a proposed parkway, draw separate arrows for the land decision, the funding decision, and the construction decision.",
+        "fa": "برای طرح یک پارک‌وی، اختیار تصمیم دربارهٔ زمین، بودجه و ساخت را با پیکان‌های جدا نشان دهید."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Parks and beaches",
+        "fa": "پارک‌ها و ساحل‌ها"
+      },
+      "glabel": {
+        "en": "Parks and beaches",
+        "fa": "پارک‌ها و ساحل‌ها"
+      },
+      "principle": {
+        "en": "Projects such as Jones Beach made Moses’s ability to deliver public amenities visible. These early achievements helped him win public support and political backing for later plans.",
+        "fa": "طرح‌هایی مثل ساحل جونز توانایی موزس را در ساخت امکانات عمومی به چشم مردم آوردند. موفقیت‌های اولیه کمکش کردند برای طرح‌های بعدی حمایت مردم و سیاست‌مداران را جلب کند."
+      },
+      "example": {
+        "en": "What could a visitor see at a new public beach, and what would require looking at records about access and financing?",
+        "fa": "بازدیدکنندهٔ یک ساحل عمومی تازه چه چیزهایی را به چشم می‌بیند و برای فهم چه چیزهایی باید سراغ اسناد دسترسی و تأمین مالی برود؟"
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "The Cross Bronx Expressway",
+        "fa": "بزرگراه کراس برانکس"
+      },
+      "glabel": {
+        "en": "The Cross Bronx…",
+        "fa": "بزرگراه کراس برانکس"
+      },
+      "principle": {
+        "en": "Caro follows the route through East Tremont and documents how a transportation project displaces residents and breaks up existing neighborhood ties.",
+        "fa": "کارو مسیر بزرگراه را در ایست ترمونت دنبال می‌کند و نشان می‌دهد یک طرح حمل‌ونقل چگونه مردم را از خانه‌هایشان بیرون می‌راند و پیوندهای محله را از هم می‌گسلد."
+      },
+      "example": {
+        "en": "Compare two possible routes by listing travel benefits and the homes, shops, and local institutions each would displace.",
+        "fa": "دو مسیر ممکن را مقایسه کنید. برای هر مسیر هم فایده‌های رفت‌وآمد را بنویسید و هم خانه‌ها، مغازه‌ها و نهادهای محلی‌ای را که از جا کنده می‌شوند."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "A region built for driving",
+        "fa": "منطقه‌ای وابسته به خودرو"
+      },
+      "glabel": {
+        "en": "A region built for…",
+        "fa": "منطقه‌ای وابسته به…"
+      },
+      "principle": {
+        "en": "Caro links the highway network and emphasis on automobiles to the way the metropolitan region spread. Decisions about where to invest also shaped which forms of travel became practical.",
+        "fa": "کارو گسترش منطقهٔ کلان‌شهری را به شبکهٔ بزرگراه‌ها و اولویت‌دادن به خودرو پیوند می‌دهد. تصمیم‌های سرمایه‌گذاری همچنین تعیین می‌کردند کدام شیوه‌های رفت‌وآمد عملی‌تر شوند."
+      },
+      "example": {
+        "en": "Compare an expressway and a transit line by listing which jobs become reachable for a household without a car.",
+        "fa": "برای خانواده‌ای که خودرو ندارد، فهرست کنید با ساخت بزرگراه و با راه‌اندازی یک خط حمل‌ونقل عمومی به چه شغل‌هایی می‌توان دسترسی پیدا کرد."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Official records and lived costs",
+        "fa": "اسناد رسمی و هزینه‌های زندگی مردم"
+      },
+      "glabel": {
+        "en": "Official records and…",
+        "fa": "اسناد رسمی و…"
+      },
+      "principle": {
+        "en": "Caro moves between official decisions and the people displaced by them. That change of scale shows how a route marked on a planning document can alter the daily life of a neighborhood.",
+        "fa": "کارو میان تصمیم‌های رسمی و روایت مردمی که ناچار به جابه‌جایی شدند رفت‌وآمد می‌کند. این تغییر مقیاس نشان می‌دهد خطی روی نقشهٔ طرح چطور زندگی روزمرهٔ یک محله را عوض می‌کند."
+      },
+      "example": {
+        "en": "Read a planning map alongside a resident’s account. What consequence appears only when the two are read together?",
+        "fa": "نقشهٔ طرح را کنار روایت یکی از ساکنان بخوانید. چه پیامدی را با کنار هم گذاشتن این دو می‌بینید؟"
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "Coalitions and favorable coverage",
+        "fa": "ائتلاف‌ها و پوشش خبری مساعد"
+      },
+      "glabel": {
+        "en": "Coalitions and…",
+        "fa": "ائتلاف‌ها و پوشش خبری…"
+      },
+      "principle": {
+        "en": "The biography follows Moses’s relationships with politicians, banks, labor, and the press. The ability to sustain public approval and assemble allies helped convert official powers into projects.",
+        "fa": "زندگی‌نامه رابطهٔ موزس را با سیاست‌مداران، بانک‌ها، اتحادیه‌های کارگری و مطبوعات دنبال می‌کند. حفظ حمایت مردم و همراه‌کردن متحدان کمک کرد اختیار قانونی به پروژه‌های اجرایی تبدیل شود."
+      },
+      "example": {
+        "en": "For one project, identify an ally who can provide financing, an ally who can provide consent, and an ally who can influence coverage.",
+        "fa": "برای یکی از طرح‌ها، کسی را پیدا کنید که می‌تواند پول فراهم کند، کسی که می‌تواند مجوز بدهد و کسی که می‌تواند بر پوشش خبری اثر بگذارد."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "The limits of leverage",
+        "fa": "مرزهای نفوذ"
+      },
+      "glabel": {
+        "en": "The limits of leverage",
+        "fa": "مرزهای نفوذ"
+      },
+      "principle": {
+        "en": "Caro follows Moses into a period when his ambitious plans meet stronger resistance and political sponsors cease to be reliable. The change reveals where his influence still depended on others.",
+        "fa": "کارو موزس را تا دوره‌ای دنبال می‌کند که طرح‌های بلندپروازانه‌اش با مقاومت بیشتری روبه‌رو می‌شوند و دیگر نمی‌تواند مثل گذشته روی حامیان سیاسی حساب کند. این تغییر نشان می‌دهد نفوذش کجا هنوز به دیگران وابسته بود."
+      },
+      "example": {
+        "en": "Pick a source of power Moses controls and one he borrows. What event could weaken each?",
+        "fa": "یک منبع قدرت را که خود موزس در اختیار دارد و یکی را که از دیگران می‌گیرد انتخاب کنید. چه اتفاقی می‌تواند هر کدام را تضعیف کند؟"
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Reading lenses",
+      "fa": "زاویه‌های خواندن"
+    },
+    "principle": {
+      "en": "Robert Caro follows Robert Moses from civil-service reformer to a builder who shaped New York through public authorities, financing, and political alliances. The biography traces how he gathered power and who lived with the consequences of his projects.",
+      "fa": "رابرت کارو مسیر رابرت موزس را از اصلاح نظام اداری تا ساخت‌وسازهایی دنبال می‌کند که با کمک نهادهای عمومی، منابع مالی و ائتلاف‌های سیاسی چهرهٔ نیویورک را عوض کردند. زندگی‌نامه نشان می‌دهد موزس چگونه قدرت گرفت و چه کسانی با پیامدهای طرح‌هایش زندگی کردند."
+    },
+    "example": {
+      "en": "Name a public work Moses helped build and one decision he needed to control to get it built.",
+      "fa": "یکی از بناها یا طرح‌های عمومی موزس را نام ببرید و بگویید برای عملی‌کردن آن اختیار کدام تصمیم را لازم داشت."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Name the central question",
+        "fa": "پرسش اصلی را پیدا کنید"
+      },
+      "body": {
+        "en": "Read the biography as an inquiry into how an administrator acquired enough power to shape New York.",
+        "fa": "زندگی‌نامه را به‌عنوان تحقیقی بخوانید دربارهٔ اینکه یک مدیر اجرایی چگونه آن‌قدر قدرت پیدا کرد که نیویورک را شکل دهد."
+      },
+      "example": {
+        "en": "Name a public work Moses helped build and one decision he needed to control to get it built.",
+        "fa": "یکی از بناها یا طرح‌های عمومی موزس را نام ببرید و بگویید برای عملی‌کردن آن اختیار کدام تصمیم را لازم داشت."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Follow the revenue",
+        "fa": "مسیر درآمد را دنبال کنید"
+      },
+      "body": {
+        "en": "Trace a toll payment from the user to the authority and from the authority to a binding financial commitment.",
+        "fa": "مسیر پرداخت عوارض را از کاربر تا نهاد اداره‌کننده و از آنجا تا یک تعهد مالی الزام‌آور دنبال کنید."
+      },
+      "example": {
+        "en": "Draw arrows joining drivers, Triborough, and bondholders, then label which agreements constrain each flow.",
+        "fa": "بین رانندگان، تری‌بورو و دارندگان اوراق پیکان بکشید و کنار هر پیکان بنویسید کدام توافق بر پرداخت اثر می‌گذارد."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Put residents on the map",
+        "fa": "ساکنان را روی نقشه ببینید"
+      },
+      "body": {
+        "en": "Read the proposed route from both the planner’s desk and the street it would cross.",
+        "fa": "مسیر پیشنهادی را هم از پشت میز برنامه‌ریز ببینید و هم از خیابانی که مسیر از آن می‌گذرد."
+      },
+      "example": {
+        "en": "Mark which homes and shops are displaced and how the remaining residents would reach a nearby school.",
+        "fa": "خانه‌ها و مغازه‌هایی را که جابه‌جا می‌شوند مشخص کنید و ببینید فاصلهٔ ساکنان باقی‌مانده تا مدرسهٔ نزدیک چطور عوض می‌شود."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Test the story of necessity",
+        "fa": "ادعای اجتناب‌ناپذیری را بسنجید"
+      },
+      "body": {
+        "en": "A finished project can make its route and financing feel inevitable. Study the alternatives that existed when the decision was made.",
+        "fa": "پروژهٔ تکمیل‌شده می‌تواند مسیر و شیوهٔ تأمین مالی خود را بدیهی جلوه دهد. گزینه‌هایی را بررسی کنید که هنگام تصمیم‌گیری روی میز بودند."
+      },
+      "example": {
+        "en": "Compare route proposals, public records, and residents’ testimony for evidence of when one option became harder to reverse.",
+        "fa": "طرح‌های مسیر، اسناد عمومی و گفته‌های ساکنان را کنار هم بگذارید تا ببینید از چه نقطه‌ای برگشت از یک گزینه دشوارتر شد."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Design for accountability",
+        "fa": "برای پاسخ‌گویی سازوکار بسازید"
+      },
+      "body": {
+        "en": "Use Caro’s account to examine how delivery power and public oversight could coexist in an infrastructure authority.",
+        "fa": "با کمک روایت کارو بررسی کنید در یک نهاد زیرساختی، اختیار اجرا چگونه می‌تواند در کنار نظارت عمومی برقرار بماند."
+      },
+      "example": {
+        "en": "Draft a charter that assigns spending authority, defines what must be disclosed, and names who can challenge a route before construction starts.",
+        "fa": "منشوری بنویسید که اختیار خرج‌کردن، اطلاعات لازم برای انتشار و حق اعتراض به مسیر پیش از آغاز ساخت را مشخص کند."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://www.penguinrandomhouse.com/books/24312/the-power-broker-pulitzer-prize-winner-by-robert-a-caro/hardcover/",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Power in the fine print",
+        "fa": "قدرت در بندهای ریز"
+      },
+      "d": {
+        "en": "Write a one-sentence approval rule for a road project. Change one phrase so a different institution gains the final say.",
+        "fa": "قاعدهٔ تصویب طرح یک جاده را در یک جمله بنویسید. عبارتی را عوض کنید تا تصمیم نهایی به نهاد دیگری برسد."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Holding several offices",
+        "fa": "تصدی چند مقام هم‌زمان"
+      },
+      "d": {
+        "en": "For a proposed parkway, draw separate arrows for the land decision, the funding decision, and the construction decision.",
+        "fa": "برای طرح یک پارک‌وی، اختیار تصمیم دربارهٔ زمین، بودجه و ساخت را با پیکان‌های جدا نشان دهید."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "A region built for driving",
+        "fa": "منطقه‌ای وابسته به خودرو"
+      },
+      "d": {
+        "en": "Compare an expressway and a transit line by listing which jobs become reachable for a household without a car.",
+        "fa": "برای خانواده‌ای که خودرو ندارد، فهرست کنید با ساخت بزرگراه و با راه‌اندازی یک خط حمل‌ونقل عمومی به چه شغل‌هایی می‌توان دسترسی پیدا کرد."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "The limits of leverage",
+        "fa": "مرزهای نفوذ"
+      },
+      "d": {
+        "en": "Pick a source of power Moses controls and one he borrows. What event could weaken each?",
+        "fa": "یک منبع قدرت را که خود موزس در اختیار دارد و یکی را که از دیگران می‌گیرد انتخاب کنید. چه اتفاقی می‌تواند هر کدام را تضعیف کند؟"
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial reading guide. The themes and prompts offer ways to discuss the book.",
+    "fa": "این راهنمای خواندن، درون‌مایه‌ها و پرسش‌هایی برای گفت‌وگو دربارهٔ کتاب پیشنهاد می‌کند."
+  },
+  "flow": {
+    "en": [
+      "Learning how government works",
+      "Making power durable",
+      "What gets built and who pays",
+      "How Caro investigates power"
+    ],
+    "fa": [
+      "یادگیری سازوکار دولت",
+      "ماندگارکردن قدرت",
+      "چه چیزی ساخته می‌شود و به هزینهٔ چه کسانی؟",
+      "کارو چگونه قدرت را بررسی می‌کند؟"
+    ]
+  }
+});
+</script>
+</body>
+</html>

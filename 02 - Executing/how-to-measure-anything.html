@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Measure Anything — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "how-to-measure-anything",
+    "folder": "02 - Executing",
+    "groupNum": 2,
+    "group": {
+      "en": "Executing",
+      "fa": "اجرا"
+    },
+    "author": {
+      "en": "Douglas W. Hubbard",
+      "fa": "داگلاس دبلیو. هابرد"
+    },
+    "eyebrow_author": {
+      "en": "Douglas W. Hubbard",
+      "fa": "داگلاس دبلیو. هابرد"
+    },
+    "book": {
+      "en": "How to Measure Anything",
+      "fa": "چگونه هر چیزی را اندازه‌گیری کنیم"
+    },
+    "hero_title": {
+      "en": "How to Measure Anything",
+      "fa": "چگونه هر چیزی را اندازه‌گیری کنیم"
+    },
+    "dek": {
+      "en": "Hubbard treats measurement as reducing uncertainty through observation. His approach starts with a decision, then weighs the value of more information against the cost of obtaining it.",
+      "fa": "هابرد اندازه‌گیری را کاهش عدم‌قطعیت از راه مشاهده می‌داند. روش او از یک تصمیم شروع می‌شود و ارزش اطلاعات بیشتر را در برابر هزینه به‌دست‌آوردن آن می‌سنجد."
+    },
+    "published": {
+      "en": "2007",
+      "fa": "۲۰۰۷"
+    },
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "Hubbard treats measurement as reducing uncertainty through observation. His approach starts with a decision, then weighs the value of more information against the cost of obtaining it.",
+      "fa": "هابرد اندازه‌گیری را کاهش عدم‌قطعیت از راه مشاهده می‌داند. روش او از یک تصمیم شروع می‌شود و ارزش اطلاعات بیشتر را در برابر هزینه به‌دست‌آوردن آن می‌سنجد."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Name the decision and the observation that might alter it.",
+      "fa": "تصمیم و مشاهده‌ای را بنویسید که شاید آن را تغییر دهد."
+    }
+  },
+  "tldr": [
+    {
+      "en": "Hubbard treats measurement as reducing uncertainty through observation. His approach starts with a decision, then weighs the value of more information against the cost of obtaining it.",
+      "fa": "هابرد اندازه‌گیری را کاهش عدم‌قطعیت از راه مشاهده می‌داند. روش او از یک تصمیم شروع می‌شود و ارزش اطلاعات بیشتر را در برابر هزینه به‌دست‌آوردن آن می‌سنجد."
+    },
+    {
+      "en": "Hubbard defines measurement by what an observation does to uncertainty. An observation can improve what is known even when the remaining range is wide.",
+      "fa": "هابرد اندازه‌گیری را بر اساس اثری تعریف می‌کند که مشاهده بر عدم‌قطعیت می‌گذارد. مشاهده می‌تواند دانسته‌ها را بیشتر کند، حتی اگر بازه برآورد همچنان وسیع باشد."
+    },
+    {
+      "en": "Previous observations, comparable cases, and known bounds can inform an initial estimate. Making that knowledge explicit gives later observations a baseline.",
+      "fa": "مشاهدات قبلی، موارد مشابه و حدود معلوم، پایه برآورد اولیه‌اند. ثبت این دانسته‌ها مبنایی برای سنجش اطلاعات بعدی فراهم می‌کند."
+    },
+    {
+      "en": "Hubbard describes how organizations can devote effort to quantities that are easy to track while overlooking uncertain variables that matter more to the decision.",
+      "fa": "هابرد توضیح می‌دهد سازمان‌ها ممکن است وقتشان را صرف اعدادی کنند که به‌آسانی ثبت می‌شوند و متغیرهای نامطمئن مهم‌تر را از قلم بیندازند."
+    },
+    {
+      "en": "When little is known, a modest observation can remove a substantial part of the uncertainty. The sampling method still matters because biased observations can mislead.",
+      "fa": "وقتی دانسته‌ها کم است، مشاهده‌ای کوچک می‌تواند بخشی از ابهام را برطرف کند. شیوه نمونه‌گیری مهم است، چون نمونه سوگیرانه می‌تواند گمراه‌کننده باشد."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "Define what matters",
+        "fa": "مشخص کنید چه چیزی اهمیت دارد"
+      },
+      "gist": {
+        "en": "Hubbard defines measurement by what an observation does to uncertainty. An observation can improve what is known even when the remaining range is wide.",
+        "fa": "هابرد اندازه‌گیری را بر اساس اثری تعریف می‌کند که مشاهده بر عدم‌قطعیت می‌گذارد. مشاهده می‌تواند دانسته‌ها را بیشتر کند، حتی اگر بازه برآورد همچنان وسیع باشد."
+      },
+      "more": {
+        "en": "A vague quality becomes measurable when its practical consequences can be observed. Different consequences may require different measures.",
+        "fa": "ویژگی مبهم وقتی اندازه‌پذیر می‌شود که پیامدهای عملی‌اش را بتوان مشاهده کرد. پیامدهای متفاوت ممکن است به معیارهای جداگانه نیاز داشته باشند."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Estimate what you know",
+        "fa": "دانسته‌های فعلی را برآورد کنید"
+      },
+      "gist": {
+        "en": "A calibrated 90 percent interval should contain the true answer about 90 percent of the time across comparable estimates. A single correct answer says little about calibration.",
+        "fa": "در مجموعه‌ای از برآوردهای قابل‌مقایسه، بازه کالیبره ۹۰ درصدی باید حدود ۹۰ درصد مواقع پاسخ واقعی را در بر بگیرد. یک پاسخ درست برای ارزیابی کالیبراسیون کافی نیست."
+      },
+      "more": {
+        "en": "Previous observations, comparable cases, and known bounds can inform an initial estimate. Making that knowledge explicit gives later observations a baseline.",
+        "fa": "مشاهدات قبلی، موارد مشابه و حدود معلوم، پایه برآورد اولیه‌اند. ثبت این دانسته‌ها مبنایی برای سنجش اطلاعات بعدی فراهم می‌کند."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Choose measurements with value",
+        "fa": "اندازه‌گیری ارزشمند را انتخاب کنید"
+      },
+      "gist": {
+        "en": "More precision matters when a plausible outcome could switch the preferred option. A wide range entirely on one side of the threshold may be enough for the current choice.",
+        "fa": "دقت بیشتر وقتی مهم است که یکی از نتیجه‌های محتمل بتواند گزینه برتر را عوض کند. بازه‌ای وسیع که یک‌سره در یک سمت آستانه است ممکن است برای تصمیم فعلی کافی باشد."
+      },
+      "more": {
+        "en": "The expected value of perfect information is the gain from knowing the relevant uncertainty before choosing. It places an upper bound on the value of any imperfect measurement of that uncertainty.",
+        "fa": "ارزش موردانتظار اطلاعات کامل، سودی است که از دانستن نتیجه نامطمئن پیش از انتخاب به دست می‌آید. این مقدار سقف ارزش هر اندازه‌گیری ناقص از همان ابهام است."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "Observe and update",
+        "fa": "مشاهده کنید و برآورد را به‌روز کنید"
+      },
+      "gist": {
+        "en": "When little is known, a modest observation can remove a substantial part of the uncertainty. The sampling method still matters because biased observations can mislead.",
+        "fa": "وقتی دانسته‌ها کم است، مشاهده‌ای کوچک می‌تواند بخشی از ابهام را برطرف کند. شیوه نمونه‌گیری مهم است، چون نمونه سوگیرانه می‌تواند گمراه‌کننده باشد."
+      },
+      "more": {
+        "en": "Bayesian updating combines a prior estimate with the likelihood of an observation under different possibilities. The result is a revised estimate that reflects both.",
+        "fa": "به‌روزرسانی بیزی برآورد پیشین را با احتمال مشاهده شواهد در حالت‌های مختلف ترکیب می‌کند. نتیجه برآوردی تازه است که هر دو را در نظر می‌گیرد."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "Measurement reduces uncertainty",
+        "fa": "اندازه‌گیری عدم‌قطعیت را کم می‌کند"
+      },
+      "glabel": {
+        "en": "Measurement reduces…",
+        "fa": "اندازه‌گیری عدم‌قطعیت…"
+      },
+      "principle": {
+        "en": "Hubbard defines measurement by what an observation does to uncertainty. An observation can improve what is known even when the remaining range is wide.",
+        "fa": "هابرد اندازه‌گیری را بر اساس اثری تعریف می‌کند که مشاهده بر عدم‌قطعیت می‌گذارد. مشاهده می‌تواند دانسته‌ها را بیشتر کند، حتی اگر بازه برآورد همچنان وسیع باشد."
+      },
+      "tip": {
+        "en": "Estimate how many renewals fail from missing data. Compare your initial range with what a quick record review supports.",
+        "fa": "برای تعداد تمدیدهای ناموفق به‌دلیل نقص داده، یک بازه اولیه تعیین کنید. بعد ببینید مرور سریع سوابق از چه بازه‌ای پشتیبانی می‌کند."
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "Define an observable",
+        "fa": "چیزی تعریف کنید که بتوان دید"
+      },
+      "glabel": {
+        "en": "Define an observable",
+        "fa": "چیزی تعریف کنید که…"
+      },
+      "principle": {
+        "en": "A vague quality becomes measurable when its practical consequences can be observed. Different consequences may require different measures.",
+        "fa": "ویژگی مبهم وقتی اندازه‌پذیر می‌شود که پیامدهای عملی‌اش را بتوان مشاهده کرد. پیامدهای متفاوت ممکن است به معیارهای جداگانه نیاز داشته باشند."
+      },
+      "tip": {
+        "en": "Define one part of onboarding quality as finishing setup without asking for help, then observe attempts.",
+        "fa": "یکی از جنبه‌های کیفیت شروع کار را تکمیل راه‌اندازی بدون درخواست کمک تعریف کنید و تلاش کاربران را ببینید."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Tie the measure to a decision",
+        "fa": "معیار را به تصمیم وصل کنید"
+      },
+      "glabel": {
+        "en": "Tie the measure to a…",
+        "fa": "معیار را به تصمیم وصل…"
+      },
+      "principle": {
+        "en": "The practical reason for measuring a variable is its ability to change a choice or improve an outcome. Specifying the choice reveals which uncertainty matters.",
+        "fa": "دلیل عملی اندازه‌گیری یک متغیر این است که دانستن آن می‌تواند انتخابی را عوض کند یا نتیجه را بهتر کند. با روشن‌شدن انتخاب، معلوم می‌شود کدام ابهام اهمیت دارد."
+      },
+      "tip": {
+        "en": "Decide what level of repeat billing questions would justify rewriting the help flow before you count them.",
+        "fa": "پیش از شمارش، تعیین کنید چه تعداد سؤال تکراری درباره صورتحساب، بازطراحی مسیر راهنما را توجیه می‌کند."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Calibrated intervals",
+        "fa": "بازه‌های کالیبره"
+      },
+      "glabel": {
+        "en": "Calibrated intervals",
+        "fa": "بازه‌های کالیبره"
+      },
+      "principle": {
+        "en": "A calibrated 90 percent interval should contain the true answer about 90 percent of the time across comparable estimates. A single correct answer says little about calibration.",
+        "fa": "در مجموعه‌ای از برآوردهای قابل‌مقایسه، بازه کالیبره ۹۰ درصدی باید حدود ۹۰ درصد مواقع پاسخ واقعی را در بر بگیرد. یک پاسخ درست برای ارزیابی کالیبراسیون کافی نیست."
+      },
+      "tip": {
+        "en": "Give 90 percent ranges for ten quantities, then look up the answers and count how many fell inside.",
+        "fa": "برای ده کمیت بازه ۹۰ درصدی بدهید. بعد پاسخ‌ها را پیدا کنید و بشمارید چند پاسخ در بازه افتاده‌اند."
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Use what you already know",
+        "fa": "از دانسته‌های فعلی استفاده کنید"
+      },
+      "glabel": {
+        "en": "Use what you already…",
+        "fa": "از دانسته‌های فعلی…"
+      },
+      "principle": {
+        "en": "Previous observations, comparable cases, and known bounds can inform an initial estimate. Making that knowledge explicit gives later observations a baseline.",
+        "fa": "مشاهدات قبلی، موارد مشابه و حدود معلوم، پایه برآورد اولیه‌اند. ثبت این دانسته‌ها مبنایی برای سنجش اطلاعات بعدی فراهم می‌کند."
+      },
+      "tip": {
+        "en": "Use team size and total working hours to set a defensible upper bound on manual review time.",
+        "fa": "از تعداد اعضای تیم و مجموع ساعت کار برای تعیین سقفی قابل‌دفاع برای زمان بررسی دستی استفاده کنید."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Combine uncertain inputs",
+        "fa": "ورودی‌های نامطمئن را ترکیب کنید"
+      },
+      "glabel": {
+        "en": "Combine uncertain…",
+        "fa": "ورودی‌های نامطمئن را…"
+      },
+      "principle": {
+        "en": "A Monte Carlo model samples plausible values for uncertain inputs and propagates them through a decision model. The resulting distribution makes the range of outcomes visible.",
+        "fa": "مدل مونت‌کارلو برای ورودی‌های نامطمئن مقدارهایی از توزیع‌های محتمل نمونه‌گیری می‌کند و آن‌ها را در مدل تصمیم به کار می‌برد. توزیع حاصل گستره نتایج را نشان می‌دهد."
+      },
+      "tip": {
+        "en": "Simulate annual work saved with uncertain case volume and minutes saved per case, and check how often savings exceed the build cost.",
+        "fa": "صرفه‌جویی سالانه را با حجم نامطمئن درخواست و زمان نامطمئن هر درخواست شبیه‌سازی کنید. بررسی کنید در چند حالت صرفه‌جویی از هزینه ساخت بیشتر است."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Find the threshold",
+        "fa": "آستانه تصمیم را پیدا کنید"
+      },
+      "glabel": {
+        "en": "Find the threshold",
+        "fa": "آستانه تصمیم را پیدا…"
+      },
+      "principle": {
+        "en": "More precision matters when a plausible outcome could switch the preferred option. A wide range entirely on one side of the threshold may be enough for the current choice.",
+        "fa": "دقت بیشتر وقتی مهم است که یکی از نتیجه‌های محتمل بتواند گزینه برتر را عوض کند. بازه‌ای وسیع که یک‌سره در یک سمت آستانه است ممکن است برای تصمیم فعلی کافی باشد."
+      },
+      "tip": {
+        "en": "Calculate the monthly time savings needed to pay for automation, then compare that threshold with your estimated range.",
+        "fa": "حداقل صرفه‌جویی زمانی ماهانه برای جبران هزینه خودکارسازی را حساب کنید و جای آن را نسبت به برآورد فعلی بسنجید."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Value of information",
+        "fa": "ارزش اطلاعات"
+      },
+      "glabel": {
+        "en": "Value of information",
+        "fa": "ارزش اطلاعات"
+      },
+      "principle": {
+        "en": "The expected value of perfect information is the gain from knowing the relevant uncertainty before choosing. It places an upper bound on the value of any imperfect measurement of that uncertainty.",
+        "fa": "ارزش موردانتظار اطلاعات کامل، سودی است که از دانستن نتیجه نامطمئن پیش از انتخاب به دست می‌آید. این مقدار سقف ارزش هر اندازه‌گیری ناقص از همان ابهام است."
+      },
+      "tip": {
+        "en": "Compare the expected costs of guessing wrong with the price of a pilot that could inform your purchasing decision.",
+        "fa": "هزینه موردانتظار تصمیم اشتباه را با هزینه اجرای آزمایشی مقایسه کنید که می‌تواند به تصمیم خرید کمک کند."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Measurement inversion",
+        "fa": "وارونگی در اندازه‌گیری"
+      },
+      "glabel": {
+        "en": "Measurement inversion",
+        "fa": "وارونگی در اندازه‌گیری"
+      },
+      "principle": {
+        "en": "Hubbard describes how organizations can devote effort to quantities that are easy to track while overlooking uncertain variables that matter more to the decision.",
+        "fa": "هابرد توضیح می‌دهد سازمان‌ها ممکن است وقتشان را صرف اعدادی کنند که به‌آسانی ثبت می‌شوند و متغیرهای نامطمئن مهم‌تر را از قلم بیندازند."
+      },
+      "tip": {
+        "en": "Compare the value of knowing view counts more precisely with the value of learning whether readers complete the paid task.",
+        "fa": "ارزش دقیق‌تر دانستن تعداد بازدید را با ارزش فهمیدن اینکه خواننده‌ها کار نیازمند پرداخت را کامل می‌کنند یا نه مقایسه کنید."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Start with a small sample",
+        "fa": "از یک نمونه کوچک شروع کنید"
+      },
+      "glabel": {
+        "en": "Start with a small…",
+        "fa": "از یک نمونه کوچک شروع…"
+      },
+      "principle": {
+        "en": "When little is known, a modest observation can remove a substantial part of the uncertainty. The sampling method still matters because biased observations can mislead.",
+        "fa": "وقتی دانسته‌ها کم است، مشاهده‌ای کوچک می‌تواند بخشی از ابهام را برطرف کند. شیوه نمونه‌گیری مهم است، چون نمونه سوگیرانه می‌تواند گمراه‌کننده باشد."
+      },
+      "tip": {
+        "en": "Draw random records across several shifts for a first estimate of missing fields.",
+        "fa": "برای تخمین اولیه فیلدهای خالی، از چند شیفت به‌صورت تصادفی پرونده بردارید."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "Update as evidence arrives",
+        "fa": "با رسیدن شواهد برآورد را تازه کنید"
+      },
+      "glabel": {
+        "en": "Update as evidence…",
+        "fa": "با رسیدن شواهد برآورد…"
+      },
+      "principle": {
+        "en": "Bayesian updating combines a prior estimate with the likelihood of an observation under different possibilities. The result is a revised estimate that reflects both.",
+        "fa": "به‌روزرسانی بیزی برآورد پیشین را با احتمال مشاهده شواهد در حالت‌های مختلف ترکیب می‌کند. نتیجه برآوردی تازه است که هر دو را در نظر می‌گیرد."
+      },
+      "tip": {
+        "en": "Revise the estimated defect rate after a random audit and record both the original and updated ranges.",
+        "fa": "پس از بازبینی تصادفی، نرخ تخمینی نقص را به‌روز کنید و هر دو بازه قبلی و تازه را ثبت کنید."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Stop when information costs more",
+        "fa": "وقتی هزینه اطلاعات بیشتر شد، متوقف شوید"
+      },
+      "glabel": {
+        "en": "Stop when information…",
+        "fa": "وقتی هزینه اطلاعات…"
+      },
+      "principle": {
+        "en": "As observations narrow the range, further measurement may have less chance of improving a decision. A further round earns its cost when the expected decision benefit exceeds it.",
+        "fa": "با محدودترشدن بازه، اندازه‌گیری بیشتر ممکن است شانس کمتری برای بهبود تصمیم داشته باشد. دور بعدی وقتی می‌ارزد که منفعت موردانتظار آن از هزینه‌اش بیشتر باشد."
+      },
+      "tip": {
+        "en": "Review five cases at a time and reassess whether another batch is likely to change the decision.",
+        "fa": "هر بار پنج پرونده را بررسی کنید و دوباره بسنجید که آیا دسته بعدی احتمالاً تصمیم را عوض می‌کند."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Main idea",
+      "fa": "ایدهٔ اصلی"
+    },
+    "principle": {
+      "en": "Hubbard treats measurement as reducing uncertainty through observation. His approach starts with a decision, then weighs the value of more information against the cost of obtaining it.",
+      "fa": "هابرد اندازه‌گیری را کاهش عدم‌قطعیت از راه مشاهده می‌داند. روش او از یک تصمیم شروع می‌شود و ارزش اطلاعات بیشتر را در برابر هزینه به‌دست‌آوردن آن می‌سنجد."
+    },
+    "example": {
+      "en": "Ask whether purchasing automation hinges on how much handling time it saves per case.",
+      "fa": "بررسی کنید آیا خرید ابزار خودکارسازی به مقدار صرفه‌جویی زمانی در هر درخواست بستگی دارد."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Write down the choice",
+        "fa": "انتخاب را بنویسید"
+      },
+      "body": {
+        "en": "Name the decision and the observation that might alter it.",
+        "fa": "تصمیم و مشاهده‌ای را بنویسید که شاید آن را تغییر دهد."
+      },
+      "example": {
+        "en": "Ask whether purchasing automation hinges on how much handling time it saves per case.",
+        "fa": "بررسی کنید آیا خرید ابزار خودکارسازی به مقدار صرفه‌جویی زمانی در هر درخواست بستگی دارد."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Give a defensible range",
+        "fa": "بازه‌ای قابل‌دفاع بدهید"
+      },
+      "body": {
+        "en": "Bound the unknown using available evidence and state your level of confidence.",
+        "fa": "با شواهد موجود برای کمیت نامعلوم بازه بسازید و میزان اطمینان را بیان کنید."
+      },
+      "example": {
+        "en": "Use past cases and staffing records to estimate handling time with a 90 percent interval.",
+        "fa": "از پرونده‌های قبلی و سوابق کارکنان برای برآورد زمان رسیدگی در یک بازه ۹۰ درصدی استفاده کنید."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Locate the break-even point",
+        "fa": "نقطه سربه‌سر را پیدا کنید"
+      },
+      "body": {
+        "en": "Calculate where the preferred choice switches, and compare it with the plausible range.",
+        "fa": "حساب کنید در چه نقطه‌ای گزینه برتر عوض می‌شود و آن را با بازه محتمل بسنجید."
+      },
+      "example": {
+        "en": "Check whether the annual volume and minutes saved could fall on either side of the purchase cost.",
+        "fa": "بررسی کنید آیا تعداد سالانه درخواست‌ها و دقایق صرفه‌جویی می‌تواند ارزش خرید را به هر دو سوی هزینه ببرد."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Buy the cheapest useful observation",
+        "fa": "با کمترین هزینه مشاهده مفید به دست آورید"
+      },
+      "body": {
+        "en": "Choose observation effort according to which uncertainty can change the decision and what that change is worth.",
+        "fa": "ببینید کدام ابهام می‌تواند تصمیم را تغییر دهد و این تغییر چقدر ارزش دارد. هزینه مشاهده را بر همان اساس انتخاب کنید."
+      },
+      "example": {
+        "en": "Time a sample of actual cases before paying for a full vendor pilot.",
+        "fa": "قبل از پرداخت هزینه اجرای آزمایشی کامل، زمان رسیدگی به نمونه‌ای از درخواست‌های واقعی را ثبت کنید."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Keep an evidence and decision trail",
+        "fa": "شواهد و تصمیم را ثبت کنید"
+      },
+      "body": {
+        "en": "Update the input ranges with observations, rerun the model, and compare the prospective value of another round with its cost.",
+        "fa": "بازه ورودی‌ها را با مشاهده‌های تازه به‌روز کنید، مدل را دوباره اجرا کنید و ارزش احتمالی یک دور دیگر را با هزینه‌اش بسنجید."
+      },
+      "example": {
+        "en": "After a timed trial, record the new chance that savings justify the purchase and the price of resolving any remaining uncertainty.",
+        "fa": "بعد از آزمون زمان‌دار، احتمال تازه جبران هزینه خرید را ثبت کنید و هزینه رفع ابهام باقی‌مانده را حساب کنید."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://hubbardresearch.com/downloads/how-to-measure-anything-downloads/",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Tie the measure to a decision",
+        "fa": "معیار را به تصمیم وصل کنید"
+      },
+      "d": {
+        "en": "Decide what level of repeat billing questions would justify rewriting the help flow before you count them.",
+        "fa": "پیش از شمارش، تعیین کنید چه تعداد سؤال تکراری درباره صورتحساب، بازطراحی مسیر راهنما را توجیه می‌کند."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Combine uncertain inputs",
+        "fa": "ورودی‌های نامطمئن را ترکیب کنید"
+      },
+      "d": {
+        "en": "Simulate annual work saved with uncertain case volume and minutes saved per case, and check how often savings exceed the build cost.",
+        "fa": "صرفه‌جویی سالانه را با حجم نامطمئن درخواست و زمان نامطمئن هر درخواست شبیه‌سازی کنید. بررسی کنید در چند حالت صرفه‌جویی از هزینه ساخت بیشتر است."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Measurement inversion",
+        "fa": "وارونگی در اندازه‌گیری"
+      },
+      "d": {
+        "en": "Compare the value of knowing view counts more precisely with the value of learning whether readers complete the paid task.",
+        "fa": "ارزش دقیق‌تر دانستن تعداد بازدید را با ارزش فهمیدن اینکه خواننده‌ها کار نیازمند پرداخت را کامل می‌کنند یا نه مقایسه کنید."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Stop when information costs more",
+        "fa": "وقتی هزینه اطلاعات بیشتر شد، متوقف شوید"
+      },
+      "d": {
+        "en": "Review five cases at a time and reassess whether another batch is likely to change the decision.",
+        "fa": "هر بار پنج پرونده را بررسی کنید و دوباره بسنجید که آیا دسته بعدی احتمالاً تصمیم را عوض می‌کند."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial guide to selected ideas. The applications and examples illustrate ways to use them.",
+    "fa": "این راهنما به ایده‌هایی منتخب از کتاب می‌پردازد. کاربردها و مثال‌ها راه‌هایی برای استفاده از آن‌ها نشان می‌دهند."
+  },
+  "flow": {
+    "en": [
+      "Define what matters",
+      "Estimate what you know",
+      "Choose measurements with value",
+      "Observe and update"
+    ],
+    "fa": [
+      "مشخص کنید چه چیزی اهمیت دارد",
+      "دانسته‌های فعلی را برآورد کنید",
+      "اندازه‌گیری ارزشمند را انتخاب کنید",
+      "مشاهده کنید و برآورد را به‌روز کنید"
+    ]
+  }
+});
+</script>
+</body>
+</html>

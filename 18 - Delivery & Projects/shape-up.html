@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shape Up — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "shape-up",
+    "folder": "18 - Delivery & Projects",
+    "groupNum": 18,
+    "group": {
+      "en": "Delivery & Projects",
+      "fa": "تحویل و پروژه"
+    },
+    "author": {
+      "en": "Ryan Singer",
+      "fa": "رایان سینگر"
+    },
+    "eyebrow_author": {
+      "en": "Ryan Singer",
+      "fa": "رایان سینگر"
+    },
+    "book": {
+      "en": "Shape Up",
+      "fa": "شکل دادن به کار"
+    },
+    "hero_title": {
+      "en": "Shape Up",
+      "fa": "شکل دادن به کار"
+    },
+    "dek": {
+      "en": "Shape a bounded problem, commit to a fixed appetite, and give the team room to finish by adjusting scope.",
+      "fa": "مسئله‌ای با مرز روشن شکل بده، برایش سقف زمانی بگذار و به تیم اختیار بده با تنظیم دامنه کار را به پایان برساند."
+    },
+    "published": {
+      "en": "2019",
+      "fa": "۲۰۱۹"
+    },
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "Shape a bounded problem, commit to a fixed appetite, and give the team room to finish by adjusting scope.",
+      "fa": "مسئله‌ای با مرز روشن شکل بده، برایش سقف زمانی بگذار و به تیم اختیار بده با تنظیم دامنه کار را به پایان برساند."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Choose what the problem is worth before sketching the solution.",
+      "fa": "پیش از طراحی راه‌حل مشخص کن مسئله چقدر وقت می‌ارزد."
+    }
+  },
+  "tldr": [
+    {
+      "en": "Shape a bounded problem, commit to a fixed appetite, and give the team room to finish by adjusting scope.",
+      "fa": "مسئله‌ای با مرز روشن شکل بده، برایش سقف زمانی بگذار و به تیم اختیار بده با تنظیم دامنه کار را به پایان برساند."
+    },
+    {
+      "en": "An appetite expresses how much time a problem is worth. It guides the size of the solution the team will consider.",
+      "fa": "سقف زمانی نشان می‌دهد حل مسئله چقدر وقت می‌ارزد و اندازهٔ راه‌حلی را که تیم بررسی می‌کند مشخص می‌سازد."
+    },
+    {
+      "en": "A small decision group chooses which shaped options earn a cycle of uninterrupted attention.",
+      "fa": "گروهی کوچک تصمیم می‌گیرد کدام گزینه‌های شکل‌گرفته یک چرخه توجه بی‌وقفه بگیرند."
+    },
+    {
+      "en": "Uphill work is about figuring out the approach. Downhill work starts once the approach is understood and implementation is left.",
+      "fa": "سربالایی مرحلهٔ کشف راه‌حل است. سرازیری وقتی آغاز می‌شود که راه روشن شده و اجرای آن باقی مانده است."
+    },
+    {
+      "en": "When time is fixed, the team can keep the core promise and simplify work that contributes less to it.",
+      "fa": "وقتی زمان ثابت است، تیم می‌تواند وعدهٔ اصلی را حفظ کند و بخش‌هایی را که کمتر به آن کمک می‌کنند ساده‌تر کند."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "Shape the work",
+        "fa": "به کار شکل بده"
+      },
+      "gist": {
+        "en": "An appetite expresses how much time a problem is worth. It guides the size of the solution the team will consider.",
+        "fa": "سقف زمانی نشان می‌دهد حل مسئله چقدر وقت می‌ارزد و اندازهٔ راه‌حلی را که تیم بررسی می‌کند مشخص می‌سازد."
+      },
+      "more": {
+        "en": "A shaped proposal shows how the essential pieces fit and leaves space for the team to work out details.",
+        "fa": "پیشنهاد شکل‌گرفته نشان می‌دهد اجزای اصلی چطور به هم می‌رسند و تصمیم دربارهٔ جزئیات را به تیم واگذار می‌کند."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Place a bet",
+        "fa": "روی کار شرط ببند"
+      },
+      "gist": {
+        "en": "A pitch communicates the problem, appetite, broad solution, risky areas, and limits clearly enough to make a bet.",
+        "fa": "پیشنهاد پروژه مسئله، سقف زمانی، راه‌حل کلی، بخش‌های پرریسک و مرزها را به اندازه‌ای روشن می‌کند که بتوان درباره‌اش تصمیم گرفت."
+      },
+      "more": {
+        "en": "A small decision group chooses which shaped options earn a cycle of uninterrupted attention.",
+        "fa": "گروهی کوچک تصمیم می‌گیرد کدام گزینه‌های شکل‌گرفته یک چرخه توجه بی‌وقفه بگیرند."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Let the team build",
+        "fa": "ساخت را به تیم بسپار"
+      },
+      "gist": {
+        "en": "The team owns the outcome and discovers the tasks and design details as it works.",
+        "fa": "تیم مسئول نتیجه است و در جریان اجرا کارها و جزئیات طراحی را کشف می‌کند."
+      },
+      "more": {
+        "en": "The team groups related discoveries into meaningful pieces that can be understood and finished as units.",
+        "fa": "تیم کشف‌های مرتبط را در بسته‌هایی می‌گذارد که می‌توان هر کدام را به‌عنوان یک واحد فهمید و به پایان رساند."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "Finish inside the limit",
+        "fa": "در زمان تعیین‌شده تمام کن"
+      },
+      "gist": {
+        "en": "When time is fixed, the team can keep the core promise and simplify work that contributes less to it.",
+        "fa": "وقتی زمان ثابت است، تیم می‌تواند وعدهٔ اصلی را حفظ کند و بخش‌هایی را که کمتر به آن کمک می‌کنند ساده‌تر کند."
+      },
+      "more": {
+        "en": "The current experience provides a useful baseline for deciding whether a simpler solution is worth shipping.",
+        "fa": "تجربهٔ فعلی مبنایی مفید است تا ببینی نسخه‌ای ساده‌تر ارزش عرضه دارد یا نه."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "Appetite",
+        "fa": "سقف زمانی"
+      },
+      "glabel": {
+        "en": "Appetite",
+        "fa": "سقف زمانی"
+      },
+      "principle": {
+        "en": "An appetite expresses how much time a problem is worth. It guides the size of the solution the team will consider.",
+        "fa": "سقف زمانی نشان می‌دهد حل مسئله چقدر وقت می‌ارزد و اندازهٔ راه‌حلی را که تیم بررسی می‌کند مشخص می‌سازد."
+      },
+      "tip": {
+        "en": "Ask what meaningful improvement fits two weeks before sketching a six-week project.",
+        "fa": "پیش از طرح پروژه‌ای شش‌هفته‌ای، بپرس چه بهبود معناداری در دو هفته جا می‌شود."
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "Rough and solved",
+        "fa": "کلی اما حل‌شده"
+      },
+      "glabel": {
+        "en": "Rough and solved",
+        "fa": "کلی اما حل‌شده"
+      },
+      "principle": {
+        "en": "A shaped proposal shows how the essential pieces fit and leaves space for the team to work out details.",
+        "fa": "پیشنهاد شکل‌گرفته نشان می‌دهد اجزای اصلی چطور به هم می‌رسند و تصمیم دربارهٔ جزئیات را به تیم واگذار می‌کند."
+      },
+      "tip": {
+        "en": "Draw a broad outline of the permission flow and leave the visual treatment open.",
+        "fa": "طرحی کلی از جریان مجوزها بکش و شکل دقیق رابط را باز بگذار."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Rabbit holes",
+        "fa": "دام‌های پیچیدگی"
+      },
+      "glabel": {
+        "en": "Rabbit holes",
+        "fa": "دام‌های پیچیدگی"
+      },
+      "principle": {
+        "en": "Shapers inspect the unknowns that could consume the cycle and set boundaries around them.",
+        "fa": "کسانی که به کار شکل می‌دهند ابهام‌هایی را بررسی می‌کنند که ممکن است کل چرخه را ببلعند و برایشان مرز می‌گذارند."
+      },
+      "tip": {
+        "en": "Check the import format early and explicitly exclude unsupported formats.",
+        "fa": "قالب ورودی را زود بررسی کن و قالب‌های خارج از دامنه را به‌روشنی مشخص کن."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "The pitch",
+        "fa": "پیشنهاد پروژه"
+      },
+      "glabel": {
+        "en": "The pitch",
+        "fa": "پیشنهاد پروژه"
+      },
+      "principle": {
+        "en": "A pitch communicates the problem, appetite, broad solution, risky areas, and limits clearly enough to make a bet.",
+        "fa": "پیشنهاد پروژه مسئله، سقف زمانی، راه‌حل کلی، بخش‌های پرریسک و مرزها را به اندازه‌ای روشن می‌کند که بتوان درباره‌اش تصمیم گرفت."
+      },
+      "tip": {
+        "en": "Write a one-page pitch for improving bulk export and state which users it serves.",
+        "fa": "برای بهبود خروجی گروهی پیشنهادی یک‌صفحه‌ای بنویس و مشخص کن به کدام کاربران خدمت می‌کند."
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "The betting table",
+        "fa": "جلسهٔ انتخاب کار"
+      },
+      "glabel": {
+        "en": "The betting table",
+        "fa": "جلسهٔ انتخاب کار"
+      },
+      "principle": {
+        "en": "A small decision group chooses which shaped options earn a cycle of uninterrupted attention.",
+        "fa": "گروهی کوچک تصمیم می‌گیرد کدام گزینه‌های شکل‌گرفته یک چرخه توجه بی‌وقفه بگیرند."
+      },
+      "tip": {
+        "en": "Bring three pitches and decide which can receive a team for the next cycle.",
+        "fa": "سه پیشنهاد بیاور و تصمیم بگیرید در چرخهٔ بعدی برای کدام‌یک تیم می‌گذارید."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Circuit breaker",
+        "fa": "قطع‌کنندهٔ تعهد"
+      },
+      "glabel": {
+        "en": "Circuit breaker",
+        "fa": "قطع‌کنندهٔ تعهد"
+      },
+      "principle": {
+        "en": "When work cannot fit the time limit, the bet ends by default and any continuation needs a fresh decision.",
+        "fa": "اگر کار در زمان تعیین‌شده جا نشود، تعهد به‌طور پیش‌فرض تمام می‌شود و ادامه دادن تصمیم تازه‌ای می‌خواهد."
+      },
+      "tip": {
+        "en": "Review whether to reshape a stuck migration before awarding another cycle.",
+        "fa": "پیش از اختصاص چرخه‌ای دیگر، بررسی کن آیا مهاجرتِ متوقف‌شده به طرح تازه‌ای نیاز دارد."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "End-to-end ownership",
+        "fa": "مسئولیت از ابتدا تا انتها"
+      },
+      "glabel": {
+        "en": "End-to-end ownership",
+        "fa": "مسئولیت از ابتدا تا…"
+      },
+      "principle": {
+        "en": "The team owns the outcome and discovers the tasks and design details as it works.",
+        "fa": "تیم مسئول نتیجه است و در جریان اجرا کارها و جزئیات طراحی را کشف می‌کند."
+      },
+      "tip": {
+        "en": "Give a designer and engineers the whole export workflow to deliver together.",
+        "fa": "تحویل کل جریان خروجی گرفتن را به طراح و مهندسان بسپار تا با هم انجامش دهند."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Scopes emerge",
+        "fa": "شکل‌گیری بسته‌های کاری"
+      },
+      "glabel": {
+        "en": "Scopes emerge",
+        "fa": "شکل‌گیری بسته‌های کاری"
+      },
+      "principle": {
+        "en": "The team groups related discoveries into meaningful pieces that can be understood and finished as units.",
+        "fa": "تیم کشف‌های مرتبط را در بسته‌هایی می‌گذارد که می‌توان هر کدام را به‌عنوان یک واحد فهمید و به پایان رساند."
+      },
+      "tip": {
+        "en": "Treat file generation and sharing permissions as separate pieces of the project.",
+        "fa": "ساخت فایل و مجوز اشتراک را دو بخش جداگانهٔ پروژه در نظر بگیر."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Hill chart",
+        "fa": "نمودار تپه"
+      },
+      "glabel": {
+        "en": "Hill chart",
+        "fa": "نمودار تپه"
+      },
+      "principle": {
+        "en": "Uphill work is about figuring out the approach. Downhill work starts once the approach is understood and implementation is left.",
+        "fa": "سربالایی مرحلهٔ کشف راه‌حل است. سرازیری وقتی آغاز می‌شود که راه روشن شده و اجرای آن باقی مانده است."
+      },
+      "tip": {
+        "en": "Mark the permissions work as uphill until the team has tested the tricky inheritance rule.",
+        "fa": "کار مجوزها را تا زمان آزمایش قاعدهٔ دشوار ارث‌بری در سربالایی بگذار."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Scope hammering",
+        "fa": "کاستن از دامنه"
+      },
+      "glabel": {
+        "en": "Scope hammering",
+        "fa": "کاستن از دامنه"
+      },
+      "principle": {
+        "en": "When time is fixed, the team can keep the core promise and simplify work that contributes less to it.",
+        "fa": "وقتی زمان ثابت است، تیم می‌تواند وعدهٔ اصلی را حفظ کند و بخش‌هایی را که کمتر به آن کمک می‌کنند ساده‌تر کند."
+      },
+      "tip": {
+        "en": "Ship the important export format and leave custom formatting for another bet.",
+        "fa": "قالب مهم خروجی را تحویل بده و قالب‌بندی سفارشی را برای تصمیمی دیگر بگذار."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "Compare with the baseline",
+        "fa": "مقایسه با وضع موجود"
+      },
+      "glabel": {
+        "en": "Compare with the…",
+        "fa": "مقایسه با وضع موجود"
+      },
+      "principle": {
+        "en": "The current experience provides a useful baseline for deciding whether a simpler solution is worth shipping.",
+        "fa": "تجربهٔ فعلی مبنایی مفید است تا ببینی نسخه‌ای ساده‌تر ارزش عرضه دارد یا نه."
+      },
+      "tip": {
+        "en": "Compare a usable CSV export with the manual copying customers do today.",
+        "fa": "خروجی قابل استفادهٔ CSV را با کپی دستی‌ای مقایسه کن که مشتریان امروز انجام می‌دهند."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Cool-down",
+        "fa": "وقفهٔ بین چرخه‌ها"
+      },
+      "glabel": {
+        "en": "Cool-down",
+        "fa": "وقفهٔ بین چرخه‌ها"
+      },
+      "principle": {
+        "en": "Shape Up sets aside time between cycles for fixes, exploration, and decisions about the next bets.",
+        "fa": "در روش شیپ‌آپ، میان چرخه‌ها زمانی برای اصلاحات، بررسی ایده‌ها و تصمیم‌های چرخهٔ بعد کنار گذاشته می‌شود."
+      },
+      "tip": {
+        "en": "Use the cool-down to repair a small bug and investigate one new pitch.",
+        "fa": "از وقفه برای رفع یک باگ کوچک و بررسی یک پیشنهاد تازه استفاده کن."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Main idea",
+      "fa": "ایدهٔ اصلی"
+    },
+    "principle": {
+      "en": "Shape a bounded problem, commit to a fixed appetite, and give the team room to finish by adjusting scope.",
+      "fa": "مسئله‌ای با مرز روشن شکل بده، برایش سقف زمانی بگذار و به تیم اختیار بده با تنظیم دامنه کار را به پایان برساند."
+    },
+    "example": {
+      "en": "Give reducing export wait time a two-week appetite.",
+      "fa": "برای کم کردن زمان انتظارِ خروجی، سقف دو هفته بگذار."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Set the limit",
+        "fa": "سقف را مشخص کن"
+      },
+      "body": {
+        "en": "Choose what the problem is worth before sketching the solution.",
+        "fa": "پیش از طراحی راه‌حل مشخص کن مسئله چقدر وقت می‌ارزد."
+      },
+      "example": {
+        "en": "Give reducing export wait time a two-week appetite.",
+        "fa": "برای کم کردن زمان انتظارِ خروجی، سقف دو هفته بگذار."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Shape a pitch",
+        "fa": "پیشنهاد را شکل بده"
+      },
+      "body": {
+        "en": "Give the team enough information to see the solution and the major risks.",
+        "fa": "به تیم به اندازه‌ای اطلاعات بده که راه‌حل و ریسک‌های اصلی را ببیند."
+      },
+      "example": {
+        "en": "Show the flow of a background export and flag old file access rules.",
+        "fa": "جریان خروجیِ پس‌زمینه را نشان بده و قواعد دسترسی فایل‌های قدیمی را مشخص کن."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Make the bet",
+        "fa": "کار را انتخاب کن"
+      },
+      "body": {
+        "en": "Commit a team and the time it will have to complete the work.",
+        "fa": "تیم و مدتی را که برای به پایان رساندن کار دارد مشخص کن."
+      },
+      "example": {
+        "en": "Assign the export pitch to one team with uninterrupted attention.",
+        "fa": "پروژهٔ خروجی را به تیمی بسپار که بتواند بی‌وقفه روی آن تمرکز کند."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Find the uphill pieces",
+        "fa": "بخش‌های سربالایی را پیدا کن"
+      },
+      "body": {
+        "en": "Use conversations about uncertainty to see which pieces need help.",
+        "fa": "با گفت‌وگو دربارهٔ ابهام‌ها معلوم کن کدام بخش‌ها کمک می‌خواهند."
+      },
+      "example": {
+        "en": "Test cancellation behavior before polishing progress messages.",
+        "fa": "پیش از پرداختن به پیام‌های پیشرفت، رفتار لغو عملیات را آزمایش کن."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Protect the finish",
+        "fa": "تحویل را تضمین کن"
+      },
+      "body": {
+        "en": "Inspect which scope can move, when the bet ends, and what would justify a new one.",
+        "fa": "بررسی کن کدام بخش‌های دامنه قابل تغییرند، تعهد چه وقت تمام می‌شود و چه چیزی کار تازه‌ای را توجیه می‌کند."
+      },
+      "example": {
+        "en": "Keep reliable downloads in the current cycle and shape scheduled delivery as a later pitch.",
+        "fa": "دانلود مطمئن را در چرخهٔ فعلی نگه دار و ارسال زمان‌بندی‌شده را به‌عنوان پیشنهاد بعدی شکل بده."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://basecamp.com/shapeup",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Rabbit holes",
+        "fa": "دام‌های پیچیدگی"
+      },
+      "d": {
+        "en": "Check the import format early and explicitly exclude unsupported formats.",
+        "fa": "قالب ورودی را زود بررسی کن و قالب‌های خارج از دامنه را به‌روشنی مشخص کن."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Circuit breaker",
+        "fa": "قطع‌کنندهٔ تعهد"
+      },
+      "d": {
+        "en": "Review whether to reshape a stuck migration before awarding another cycle.",
+        "fa": "پیش از اختصاص چرخه‌ای دیگر، بررسی کن آیا مهاجرتِ متوقف‌شده به طرح تازه‌ای نیاز دارد."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Hill chart",
+        "fa": "نمودار تپه"
+      },
+      "d": {
+        "en": "Mark the permissions work as uphill until the team has tested the tricky inheritance rule.",
+        "fa": "کار مجوزها را تا زمان آزمایش قاعدهٔ دشوار ارث‌بری در سربالایی بگذار."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Cool-down",
+        "fa": "وقفهٔ بین چرخه‌ها"
+      },
+      "d": {
+        "en": "Use the cool-down to repair a small bug and investigate one new pitch.",
+        "fa": "از وقفه برای رفع یک باگ کوچک و بررسی یک پیشنهاد تازه استفاده کن."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial guide to selected ideas. The applications and examples illustrate ways to use them.",
+    "fa": "این راهنما به ایده‌هایی منتخب از کتاب می‌پردازد. کاربردها و مثال‌ها راه‌هایی برای استفاده از آن‌ها نشان می‌دهند."
+  },
+  "flow": {
+    "en": [
+      "Shape the work",
+      "Place a bet",
+      "Let the team build",
+      "Finish inside the limit"
+    ],
+    "fa": [
+      "به کار شکل بده",
+      "روی کار شرط ببند",
+      "ساخت را به تیم بسپار",
+      "در زمان تعیین‌شده تمام کن"
+    ]
+  }
+});
+</script>
+</body>
+</html>

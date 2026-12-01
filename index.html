@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<!-- Product Builder's Library — bilingual EN/FA catalog of 60 essential books in 18 groups -->
+<!-- Product Builder's Library — bilingual EN/FA catalog of 83 books in 19 groups -->
 <html lang="en" dir="ltr" data-lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Product Books — کتابخانهٔ سازندهٔ محصول · ۶۰ کتاب در ۱۸ گروه</title>
+<title>Product Books — کتابخانهٔ سازندهٔ محصول · ۸۳ کتاب در ۱۹ گروه</title>
 
 <!-- Boot theme + language BEFORE paint -->
 <script>
@@ -392,14 +392,14 @@ html[data-lang="en"] .masthead .logotype .lt-main{font-family:var(--f-disp);font
   <!-- HUD annotates what the chips below do NOT say: provenance, not counts -->
   <span class="eyebrow"><span class="edot"></span><span data-only="en">Essential books for product builders</span><span data-only="fa">کتاب‌های ضروریِ سازندگانِ محصول</span></span>
   <h1><span data-only="en">Read the whole shelf in <span class="drama">an afternoon.</span></span><span data-only="fa">تمامِ قفسه را در <span class="drama">یک بعدازظهر</span> بخوان.</span></h1>
-  <p class="dek"><span data-only="en">Fifty essential product books, each distilled into one interactive page — a knowledge graph of the whole book, taught in five stages, in English and Persian.</span><span data-only="fa">پنجاه کتابِ ضروریِ محصول، هرکدام در یک صفحهٔ تعاملی — نقشهٔ دانشِ کلِ کتاب، آموزش در پنج مرحله، به انگلیسی و فارسی.</span></p>
+  <p class="dek"><span data-only="en">Explore 83 books in English and Persian, each with a knowledge graph and a five-stage reading guide.</span><span data-only="fa">۸۳ کتاب را به انگلیسی و فارسی مرور کن. هر کتاب یک نقشهٔ دانش و راهنمای خواندن پنج‌مرحله‌ای دارد.</span></p>
   <div class="hero-cta">
     <button type="button" class="rw-trigger" data-recommend>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg>
       <span data-only="en">Find my reading path</span><span data-only="fa">مسیرِ خواندنم را پیدا کن</span>
     </button>
     <a class="rw-trigger ghost" href="#library">
-      <span data-only="en">Browse all 60</span><span data-only="fa">مرورِ هر ۶۰ کتاب</span>
+      <span data-only="en">Browse all 83</span><span data-only="fa">مرور ۸۳ کتاب</span>
     </a>
     <a class="rw-trigger ghost" href="graph.html">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="6.5" r="2.2"/><circle cx="18.5" cy="5" r="2.2"/><circle cx="12" cy="12" r="2.6"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18.5" r="2.2"/><path d="M7.4 7.8 10 10.4M14.3 10.6 16.8 6.6M9.9 13.8 6.6 16.4M14.4 13.5 17.3 16.9"/></svg>
@@ -416,7 +416,7 @@ html[data-lang="en"] .masthead .logotype .lt-main{font-family:var(--f-disp);font
 
   <!-- LIBRARY -->
   <h2 class="sec-lib" id="library"><span class="num"><span data-only="en">01 //</span><span data-only="fa">۰۱ //</span></span><span data-only="en">The library</span><span data-only="fa">کتابخانه</span></h2>
-  <p class="lp-dek"><span data-only="en">60 books in 18 skill groups, built on Lenny Rachitsky's two-part <b>"Essential books for product builders"</b> — his 15 groups, plus three of our own on self mastery, working with AI and delivery, and a few additions inside his. Open any title to read its knowledge-graph page.</span><span data-only="fa">۶۰ کتاب در ۱۸ گروهِ مهارتی، بر پایهٔ مجموعهٔ دوقسمتیِ <b>«کتاب‌های ضروری برای سازندگانِ محصول»</b> از لنی رچیتسکی — همان ۱۵ گروهِ او، به‌علاوهٔ سه گروهِ افزوده دربارهٔ تسلط بر خود، کار با هوش مصنوعی و تحویل، و چند کتابِ افزوده درونِ گروه‌های خودش. روی هر عنوان بزن تا صفحهٔ نقشهٔ دانشش باز شود.</span></p>
+  <p class="lp-dek"><span data-only="en">Browse 19 groups, including books from Lenny Rachitsky’s product reading lists and all 42 titles most recommended by his podcast guests.</span><span data-only="fa">در ۱۹ گروه بگرد و کتاب‌های فهرست مطالعهٔ لنی رچیتسکی برای سازندگان محصول و هر ۴۲ کتابی را که مهمانان پادکست او بیش از همه پیشنهاد کرده‌اند پیدا کن.</span></p>
 
   <!-- GROUPS render here -->
   <div class="groups" id="groups"></div>
@@ -452,7 +452,7 @@ function faText(s){ return String(s).replace(/(<[^>]+>)|([^<]+)/g, function(m,ta
 function TX(o){ if(o==null) return ''; return LANG==='fa' ? faText(o.fa) : o.en; }
 function num(n){ return LANG==='fa' ? faDigits(String(n)) : String(n); }
 
-/* ── DATA: 18 groups (14 × 3 + 4 + 5 + 4 + 5 = 60 books) ─── */
+/* ── DATA: Groups and book cards ─── */
 var GROUPS = [
  {n:1, en:{name:"Communication", blurb:"Write and speak clearly so you're actually heard — and earn the reader's attention."},
        fa:{name:"ارتباط", blurb:"واضح بنویس و بگو تا واقعاً شنیده شوی — و توجهِ خواننده را به‌دست بیاور."}, books:[
@@ -479,7 +479,9 @@ var GROUPS = [
      fa:{t:"مقیاس‌دادن به آدم‌ها", orig:"Scaling People", a:"کلر هیوز جانسون", why:"سیستم‌ها و روش‌های ملموس برای رهبریِ تیم‌ها هم‌زمان با رشدشان."}},
    {live:true, href:"02 - Executing/the-goal.html",
      en:{t:"The Goal", a:"Eliyahu Goldratt", why:"A business novel that teaches the Theory of Constraints: find and fix the bottleneck."},
-     fa:{t:"هدف", orig:"The Goal", a:"الیاهو گلدرات", why:"رمانی کاری که «نظریهٔ محدودیت‌ها» را می‌آموزد: گلوگاه را پیدا و رفع کن."}}
+     fa:{t:"هدف", orig:"The Goal", a:"الیاهو گلدرات", why:"رمانی کاری که «نظریهٔ محدودیت‌ها» را می‌آموزد: گلوگاه را پیدا و رفع کن."}},
+   {live:true, href:"02 - Executing/how-to-measure-anything.html", en:{t:"How to Measure Anything", a:"Douglas W. Hubbard", why:"Hubbard treats measurement as reducing uncertainty through observation. His approach starts with a decision, then weighs the value of more information against the cost of obtaining it."},
+     fa:{t:"چگونه هر چیزی را اندازه‌گیری کنیم", orig:"How to Measure Anything", a:"داگلاس دبلیو. هابرد", why:"هابرد اندازه‌گیری را کاهش عدم‌قطعیت از راه مشاهده می‌داند. روش او از یک تصمیم شروع می‌شود و ارزش اطلاعات بیشتر را در برابر هزینه به‌دست‌آوردن آن می‌سنجد."}}
  ]},
  {n:3, en:{name:"Strategy", blurb:"Make the hard choices well: where to play, and how you'll actually win."},
        fa:{name:"استراتژی", blurb:"انتخاب‌های سخت را خوب انجام بده: کجا بازی کنی، و چطور واقعاً ببری."}, books:[
@@ -488,7 +490,13 @@ var GROUPS = [
    {live:true, href:"03 - Strategy/playing-to-win.html", en:{t:"Playing to Win", a:"A.G. Lafley & Roger Martin", why:"Strategy as five linked choices, cascading from where-to-play to how-to-win."},
      fa:{t:"بازی برای بردن", orig:"Playing to Win", a:"ای.جی. لفلی و راجر مارتین", why:"استراتژی به‌شکلِ پنج انتخابِ به‌هم‌پیوسته، از «کجا بازی کنیم» تا «چطور ببریم»."}},
    {live:true, href:"03 - Strategy/working-backwards.html", en:{t:"Working Backwards", a:"Colin Bryar & Bill Carr", why:"Amazon's operating practices: start from the customer and work backward."},
-     fa:{t:"از آخر به اول", orig:"Working Backwards", a:"کالین برایر و بیل کار", why:"روش‌های اجراییِ آمازون: از مشتری شروع کن و به‌عقب کار کن."}}
+     fa:{t:"از آخر به اول", orig:"Working Backwards", a:"کالین برایر و بیل کار", why:"روش‌های اجراییِ آمازون: از مشتری شروع کن و به‌عقب کار کن."}},
+   {live:true, href:"03 - Strategy/the-innovators-dilemma.html", en:{t:"The Innovator’s Dilemma", a:"Clayton M. Christensen", why:"Christensen uses cases including disk drives and excavators to show why well-managed incumbents overlook emerging markets, and how to give a disruptive business room to discover its customers."},
+     fa:{t:"معضل نوآور", orig:"The Innovator’s Dilemma", a:"کلیتون ام. کریستنسن", why:"کریستنسن با نمونه‌هایی از صنعت دیسک سخت و ماشین‌آلات حفاری توضیح می‌دهد چرا شرکت‌های جاافتاده و خوش‌مدیریت بازارهای نوپا را نادیده می‌گیرند و چگونه می‌توان به یک کسب‌وکار برهم‌زننده فرصت داد تا مشتریانش را پیدا کند."}},
+   {live:true, href:"03 - Strategy/7-powers.html", en:{t:"7 Powers", a:"Hamilton Helmer", why:"Helmer defines seven ways a business can sustain superior returns in a meaningful market and shows how the opportunity to build each power changes as the business matures."},
+     fa:{t:"هفت قدرت", orig:"7 Powers", a:"همیلتون هلمر", why:"هلمر هفت راه برای حفظ بازده بالاتر در یک بازار مهم معرفی می‌کند و نشان می‌دهد فرصت ساختن هر قدرت با بلوغ کسب‌وکار چطور تغییر می‌کند."}},
+   {live:true, href:"03 - Strategy/thinking-in-systems.html", en:{t:"Thinking in Systems", a:"Donella H. Meadows", why:"Meadows shows how stocks, flows, feedback, and delays produce recurring behavior, and how changes to information, rules, or goals can change what a system does."},
+     fa:{t:"تفکر سیستمی", orig:"Thinking in Systems", a:"دونلا اچ. مدوز", why:"مدوز نشان می‌دهد چطور انباشت‌ها، جریان‌ها، بازخوردها و تأخیرها رفتارهای تکرارشونده می‌سازند و تغییر اطلاعات، قواعد یا اهداف چگونه می‌تواند رفتار سیستم را عوض کند."}}
  ]},
  {n:4, en:{name:"Inspiration", blurb:"Stories from real makers — the doubt, the craft, and the courage to ship."},
        fa:{name:"الهام", blurb:"داستانِ سازندگانِ واقعی — تردید، پیشه‌وری، و جرأتِ عرضه‌کردن."}, books:[
@@ -506,7 +514,9 @@ var GROUPS = [
    {live:true, href:"05 - Managing/the-making-of-a-manager.html", en:{t:"The Making of a Manager", a:"Julie Zhuo", why:"A warm, practical guide for your first time leading people."},
      fa:{t:"تبدیل‌شدن به مدیر", orig:"The Making of a Manager", a:"جولی ژو", why:"راهنمایی گرم و کاربردی برای نخستین‌باری که آدم‌ها را رهبری می‌کنی."}},
    {live:true, href:"05 - Managing/radical-candor.html", en:{t:"Radical Candor", a:"Kim Scott", why:"Care personally and challenge directly — both at once — to lead great teams."},
-     fa:{t:"صراحتِ رادیکال", orig:"Radical Candor", a:"کیم اسکات", why:"هم دلسوزِ آدم‌ها باش و هم رک به چالش بکش — هر دو با هم — تا تیمِ عالی بسازی."}}
+     fa:{t:"صراحتِ رادیکال", orig:"Radical Candor", a:"کیم اسکات", why:"هم دلسوزِ آدم‌ها باش و هم رک به چالش بکش — هر دو با هم — تا تیمِ عالی بسازی."}},
+   {live:true, href:"05 - Managing/high-growth-handbook.html", en:{t:"High Growth Handbook", a:"Elad Gil", why:"Elad Gil’s playbook follows the shift from a founder-led startup to a large organization, covering executive hiring, boards, operating structure, product management, fundraising and acquisitions."},
+     fa:{t:"راهنمای رشد سریع", orig:"High Growth Handbook", a:"الاد گیل", why:"راهنمای الاد گیل گذار از استارتاپی با محوریت بنیان‌گذار به سازمانی بزرگ را دنبال می‌کند و به استخدام مدیران، هیئت‌مدیره، ساختار عملیاتی، مدیریت محصول، جذب سرمایه و خرید شرکت‌ها می‌پردازد."}}
  ]},
  {n:6, en:{name:"Leadership", blurb:"Raise the standard, sharpen focus, and set a direction people follow."},
        fa:{name:"رهبری", blurb:"استاندارد را بالا ببر، تمرکز را تیز کن، و مسیری بگذار که آدم‌ها دنبالش کنند."}, books:[
@@ -515,7 +525,13 @@ var GROUPS = [
    {live:true, href:"06 - Leadership/15-commitments-conscious-leadership.html", en:{t:"The 15 Commitments of Conscious Leadership", a:"Dethmer, Chapman & Klemp", why:"Lead from responsibility and self-awareness instead of fear."},
      fa:{t:"۱۵ تعهدِ رهبریِ آگاهانه", orig:"The 15 Commitments of Conscious Leadership", a:"دتمر، چپمن و کلمپ", why:"از جایگاهِ مسئولیت‌پذیری و خودآگاهی رهبری کن، نه از ترس."}},
    {live:true, href:"06 - Leadership/the-score-takes-care-of-itself.html", en:{t:"The Score Takes Care of Itself", a:"Bill Walsh", why:"Build a “standard of performance” and let the results follow."},
-     fa:{t:"امتیاز، خودش را می‌سازد", orig:"The Score Takes Care of Itself", a:"بیل والش", why:"یک «استانداردِ عملکرد» بساز و بگذار نتیجه‌ها خودشان بیایند."}}
+     fa:{t:"امتیاز، خودش را می‌سازد", orig:"The Score Takes Care of Itself", a:"بیل والش", why:"یک «استانداردِ عملکرد» بساز و بگذار نتیجه‌ها خودشان بیایند."}},
+   {live:true, href:"06 - Leadership/the-hard-thing-about-hard-things.html", en:{t:"The Hard Thing About Hard Things", a:"Ben Horowitz", why:"When a company is in trouble, leaders have to face the facts, make painful choices, and keep people equipped to do good work."},
+     fa:{t:"سختیِ کارهای سخت", orig:"The Hard Thing About Hard Things", a:"بن هوروویتز", why:"وقتی شرکت به مشکل می‌خورد، رهبر باید واقعیت را بپذیرد، تصمیم‌های دردناک بگیرد و به تیم امکان دهد کارش را خوب انجام دهد."}},
+   {live:true, href:"06 - Leadership/good-to-great.html", en:{t:"Good to Great", a:"Jim Collins", why:"Collins compares companies that made a sustained leap in performance with comparison firms and distills patterns of leadership, focus and disciplined execution."},
+     fa:{t:"از خوب به عالی", orig:"Good to Great", a:"جیم کالینز", why:"کالینز شرکت‌هایی را که جهشی پایدار در عملکرد داشتند با شرکت‌های مشابه مقایسه می‌کند و الگوهای رهبری، تمرکز و اجرای منضبط را از دل آن بیرون می‌کشد."}},
+   {live:true, href:"06 - Leadership/switch.html", en:{t:"Switch", a:"Chip Heath and Dan Heath", why:"The Heath brothers explain how to make a difficult change easier by giving people clear direction, building motivation, and shaping the setting where the behavior happens."},
+     fa:{t:"کلید تغییر", orig:"Switch", a:"چیپ هیث و دن هیث", why:"برادران هیث توضیح می‌دهند چطور می‌شود با روشن‌کردن مسیر، تقویت انگیزه و تغییر شرایط انجام کار، یک تغییر دشوار را ساده‌تر کرد."}}
  ]},
  {n:7, en:{name:"Product Success Rate", blurb:"Build the right thing: talk to customers and focus on real value."},
        fa:{name:"نرخِ موفقیتِ محصول", blurb:"چیزِ درست را بساز: با مشتری حرف بزن و روی ارزشِ واقعی تمرکز کن."}, books:[
@@ -524,7 +540,11 @@ var GROUPS = [
    {live:true, href:"07 - Product Success Rate/escaping-the-build-trap.html", en:{t:"Escaping the Build Trap", a:"Melissa Perri", why:"Stop measuring features shipped; focus on outcomes and value delivered."},
      fa:{t:"فرار از دامِ ساختن", orig:"Escaping the Build Trap", a:"ملیسا پری", why:"شمردنِ فیچرها را کنار بگذار؛ روی نتیجه و ارزشی که می‌رسانی تمرکز کن."}},
    {live:true, href:"07 - Product Success Rate/continuous-discovery-habits.html", en:{t:"Continuous Discovery Habits", a:"Teresa Torres", why:"Make a weekly habit of talking to customers and testing your ideas."},
-     fa:{t:"عادت‌های کشفِ پیوسته", orig:"Continuous Discovery Habits", a:"ترزا تورس", why:"حرف‌زدن با مشتری و آزمودنِ ایده‌ها را به یک عادتِ هفتگی تبدیل کن."}}
+     fa:{t:"عادت‌های کشفِ پیوسته", orig:"Continuous Discovery Habits", a:"ترزا تورس", why:"حرف‌زدن با مشتری و آزمودنِ ایده‌ها را به یک عادتِ هفتگی تبدیل کن."}},
+   {live:true, href:"07 - Product Success Rate/hooked.html", en:{t:"Hooked", a:"Nir Eyal with Ryan Hoover", why:"The Hook Model describes how a trigger, action, variable reward, and investment can make a useful behavior repeat."},
+     fa:{t:"قلاب", orig:"Hooked", a:"نیر ایال با همکاری رایان هوور", why:"مدل قلاب توضیح می‌دهد که محرک، اقدام، پاداش متغیر و سرمایه‌گذاری کاربر چگونه می‌توانند یک رفتار مفید را تکرارپذیر کنند."}},
+   {live:true, href:"07 - Product Success Rate/competing-against-luck.html", en:{t:"Competing Against Luck", a:"Clayton M. Christensen, Taddy Hall, Karen Dillon & David S. Duncan", why:"Understand the progress customers seek in a specific situation, then design the whole experience around that job."},
+     fa:{t:"رقابت با شانس", orig:"Competing Against Luck", a:"کلیتون ام. کریستنسن، تدی هال، کارن دیلون و دیوید اس. دانکن", why:"پیشرفتی را که مشتری در موقعیتی مشخص می‌خواهد بفهم، سپس کل تجربه را حول همان کار طراحی کن."}}
  ]},
  {n:8, en:{name:"Product Org", blurb:"Build empowered product teams and make good calls under uncertainty."},
        fa:{name:"سازمانِ محصول", blurb:"تیم‌های محصولِ توانمند بساز و در دلِ نااطمینانی تصمیم‌های خوب بگیر."}, books:[
@@ -533,7 +553,9 @@ var GROUPS = [
    {live:true, href:"08 - Product Org/inspired.html", en:{t:"Inspired", a:"Marty Cagan", why:"The foundational text on how to build products customers love."},
      fa:{t:"الهام‌گرفته", orig:"Inspired", a:"مارتی کیگن", why:"متنِ پایه دربارهٔ اینکه چطور محصولی بسازی که مشتری عاشقش شود."}},
    {live:true, href:"08 - Product Org/thinking-in-bets.html", en:{t:"Thinking in Bets", a:"Annie Duke", why:"Make better decisions under uncertainty by thinking in probabilities, not certainties."},
-     fa:{t:"شرط‌بندانه فکر کن", orig:"Thinking in Bets", a:"انی دیوک", why:"در نااطمینانی تصمیمِ بهتر بگیر: احتمالی فکر کن، نه قطعی."}}
+     fa:{t:"شرط‌بندانه فکر کن", orig:"Thinking in Bets", a:"انی دیوک", why:"در نااطمینانی تصمیمِ بهتر بگیر: احتمالی فکر کن، نه قطعی."}},
+   {live:true, href:"08 - Product Org/thinking-fast-and-slow.html", en:{t:"Thinking, Fast and Slow", a:"Daniel Kahneman", why:"Kahneman describes how intuitive judgment and deliberate reasoning interact, where systematic errors arise, and how to structure decisions to catch them."},
+     fa:{t:"تفکر، سریع و کند", orig:"Thinking, Fast and Slow", a:"دنیل کانمن", why:"کانمن توضیح می‌دهد قضاوت شهودی و استدلال سنجیده چطور بر هم اثر می‌گذارند، خطاهای نظام‌مند کجا شکل می‌گیرند و چگونه می‌توان فرایند تصمیم‌گیری را طوری چید که این خطاها آشکار شوند."}}
  ]},
  {n:9, en:{name:"Sales & Marketing", blurb:"Be remarkable, position clearly, and learn to sell from zero."},
        fa:{name:"فروش و بازاریابی", blurb:"چشمگیر باش، جایگاهت را روشن کن، و فروش را از صفر یاد بگیر."}, books:[
@@ -542,7 +564,9 @@ var GROUPS = [
    {live:true, href:"09 - Sales & Marketing/obviously-awesome.html", en:{t:"Obviously Awesome", a:"April Dunford", why:"Positioning: make it instantly obvious why your product matters and to whom."},
      fa:{t:"به‌وضوح عالی", orig:"Obviously Awesome", a:"آوریل دانفورد", why:"جایگاه‌یابی: فوری روشن کن که محصولت چرا و برای چه‌کسی مهم است."}},
    {live:true, href:"09 - Sales & Marketing/founding-sales.html", en:{t:"Founding Sales", a:"Pete Kazanjy", why:"The early founder's field guide to building a sales motion from nothing."},
-     fa:{t:"فروش در روزهای اول", orig:"Founding Sales", a:"پیت کازانجی", why:"راهنمای عملیِ بنیان‌گذارِ اولیه برای ساختنِ فروش از هیچ."}}
+     fa:{t:"فروش در روزهای اول", orig:"Founding Sales", a:"پیت کازانجی", why:"راهنمای عملیِ بنیان‌گذارِ اولیه برای ساختنِ فروش از هیچ."}},
+   {live:true, href:"09 - Sales & Marketing/monetizing-innovation.html", en:{t:"Monetizing Innovation", a:"Madhavan Ramanujam and Georg Tacke", why:"Ramanujam and Tacke put willingness to pay at the start of product development and connect what customers value to segmentation, packaging, revenue models and launch decisions."},
+     fa:{t:"درآمدزایی از نوآوری", orig:"Monetizing Innovation", a:"ماداوان رامانوجام و گئورگ تاکه", why:"رامانوجام و تاکه بررسی تمایل به پرداخت را به آغاز توسعهٔ محصول می‌آورند و آنچه مشتری برایش ارزش قائل است به بخش‌بندی، بسته‌های محصول، مدل درآمدی و تصمیم‌های عرضه پیوند می‌زنند."}}
  ]},
  {n:10, en:{name:"Design", blurb:"Good design is invisible: simple, clear, and effortless to use."},
         fa:{name:"طراحی", blurb:"طراحیِ خوب نامرئی است: ساده، روشن، و بی‌دردسر."}, books:[
@@ -551,7 +575,9 @@ var GROUPS = [
    {live:true, href:"10 - Design/the-design-of-everyday-things.html", en:{t:"The Design of Everyday Things", a:"Don Norman", why:"Why good design disappears — affordances, signifiers, and feedback."},
      fa:{t:"طراحیِ چیزهای روزمره", orig:"The Design of Everyday Things", a:"دان نورمن", why:"چرا طراحیِ خوب دیده نمی‌شود — کارکردنما، نشانه‌ها، و بازخورد."}},
    {live:true, href:"10 - Design/refactoring-ui.html", en:{t:"Refactoring UI", a:"Wathan & Schoger", why:"Practical, copy-able tactics to make interfaces actually look designed."},
-     fa:{t:"بازآراییِ رابط کاربری", orig:"Refactoring UI", a:"واتان و شوگر", why:"ترفندهای عملی و قابل‌کپی تا رابط‌ها واقعاً طراحی‌شده به‌نظر برسند."}}
+     fa:{t:"بازآراییِ رابط کاربری", orig:"Refactoring UI", a:"واتان و شوگر", why:"ترفندهای عملی و قابل‌کپی تا رابط‌ها واقعاً طراحی‌شده به‌نظر برسند."}},
+   {live:true, href:"10 - Design/sprint.html", en:{t:"Sprint", a:"Jake Knapp, John Zeratsky & Braden Kowitz", why:"Use a five-day design sprint to turn an important uncertainty into a realistic prototype and learn from customer reactions."},
+     fa:{t:"اسپرینت", orig:"Sprint", a:"جیک نپ، جان زراتسکی و بریدن کوویتز", why:"با یک اسپرینت طراحی پنج‌روزه، ابهامی مهم را به نمونه‌ای واقع‌نما تبدیل کن و از واکنش مشتریان یاد بگیر."}}
  ]},
  {n:11, en:{name:"Taste & Craft", blurb:"Beat the resistance and do the creative work only you can do."},
         fa:{name:"ذوق و پیشه‌وری", blurb:"بر مقاومت غلبه کن و کارِ خلاقانه‌ای را انجام بده که فقط از تو برمی‌آید."}, books:[
@@ -578,7 +604,9 @@ var GROUPS = [
    {live:true, href:"13 - Starting a Company/crossing-the-chasm.html", en:{t:"Crossing the Chasm", a:"Geoffrey Moore", why:"How to carry a product from early adopters to the mainstream market."},
      fa:{t:"عبور از شکاف", orig:"Crossing the Chasm", a:"جفری مور", why:"چطور یک محصول را از پذیرندگانِ اولیه به بازارِ اصلی برسانی."}},
    {live:true, href:"13 - Starting a Company/fall-in-love-with-the-problem.html", en:{t:"Fall in Love with the Problem", a:"Uri Levine", why:"A serial founder's rule: obsess over the problem, not your solution."},
-     fa:{t:"عاشقِ مسئله شو، نه راه‌حل", orig:"Fall in Love with the Problem", a:"اوری لواین", why:"قانونِ یک بنیان‌گذارِ کارکشته: شیفتهٔ مسئله باش، نه راه‌حلت."}}
+     fa:{t:"عاشقِ مسئله شو، نه راه‌حل", orig:"Fall in Love with the Problem", a:"اوری لواین", why:"قانونِ یک بنیان‌گذارِ کارکشته: شیفتهٔ مسئله باش، نه راه‌حلت."}},
+   {live:true, href:"13 - Starting a Company/zero-to-one.html", en:{t:"Zero to One", a:"Peter Thiel with Blake Masters", why:"Thiel and Masters argue that startups create durable value by discovering overlooked opportunities, winning a focused market and building capabilities that help the business keep its lead."},
+     fa:{t:"صفر تا یک", orig:"Zero to One", a:"پیتر تیل با همکاری بلیک مسترز", why:"تیل و مسترز معتقدند استارتاپ‌ها با کشف فرصت‌های نادیده، تسلط بر بازاری متمرکز و ساختن توانمندی‌هایی برای حفظ پیشتازی، ارزش پایدار می‌سازند."}}
  ]},
  {n:14, en:{name:"Career", blurb:"Work smarter, build real power, and focus on what makes you effective."},
         fa:{name:"مسیرِ شغلی", blurb:"هوشمندانه‌تر کار کن، قدرتِ واقعی بساز، و روی چیزی تمرکز کن که اثربخشت می‌کند."}, books:[
@@ -587,7 +615,9 @@ var GROUPS = [
    {live:true, href:"14 - Career/7-rules-of-power.html", en:{t:"7 Rules of Power", a:"Jeffrey Pfeffer", why:"How power actually works in organizations — and how to build it."},
      fa:{t:"۷ قانونِ قدرت", orig:"7 Rules of Power", a:"جفری فِفِر", why:"قدرت واقعاً چطور در سازمان‌ها کار می‌کند — و چطور آن را بسازی."}},
    {live:true, href:"14 - Career/the-effective-executive.html", en:{t:"The Effective Executive", a:"Peter Drucker", why:"The handful of habits that make any knowledge worker effective."},
-     fa:{t:"مدیرِ اثربخش", orig:"The Effective Executive", a:"پیتر دراکر", why:"همان چند عادتی که هر کارگرِ دانشی را اثربخش می‌کند."}}
+     fa:{t:"مدیرِ اثربخش", orig:"The Effective Executive", a:"پیتر دراکر", why:"همان چند عادتی که هر کارگرِ دانشی را اثربخش می‌کند."}},
+   {live:true, href:"14 - Career/range.html", en:{t:"Range", a:"David Epstein", why:"Epstein shows how varied experience, transferable thinking, and time to explore can help people navigate work where the rules and feedback are unpredictable."},
+     fa:{t:"گستره", orig:"Range", a:"دیوید اپستین", why:"اپستین توضیح می‌دهد چطور تجربه‌های متنوع، انتقال آموخته‌ها و فرصت آزمودن مسیرها در کارهایی کمک می‌کنند که قواعد و بازخوردهایشان پیش‌بینی‌پذیر نیست."}}
  ]},
  {n:15, en:{name:"Happiness", blurb:"Choose what to care about — and see clearly what really makes a good life."},
         fa:{name:"شادکامی", blurb:"انتخاب کن به چه اهمیت بدهی — و روشن ببین چه چیزی واقعاً زندگیِ خوب می‌سازد."}, books:[
@@ -596,7 +626,9 @@ var GROUPS = [
    {live:true, href:"15 - Happiness/a-guide-to-the-good-life.html", en:{t:"A Guide to the Good Life", a:"William Irvine", why:"Stoicism as a practical, modern philosophy for a calmer, happier life."},
      fa:{t:"راهنمای زندگیِ خوب", orig:"A Guide to the Good Life", a:"ویلیام اروین", why:"رواقی‌گری به‌مثابهٔ فلسفه‌ای عملی و امروزی برای زندگیِ آرام‌تر و شادتر."}},
    {live:true, href:"15 - Happiness/stumbling-on-happiness.html", en:{t:"Stumbling on Happiness", a:"Daniel Gilbert", why:"Why our brains are surprisingly bad at predicting what will make us happy."},
-     fa:{t:"تصادفی به شادی رسیدن", orig:"Stumbling on Happiness", a:"دنیل گیلبرت", why:"چرا مغزِ ما به‌طرزِ عجیبی در پیش‌بینیِ چیزی که شادمان‌مان می‌کند ضعیف است."}}
+     fa:{t:"تصادفی به شادی رسیدن", orig:"Stumbling on Happiness", a:"دنیل گیلبرت", why:"چرا مغزِ ما به‌طرزِ عجیبی در پیش‌بینیِ چیزی که شادمان‌مان می‌کند ضعیف است."}},
+   {live:true, href:"15 - Happiness/mans-search-for-meaning.html", en:{t:"Man’s Search for Meaning", a:"Viktor E. Frankl", why:"Viktor Frankl recounts his imprisonment in Nazi concentration camps and introduces logotherapy, his approach to the human search for meaning. His account moves between memories of individual lives under persecution and reflections on work, love, and responsibility."},
+     fa:{t:"انسان در جست‌وجوی معنا", orig:"Man’s Search for Meaning", a:"ویکتور ای. فرانکل", why:"ویکتور فرانکل از زندانی‌شدنش در اردوگاه‌های نازی‌ها می‌گوید و معنادرمانی، رویکردش به جست‌وجوی معنا، را معرفی می‌کند. کتاب میان خاطرهٔ زندگی افراد زیر آزار نازی‌ها و تأمل دربارهٔ کار، عشق و مسئولیت رفت‌وآمد می‌کند."}}
  ]},
  {n:16, en:{name:"Self Mastery", blurb:"Purpose, influence, resilience and presence — the inner work behind the outer one."},
         fa:{name:"تسلط بر خود", blurb:"هدف، نفوذ، تاب‌آوری و حضور — کارِ درونی‌ای که پشتِ کارِ بیرونی است."}, books:[
@@ -609,7 +641,11 @@ var GROUPS = [
    {live:true, href:"16 - Self Mastery/the-way-forward.html", en:{t:"The Way Forward", a:"O'Neill & Meyer", why:"You don't rise to the occasion — you fall to your training. Discipline over motivation."},
      fa:{t:"راهِ پیش رو", orig:"The Way Forward", a:"اونیل و مه‌یر", why:"در لحظه بالا نمی‌روی — به سطحِ تمرینت سقوط می‌کنی. انضباط بر انگیزه."}},
    {live:true, href:"16 - Self Mastery/the-power-of-now.html", en:{t:"The Power of Now", a:"Eckhart Tolle", why:"Most suffering is added by the mind. Watch the thinking and it loses its fuel."},
-     fa:{t:"نیروی حال", orig:"The Power of Now", a:"اکهارت تله", why:"بیشترِ رنج را ذهن اضافه می‌کند. فکرکردن را تماشا کن تا سوختش تمام شود."}}
+     fa:{t:"نیروی حال", orig:"The Power of Now", a:"اکهارت تله", why:"بیشترِ رنج را ذهن اضافه می‌کند. فکرکردن را تماشا کن تا سوختش تمام شود."}},
+   {live:true, href:"16 - Self Mastery/atomic-habits.html", en:{t:"Atomic Habits", a:"James Clear", why:"Build habits through small repetitions and design the cues, friction, and rewards that determine whether you repeat them."},
+     fa:{t:"عادت‌های اتمی", orig:"Atomic Habits", a:"جیمز کلیر", why:"با تکرارهای کوچک عادت بساز و نشانه‌ها، موانع و پاداش‌هایی را طراحی کن که بر تکرار رفتار اثر می‌گذارند."}},
+   {live:true, href:"16 - Self Mastery/mindset.html", en:{t:"Mindset", a:"Carol S. Dweck", why:"Dweck examines beliefs about whether ability is fixed or can develop. She explores how those beliefs shape responses to challenge, feedback, and mistakes."},
+     fa:{t:"طرز فکر", orig:"Mindset", a:"کارول اس. دوک", why:"دوک دو برداشت از توانایی را بررسی می‌کند. در یکی توانایی ثابت فرض می‌شود و در دیگری امکان رشد دارد. کتاب نشان می‌دهد این باورها چه اثری بر مواجهه با دشواری، بازخورد و اشتباه می‌گذارند."}}
  ]},
  {n:17, en:{name:"Working with AI", blurb:"Judgment, not magic: what AI actually changes about your product, your team, and your own work."},
         fa:{name:"کار با هوش مصنوعی", blurb:"قضاوت، نه جادو: هوش مصنوعی واقعاً چه چیزی را در محصول، تیم و کارِ خودت عوض می‌کند."}, books:[
@@ -633,7 +669,20 @@ var GROUPS = [
    {live:true, href:"18 - Delivery & Projects/project-management-unofficial.html", en:{t:"Project Management for the Unofficial Project Manager", a:"Kogon, Blakemore & Wood", why:"Run a project when you carry the responsibility but not the authority: people first, then process."},
      fa:{t:"مدیریتِ پروژه برای مدیرِ پروژهٔ غیررسمی", orig:"Project Management for the Unofficial Project Manager", a:"کوگون، بلیک‌مور و وود", why:"وقتی مسئولیت داری اما اختیار نه: اول آدم‌ها، بعد فرایند."}},
    {live:true, href:"18 - Delivery & Projects/project-management-beginners-guide.html", en:{t:"Project Management Absolute Beginner's Guide", a:"Greg Horine", why:"The plain-English on-ramp: define, plan, control and close a project without the jargon."},
-     fa:{t:"راهنمای کاملاً مبتدیِ مدیریتِ پروژه", orig:"Project Management Absolute Beginner's Guide", a:"گرگ هورین", why:"ورودیِ ساده و بی‌اصطلاح: پروژه را تعریف کن، برنامه بریز، کنترل کن، و ببند."}}
+     fa:{t:"راهنمای کاملاً مبتدیِ مدیریتِ پروژه", orig:"Project Management Absolute Beginner's Guide", a:"گرگ هورین", why:"ورودیِ ساده و بی‌اصطلاح: پروژه را تعریف کن، برنامه بریز، کنترل کن، و ببند."}},
+   {live:true, href:"18 - Delivery & Projects/shape-up.html", en:{t:"Shape Up", a:"Ryan Singer", why:"Shape a bounded problem, commit to a fixed appetite, and give the team room to finish by adjusting scope."},
+     fa:{t:"شکل دادن به کار", orig:"Shape Up", a:"رایان سینگر", why:"مسئله‌ای با مرز روشن شکل بده، برایش سقف زمانی بگذار و به تیم اختیار بده با تنظیم دامنه کار را به پایان برساند."}}
+ ]},
+ {n:19, en:{name:"Stories & Society", blurb:"Fiction and biography about ambition, identity, belonging, and the exercise of power."},
+        fa:{name:"داستان و جامعه", blurb:"رمان و زندگی‌نامه دربارهٔ بلندپروازی، هویت، تعلق و شیوه‌های اعمال قدرت."}, books:[
+   {live:true, href:"19 - Stories & Society/anna-karenina.html", en:{t:"Anna Karenina", a:"Leo Tolstoy", why:"In imperial Russia, Anna’s relationship with Vronsky puts love, family, and public standing in conflict. Alongside her story, Levin looks for a way to live with purpose through work, marriage, and faith."},
+     fa:{t:"آنا کارنینا", orig:"Anna Karenina", a:"لئو تولستوی", why:"در روسیهٔ تزاری، رابطهٔ آنا و ورونسکی عشق، خانواده و آبروی اجتماعی را در برابر هم قرار می‌دهد. در کنار سرگذشت آنا، لوین در کار، زندگی مشترک و ایمان به دنبال معنایی برای زندگی می‌گردد."}},
+   {live:true, href:"19 - Stories & Society/the-three-body-problem.html", en:{t:"The Three-Body Problem", a:"Cixin Liu", why:"A nanomaterials researcher investigates a crisis in science and encounters a game about a world with three suns. His investigation leads back to a secret project from China’s Cultural Revolution and to a decision about contact beyond Earth."},
+     fa:{t:"مسئلهٔ سه جسم", orig:"The Three-Body Problem", a:"لیو تسی‌شین", why:"پژوهشگری در حوزهٔ نانومواد دنبال علت بحرانی در علم می‌گردد و با بازی‌ای دربارهٔ جهانی با سه خورشید روبه‌رو می‌شود. جست‌وجویش به پروژه‌ای محرمانه در دوران انقلاب فرهنگی چین و تصمیمی دربارهٔ تماس با بیرون از زمین می‌رسد."}},
+   {live:true, href:"19 - Stories & Society/the-power-broker.html", en:{t:"The Power Broker", a:"Robert A. Caro", why:"Robert Caro follows Robert Moses from civil-service reformer to a builder who shaped New York through public authorities, financing, and political alliances. The biography traces how he gathered power and who lived with the consequences of his projects."},
+     fa:{t:"دلال قدرت", orig:"The Power Broker", a:"رابرت اِی. کارو", why:"رابرت کارو مسیر رابرت موزس را از اصلاح نظام اداری تا ساخت‌وسازهایی دنبال می‌کند که با کمک نهادهای عمومی، منابع مالی و ائتلاف‌های سیاسی چهرهٔ نیویورک را عوض کردند. زندگی‌نامه نشان می‌دهد موزس چگونه قدرت گرفت و چه کسانی با پیامدهای طرح‌هایش زندگی کردند."}},
+   {live:true, href:"19 - Stories & Society/pachinko.html", en:{t:"Pachinko", a:"Min Jin Lee", why:"Starting in Japanese-occupied Korea, Min Jin Lee follows four generations of Sunja’s family through migration, war, work, and discrimination. The novel asks what belonging can mean when a family’s home and its place in society keep shifting."},
+     fa:{t:"پاچینکو", orig:"Pachinko", a:"مین جین لی", why:"مین جین لی از کرهٔ تحت اشغال ژاپن آغاز می‌کند و چهار نسل از خانوادهٔ سانجا را در مهاجرت، جنگ، کار و تبعیض دنبال می‌کند. رمان می‌پرسد تعلق چه معنایی دارد وقتی خانه و جایگاه اجتماعی خانواده مدام تغییر می‌کند."}}
  ]}
 ];
 

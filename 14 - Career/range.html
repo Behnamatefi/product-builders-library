@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Range — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "range",
+    "folder": "14 - Career",
+    "groupNum": 14,
+    "group": {
+      "en": "Career",
+      "fa": "مسیرِ شغلی"
+    },
+    "author": {
+      "en": "David Epstein",
+      "fa": "دیوید اپستین"
+    },
+    "eyebrow_author": {
+      "en": "David Epstein",
+      "fa": "دیوید اپستین"
+    },
+    "book": {
+      "en": "Range",
+      "fa": "گستره"
+    },
+    "hero_title": {
+      "en": "Range",
+      "fa": "گستره"
+    },
+    "dek": {
+      "en": "Epstein shows how varied experience, transferable thinking, and time to explore can help people navigate work where the rules and feedback are unpredictable.",
+      "fa": "اپستین توضیح می‌دهد چطور تجربه‌های متنوع، انتقال آموخته‌ها و فرصت آزمودن مسیرها در کارهایی کمک می‌کنند که قواعد و بازخوردهایشان پیش‌بینی‌پذیر نیست."
+    },
+    "published": {
+      "en": "2019",
+      "fa": "۲۰۱۹"
+    },
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "Epstein shows how varied experience, transferable thinking, and time to explore can help people navigate work where the rules and feedback are unpredictable.",
+      "fa": "اپستین توضیح می‌دهد چطور تجربه‌های متنوع، انتقال آموخته‌ها و فرصت آزمودن مسیرها در کارهایی کمک می‌کنند که قواعد و بازخوردهایشان پیش‌بینی‌پذیر نیست."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Try enough of a field to see its real tasks and demands.",
+      "fa": "به‌اندازه‌ای وارد یک حوزه شوید که کارهای واقعی و دشواری‌هایش را ببینید."
+    }
+  },
+  "tldr": [
+    {
+      "en": "Epstein shows how varied experience, transferable thinking, and time to explore can help people navigate work where the rules and feedback are unpredictable.",
+      "fa": "اپستین توضیح می‌دهد چطور تجربه‌های متنوع، انتقال آموخته‌ها و فرصت آزمودن مسیرها در کارهایی کمک می‌کنند که قواعد و بازخوردهایشان پیش‌بینی‌پذیر نیست."
+    },
+    {
+      "en": "Tiger Woods began training in golf very early. Roger Federer played multiple sports before focusing on tennis. Epstein uses the two careers to show how different routes can produce expertise.",
+      "fa": "تایگر وودز از کودکی تمرین گلف را جدی گرفت. راجر فدرر پیش از تمرکز بر تنیس چند ورزش را تجربه کرد. اپستین با این دو نمونه نشان می‌دهد تخصص می‌تواند از مسیرهای متفاوتی شکل بگیرد."
+    },
+    {
+      "en": "Generating a solution before seeing the answer can make practice feel worse and improve later recall. Immediate fluency and durable learning can diverge.",
+      "fa": "تلاش برای یافتن راه‌حل پیش از دیدن جواب ممکن است تمرین را سخت‌تر کند و یادآوری بعدی را بهبود دهد. روانی تمرین و ماندگاری یادگیری همیشه هم‌سو نیستند."
+    },
+    {
+      "en": "Epstein draws on work about possible selves to describe identity as something people learn by trying roles. Small commitments can reveal what a career description leaves out.",
+      "fa": "اپستین با تکیه بر پژوهش درباره «خودهای ممکن» توضیح می‌دهد که بخشی از هویت حرفه‌ای با آزمودن نقش‌ها شکل می‌گیرد. تجربه‌ای کوتاه می‌تواند چیزی را روشن کند که در شرح شغل پیدا نمی‌شود."
+    },
+    {
+      "en": "A specialist from another field may recognize a familiar mechanism in a problem insiders have framed narrowly. The contribution comes from bringing a different body of experience to the same question.",
+      "fa": "متخصصی از حوزه‌ای دیگر ممکن است سازوکاری آشنا را در مسئله‌ای تشخیص دهد که اعضای تیم از زاویه محدودی به آن نگاه کرده‌اند. تجربه متفاوت او راه تازه‌ای برای دیدن همان مسئله باز می‌کند."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "When breadth pays off",
+        "fa": "گستره کجا به کار می‌آید"
+      },
+      "gist": {
+        "en": "Tiger Woods began training in golf very early. Roger Federer played multiple sports before focusing on tennis. Epstein uses the two careers to show how different routes can produce expertise.",
+        "fa": "تایگر وودز از کودکی تمرین گلف را جدی گرفت. راجر فدرر پیش از تمرکز بر تنیس چند ورزش را تجربه کرد. اپستین با این دو نمونه نشان می‌دهد تخصص می‌تواند از مسیرهای متفاوتی شکل بگیرد."
+      },
+      "more": {
+        "en": "In a kind environment, patterns repeat and feedback is clear and timely. Repeated practice under those conditions can make intuition reliable.",
+        "fa": "در محیط قاعده‌مند، الگوها تکرار می‌شوند و بازخورد روشن و به‌موقع است. تمرین مکرر در چنین محیطی می‌تواند شهود را قابل‌اتکا کند."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Transfer what you learn",
+        "fa": "انتقال آموخته‌ها"
+      },
+      "gist": {
+        "en": "Mixing problem types can feel slower because the learner has to identify the right method. That selection practice helps when the next problem arrives without a label.",
+        "fa": "ترکیب چند نوع مسئله ممکن است تمرین را کندتر کند، چون یادگیرنده خودش باید روش مناسب را تشخیص دهد. این مهارت وقتی به کار می‌آید که نوع مسئله از قبل معلوم نباشد."
+      },
+      "more": {
+        "en": "Generating a solution before seeing the answer can make practice feel worse and improve later recall. Immediate fluency and durable learning can diverge.",
+        "fa": "تلاش برای یافتن راه‌حل پیش از دیدن جواب ممکن است تمرین را سخت‌تر کند و یادآوری بعدی را بهبود دهد. روانی تمرین و ماندگاری یادگیری همیشه هم‌سو نیستند."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Test your fit",
+        "fa": "سنجش تناسب مسیر"
+      },
+      "gist": {
+        "en": "Sampling exposes learners to different roles and ways to practice. Those encounters provide evidence about interests and abilities before a longer commitment.",
+        "fa": "تجربه چند نقش و شیوه تمرین کمک می‌کند علاقه و توانایی خود را پیش از تعهد بلندمدت بهتر بشناسید."
+      },
+      "more": {
+        "en": "Match quality describes how well a role fits a person's interests and abilities. Epstein highlights career switching as one way people discover a stronger match.",
+        "fa": "تناسب فرد و نقش یعنی کار تا چه حد با علاقه‌ها و توانایی‌های فرد جور درمی‌آید. اپستین تغییر مسیر شغلی را یکی از راه‌های یافتن کار مناسب‌تر می‌داند."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "Work across specialties",
+        "fa": "کار میان تخصص‌ها"
+      },
+      "gist": {
+        "en": "A specialist from another field may recognize a familiar mechanism in a problem insiders have framed narrowly. The contribution comes from bringing a different body of experience to the same question.",
+        "fa": "متخصصی از حوزه‌ای دیگر ممکن است سازوکاری آشنا را در مسئله‌ای تشخیص دهد که اعضای تیم از زاویه محدودی به آن نگاه کرده‌اند. تجربه متفاوت او راه تازه‌ای برای دیدن همان مسئله باز می‌کند."
+      },
+      "more": {
+        "en": "A familiar tool can become a default lens even when a new problem has a different structure. Breadth gives people additional ways to frame what they are seeing.",
+        "fa": "ابزار آشنا گاهی به قالب همیشگی تحلیل تبدیل می‌شود، حتی وقتی مسئله تازه ساختار دیگری دارد. تجربه متنوع راه‌های بیشتری برای صورت‌بندی مسئله فراهم می‌کند."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "The Tiger and Roger paths",
+        "fa": "مسیر تایگر و راجر"
+      },
+      "glabel": {
+        "en": "The Tiger and Roger…",
+        "fa": "مسیر تایگر و راجر"
+      },
+      "principle": {
+        "en": "Tiger Woods began training in golf very early. Roger Federer played multiple sports before focusing on tennis. Epstein uses the two careers to show how different routes can produce expertise.",
+        "fa": "تایگر وودز از کودکی تمرین گلف را جدی گرفت. راجر فدرر پیش از تمرکز بر تنیس چند ورزش را تجربه کرد. اپستین با این دو نمونه نشان می‌دهد تخصص می‌تواند از مسیرهای متفاوتی شکل بگیرد."
+      },
+      "tip": {
+        "en": "Sketch two paths to a product role. Compare what you might learn from focused practice and a rotation through support.",
+        "fa": "دو مسیر برای رسیدن به یک نقش محصول ترسیم کنید. ببینید تمرین متمرکز و یک دوره کار در پشتیبانی هرکدام چه چیزی به شما یاد می‌دهد."
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "Kind learning environments",
+        "fa": "محیط‌های یادگیری قاعده‌مند"
+      },
+      "glabel": {
+        "en": "Kind learning…",
+        "fa": "محیط‌های یادگیری…"
+      },
+      "principle": {
+        "en": "In a kind environment, patterns repeat and feedback is clear and timely. Repeated practice under those conditions can make intuition reliable.",
+        "fa": "در محیط قاعده‌مند، الگوها تکرار می‌شوند و بازخورد روشن و به‌موقع است. تمرین مکرر در چنین محیطی می‌تواند شهود را قابل‌اتکا کند."
+      },
+      "tip": {
+        "en": "Spend an afternoon practicing spreadsheet shortcuts with immediate checks after each task.",
+        "fa": "یک بعدازظهر میان‌برهای صفحه‌گسترده را تمرین کنید و نتیجه هر تمرین را همان لحظه بررسی کنید."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Wicked learning environments",
+        "fa": "محیط‌های یادگیری پیچیده"
+      },
+      "glabel": {
+        "en": "Wicked learning…",
+        "fa": "محیط‌های یادگیری پیچیده"
+      },
+      "principle": {
+        "en": "In wicked environments, rules can shift and feedback may come late or mislead. Experience can reinforce a bad rule if its apparent successes have other causes.",
+        "fa": "در محیط پیچیده، قواعد ممکن است تغییر کنند و بازخورد ممکن است دیر برسد یا گمراه‌کننده باشد. تجربه گاهی قاعده‌ای اشتباه را تقویت می‌کند، چون موفقیت ظاهری علت دیگری داشته است."
+      },
+      "tip": {
+        "en": "Before copying last year's launch plan, compare what changed in distribution and customer behavior.",
+        "fa": "پیش از تکرار برنامه عرضه پارسال، تغییر کانال‌های توزیع و رفتار مشتریان را بررسی کنید."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Interleaving",
+        "fa": "تمرین ترکیبی"
+      },
+      "glabel": {
+        "en": "Interleaving",
+        "fa": "تمرین ترکیبی"
+      },
+      "principle": {
+        "en": "Mixing problem types can feel slower because the learner has to identify the right method. That selection practice helps when the next problem arrives without a label.",
+        "fa": "ترکیب چند نوع مسئله ممکن است تمرین را کندتر کند، چون یادگیرنده خودش باید روش مناسب را تشخیص دهد. این مهارت وقتی به کار می‌آید که نوع مسئله از قبل معلوم نباشد."
+      },
+      "tip": {
+        "en": "Mix retention, funnel, and cohort exercises without headings. Choose the method before opening the spreadsheet.",
+        "fa": "تمرین‌های ماندگاری، قیف و تحلیل گروهی را بدون عنوان درهم بچینید. پیش از بازکردن فایل، روش هر مسئله را انتخاب کنید."
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Desirable difficulty",
+        "fa": "دشواری مفید"
+      },
+      "glabel": {
+        "en": "Desirable difficulty",
+        "fa": "دشواری مفید"
+      },
+      "principle": {
+        "en": "Generating a solution before seeing the answer can make practice feel worse and improve later recall. Immediate fluency and durable learning can diverge.",
+        "fa": "تلاش برای یافتن راه‌حل پیش از دیدن جواب ممکن است تمرین را سخت‌تر کند و یادآوری بعدی را بهبود دهد. روانی تمرین و ماندگاری یادگیری همیشه هم‌سو نیستند."
+      },
+      "tip": {
+        "en": "Sketch a survey question from memory, check it against the guide, then try a fresh scenario tomorrow.",
+        "fa": "یک سؤال نظرسنجی را از حافظه بنویسید و با راهنما بسنجید. فردا همان تمرین را در موقعیتی تازه انجام دهید."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Deep analogy",
+        "fa": "قیاس بر پایه ساختار"
+      },
+      "glabel": {
+        "en": "Deep analogy",
+        "fa": "قیاس بر پایه ساختار"
+      },
+      "principle": {
+        "en": "A useful analogy transfers relationships from one case to another. Comparing several source cases makes it easier to see the shared structure beneath their surface details.",
+        "fa": "در یک قیاس مفید، رابطه‌ها از یک موقعیت به موقعیت دیگر منتقل می‌شوند. مقایسه چند نمونه کمک می‌کند ساختار مشترک را پشت جزئیات ظاهری ببینید."
+      },
+      "tip": {
+        "en": "Compare support triage with hospital intake and airport queues. Extract the logic for handling urgent arrivals.",
+        "fa": "اولویت‌بندی درخواست‌های پشتیبانی را با پذیرش بیمارستان و صف فرودگاه مقایسه کنید. ببینید در هر مورد چطور درخواست فوری را تشخیص می‌دهند."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Sampling periods",
+        "fa": "دوره تجربه‌کردن"
+      },
+      "glabel": {
+        "en": "Sampling periods",
+        "fa": "دوره تجربه‌کردن"
+      },
+      "principle": {
+        "en": "Sampling exposes learners to different roles and ways to practice. Those encounters provide evidence about interests and abilities before a longer commitment.",
+        "fa": "تجربه چند نقش و شیوه تمرین کمک می‌کند علاقه و توانایی خود را پیش از تعهد بلندمدت بهتر بشناسید."
+      },
+      "tip": {
+        "en": "Shadow a researcher and a growth analyst for half a day each. Record which tasks you wanted to keep doing.",
+        "fa": "نیم‌روز کنار پژوهشگر و نیم‌روز کنار تحلیلگر رشد کار کنید. یادداشت کنید به ادامه کدام کارها علاقه داشتید."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Match quality",
+        "fa": "تناسب فرد و نقش"
+      },
+      "glabel": {
+        "en": "Match quality",
+        "fa": "تناسب فرد و نقش"
+      },
+      "principle": {
+        "en": "Match quality describes how well a role fits a person's interests and abilities. Epstein highlights career switching as one way people discover a stronger match.",
+        "fa": "تناسب فرد و نقش یعنی کار تا چه حد با علاقه‌ها و توانایی‌های فرد جور درمی‌آید. اپستین تغییر مسیر شغلی را یکی از راه‌های یافتن کار مناسب‌تر می‌داند."
+      },
+      "tip": {
+        "en": "Try a two-week customer discovery assignment and compare your energy and output with those from delivery coordination.",
+        "fa": "دو هفته روی شناخت مشتری کار کنید و انرژی و نتیجه کارتان را با دوره هماهنگی تحویل مقایسه کنید."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Possible selves",
+        "fa": "تصویرهای ممکن از آینده"
+      },
+      "glabel": {
+        "en": "Possible selves",
+        "fa": "تصویرهای ممکن از آینده"
+      },
+      "principle": {
+        "en": "Epstein draws on work about possible selves to describe identity as something people learn by trying roles. Small commitments can reveal what a career description leaves out.",
+        "fa": "اپستین با تکیه بر پژوهش درباره «خودهای ممکن» توضیح می‌دهد که بخشی از هویت حرفه‌ای با آزمودن نقش‌ها شکل می‌گیرد. تجربه‌ای کوتاه می‌تواند چیزی را روشن کند که در شرح شغل پیدا نمی‌شود."
+      },
+      "tip": {
+        "en": "Offer to plan one retrospective before deciding whether to pursue a coaching role.",
+        "fa": "پیش از تصمیم برای ورود به نقش مربی تیم، برگزاری یک جلسه مرور کار را بر عهده بگیرید."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Outsider insight",
+        "fa": "نگاه بیرونی"
+      },
+      "glabel": {
+        "en": "Outsider insight",
+        "fa": "نگاه بیرونی"
+      },
+      "principle": {
+        "en": "A specialist from another field may recognize a familiar mechanism in a problem insiders have framed narrowly. The contribution comes from bringing a different body of experience to the same question.",
+        "fa": "متخصصی از حوزه‌ای دیگر ممکن است سازوکاری آشنا را در مسئله‌ای تشخیص دهد که اعضای تیم از زاویه محدودی به آن نگاه کرده‌اند. تجربه متفاوت او راه تازه‌ای برای دیدن همان مسئله باز می‌کند."
+      },
+      "tip": {
+        "en": "Invite someone who runs warehouse operations to review how a digital approval queue handles surges.",
+        "fa": "از مسئول عملیات انبار بخواهید شیوه مدیریت هجوم درخواست‌ها در صف تأیید آنلاین را بررسی کند."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "Repeated frames",
+        "fa": "قالب‌های فکری تکراری"
+      },
+      "glabel": {
+        "en": "Repeated frames",
+        "fa": "قالب‌های فکری تکراری"
+      },
+      "principle": {
+        "en": "A familiar tool can become a default lens even when a new problem has a different structure. Breadth gives people additional ways to frame what they are seeing.",
+        "fa": "ابزار آشنا گاهی به قالب همیشگی تحلیل تبدیل می‌شود، حتی وقتی مسئله تازه ساختار دیگری دارد. تجربه متنوع راه‌های بیشتری برای صورت‌بندی مسئله فراهم می‌کند."
+      },
+      "tip": {
+        "en": "Analyze a signup drop as a comprehension problem and as a trust problem. List evidence that would distinguish the two.",
+        "fa": "افت ثبت‌نام را یک‌بار به‌عنوان مشکل فهم مراحل و یک‌بار به‌عنوان مشکل اعتماد بررسی کنید. دنبال شواهدی بگردید که این دو را از هم جدا کند."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Breadth with depth",
+        "fa": "گستره در کنار عمق"
+      },
+      "glabel": {
+        "en": "Breadth with depth",
+        "fa": "گستره در کنار عمق"
+      },
+      "principle": {
+        "en": "Epstein's examples include integrators who connect separate specialties. A team can draw on broad translators while keeping deep expertise available for technically demanding work.",
+        "fa": "در نمونه‌های اپستین، بعضی افراد میان تخصص‌های جداگانه ارتباط می‌سازند. تیم می‌تواند از این توان بهره بگیرد و برای کارهای دشوار فنی به متخصصان عمیق تکیه کند."
+      },
+      "tip": {
+        "en": "Pair a designer who has worked across onboarding and support with a security specialist to review recovery flows.",
+        "fa": "برای بررسی فرایند بازیابی حساب، طراح آشنا با شروع کار و پشتیبانی را کنار متخصص امنیت قرار دهید."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Main idea",
+      "fa": "ایدهٔ اصلی"
+    },
+    "principle": {
+      "en": "Epstein shows how varied experience, transferable thinking, and time to explore can help people navigate work where the rules and feedback are unpredictable.",
+      "fa": "اپستین توضیح می‌دهد چطور تجربه‌های متنوع، انتقال آموخته‌ها و فرصت آزمودن مسیرها در کارهایی کمک می‌کنند که قواعد و بازخوردهایشان پیش‌بینی‌پذیر نیست."
+    },
+    "example": {
+      "en": "Run one interview and synthesize the notes before signing up for a long research course.",
+      "fa": "پیش از ثبت‌نام در دوره‌ای طولانی، یک مصاحبه انجام دهید و یافته‌هایش را جمع‌بندی کنید."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Explore before committing",
+        "fa": "اول تجربه کنید"
+      },
+      "body": {
+        "en": "Try enough of a field to see its real tasks and demands.",
+        "fa": "به‌اندازه‌ای وارد یک حوزه شوید که کارهای واقعی و دشواری‌هایش را ببینید."
+      },
+      "example": {
+        "en": "Run one interview and synthesize the notes before signing up for a long research course.",
+        "fa": "پیش از ثبت‌نام در دوره‌ای طولانی، یک مصاحبه انجام دهید و یافته‌هایش را جمع‌بندی کنید."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Read the feedback",
+        "fa": "بازخورد را بسنجید"
+      },
+      "body": {
+        "en": "Decide how repeatable the rules are and how quickly success becomes visible.",
+        "fa": "ببینید قواعد چند بار به همان شکل تکرار می‌شوند و نتیجه کار چقدر زود معلوم می‌شود."
+      },
+      "example": {
+        "en": "A checkout form gives quick error signals. The effect of a rebrand takes longer to read.",
+        "fa": "خطای فرم پرداخت فوری دیده می‌شود. ارزیابی اثر تغییر برند زمان بیشتری می‌برد."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Make practice transferable",
+        "fa": "تمرین را قابل‌انتقال کنید"
+      },
+      "body": {
+        "en": "Mix scenarios and practice choosing the method under new conditions.",
+        "fa": "موقعیت‌ها را ترکیب کنید و در شرایط تازه، خودتان روش مناسب را انتخاب کنید."
+      },
+      "example": {
+        "en": "Take three unlabeled analytics examples and explain why each calls for a different calculation.",
+        "fa": "سه نمونه تحلیل بدون عنوان بردارید و توضیح دهید چرا هرکدام به محاسبه متفاوتی نیاز دارد."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Borrow a mechanism",
+        "fa": "سازوکار را از جایی دیگر بگیرید"
+      },
+      "body": {
+        "en": "Compare cases from different domains and test whether a shared relationship applies.",
+        "fa": "نمونه‌هایی از چند حوزه را مقایسه کنید و ببینید رابطه مشترک در مسئله شما هم برقرار است یا نه."
+      },
+      "example": {
+        "en": "Try a triage rule from logistics on a week of support tickets before changing the queue.",
+        "fa": "پیش از تغییر صف، یکی از قواعد اولویت‌بندی لجستیک را روی درخواست‌های پشتیبانی یک هفته امتحان کنید."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Design for range",
+        "fa": "جایی برای گستره باز کنید"
+      },
+      "body": {
+        "en": "Combine short rotations, access to specialists, and a review of where cross-domain experience improved a decision.",
+        "fa": "جابه‌جایی کوتاه میان نقش‌ها را با دسترسی به متخصصان همراه کنید و ببینید کدام تصمیم از تجربه میان‌حوزه‌ای بهتر شد."
+      },
+      "example": {
+        "en": "Rotate one teammate through support, keep an analyst available, and trace which onboarding changes came from the rotation.",
+        "fa": "یکی از اعضای تیم را مدتی به پشتیبانی بفرستید، تحلیلگر را در دسترس نگه دارید و منشأ تغییرات فرایند شروع کار را بررسی کنید."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://davidepstein.com/range/",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Wicked learning environments",
+        "fa": "محیط‌های یادگیری پیچیده"
+      },
+      "d": {
+        "en": "Before copying last year's launch plan, compare what changed in distribution and customer behavior.",
+        "fa": "پیش از تکرار برنامه عرضه پارسال، تغییر کانال‌های توزیع و رفتار مشتریان را بررسی کنید."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Deep analogy",
+        "fa": "قیاس بر پایه ساختار"
+      },
+      "d": {
+        "en": "Compare support triage with hospital intake and airport queues. Extract the logic for handling urgent arrivals.",
+        "fa": "اولویت‌بندی درخواست‌های پشتیبانی را با پذیرش بیمارستان و صف فرودگاه مقایسه کنید. ببینید در هر مورد چطور درخواست فوری را تشخیص می‌دهند."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Possible selves",
+        "fa": "تصویرهای ممکن از آینده"
+      },
+      "d": {
+        "en": "Offer to plan one retrospective before deciding whether to pursue a coaching role.",
+        "fa": "پیش از تصمیم برای ورود به نقش مربی تیم، برگزاری یک جلسه مرور کار را بر عهده بگیرید."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Breadth with depth",
+        "fa": "گستره در کنار عمق"
+      },
+      "d": {
+        "en": "Pair a designer who has worked across onboarding and support with a security specialist to review recovery flows.",
+        "fa": "برای بررسی فرایند بازیابی حساب، طراح آشنا با شروع کار و پشتیبانی را کنار متخصص امنیت قرار دهید."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial guide to selected ideas. The applications and examples illustrate ways to use them.",
+    "fa": "این راهنما به ایده‌هایی منتخب از کتاب می‌پردازد. کاربردها و مثال‌ها راه‌هایی برای استفاده از آن‌ها نشان می‌دهند."
+  },
+  "flow": {
+    "en": [
+      "When breadth pays off",
+      "Transfer what you learn",
+      "Test your fit",
+      "Work across specialties"
+    ],
+    "fa": [
+      "گستره کجا به کار می‌آید",
+      "انتقال آموخته‌ها",
+      "سنجش تناسب مسیر",
+      "کار میان تخصص‌ها"
+    ]
+  }
+});
+</script>
+</body>
+</html>

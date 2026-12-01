@@ -145,6 +145,14 @@ window.ATLAS = {
         "fa": "تحویل و پروژه"
       },
       "varc": "--c-violet"
+    },
+    {
+      "num": 19,
+      "name": {
+        "en": "Stories & Society",
+        "fa": "داستان و جامعه"
+      },
+      "varc": "--c-amber"
     }
   ],
   "books": [
@@ -281,6 +289,39 @@ window.ATLAS = {
       }
     },
     {
+      "slug": "how-to-measure-anything",
+      "folder": "02 - Executing",
+      "groupNum": 2,
+      "book": {
+        "en": "How to Measure Anything",
+        "fa": "چگونه هر چیزی را اندازه‌گیری کنیم"
+      },
+      "group": {
+        "en": "Executing",
+        "fa": "اجرا"
+      },
+      "author": {
+        "en": "Douglas W. Hubbard",
+        "fa": "داگلاس دبلیو. هابرد"
+      },
+      "published": {
+        "en": "2007",
+        "fa": "۲۰۰۷"
+      },
+      "core": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "coreLine": {
+        "en": "Hubbard treats measurement as reducing uncertainty through observation. His approach starts with a decision, then weighs the value of more information against the cost of obtaining it.",
+        "fa": "هابرد اندازه‌گیری را کاهش عدم‌قطعیت از راه مشاهده می‌داند. روش او از یک تصمیم شروع می‌شود و ارزش اطلاعات بیشتر را در برابر هزینه به‌دست‌آوردن آن می‌سنجد."
+      },
+      "summary": {
+        "en": "Hubbard treats measurement as reducing uncertainty through observation. His approach starts with a decision, then weighs the value of more information against the cost of obtaining it.",
+        "fa": "هابرد اندازه‌گیری را کاهش عدم‌قطعیت از راه مشاهده می‌داند. روش او از یک تصمیم شروع می‌شود و ارزش اطلاعات بیشتر را در برابر هزینه به‌دست‌آوردن آن می‌سنجد."
+      }
+    },
+    {
       "slug": "scaling-people",
       "folder": "02 - Executing",
       "groupNum": 2,
@@ -380,6 +421,39 @@ window.ATLAS = {
       }
     },
     {
+      "slug": "7-powers",
+      "folder": "03 - Strategy",
+      "groupNum": 3,
+      "book": {
+        "en": "7 Powers",
+        "fa": "هفت قدرت"
+      },
+      "group": {
+        "en": "Strategy",
+        "fa": "استراتژی"
+      },
+      "author": {
+        "en": "Hamilton Helmer",
+        "fa": "همیلتون هلمر"
+      },
+      "published": {
+        "en": "2016",
+        "fa": "۲۰۱۶"
+      },
+      "core": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "coreLine": {
+        "en": "Helmer defines seven ways a business can sustain superior returns in a meaningful market and shows how the opportunity to build each power changes as the business matures.",
+        "fa": "هلمر هفت راه برای حفظ بازده بالاتر در یک بازار مهم معرفی می‌کند و نشان می‌دهد فرصت ساختن هر قدرت با بلوغ کسب‌وکار چطور تغییر می‌کند."
+      },
+      "summary": {
+        "en": "Helmer defines seven ways a business can sustain superior returns in a meaningful market and shows how the opportunity to build each power changes as the business matures.",
+        "fa": "هلمر هفت راه برای حفظ بازده بالاتر در یک بازار مهم معرفی می‌کند و نشان می‌دهد فرصت ساختن هر قدرت با بلوغ کسب‌وکار چطور تغییر می‌کند."
+      }
+    },
+    {
       "slug": "good-strategy-bad-strategy",
       "folder": "03 - Strategy",
       "groupNum": 3,
@@ -443,6 +517,72 @@ window.ATLAS = {
       "summary": {
         "en": "Winning is a choice made five times over: aspiration, where to play, how to win, capabilities, systems — all fitting together.",
         "fa": "بردن انتخابی است که پنج بار انجام می‌شود: آرمان، کجا بازی کنی، چطور ببری، قابلیت‌ها و سیستم‌ها — همه به‌هم‌پیوسته."
+      }
+    },
+    {
+      "slug": "the-innovators-dilemma",
+      "folder": "03 - Strategy",
+      "groupNum": 3,
+      "book": {
+        "en": "The Innovator’s Dilemma",
+        "fa": "معضل نوآور"
+      },
+      "group": {
+        "en": "Strategy",
+        "fa": "استراتژی"
+      },
+      "author": {
+        "en": "Clayton M. Christensen",
+        "fa": "کلیتون ام. کریستنسن"
+      },
+      "published": {
+        "en": "1997",
+        "fa": "۱۹۹۷"
+      },
+      "core": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "coreLine": {
+        "en": "Christensen uses cases including disk drives and excavators to show why well-managed incumbents overlook emerging markets, and how to give a disruptive business room to discover its customers.",
+        "fa": "کریستنسن با نمونه‌هایی از صنعت دیسک سخت و ماشین‌آلات حفاری توضیح می‌دهد چرا شرکت‌های جاافتاده و خوش‌مدیریت بازارهای نوپا را نادیده می‌گیرند و چگونه می‌توان به یک کسب‌وکار برهم‌زننده فرصت داد تا مشتریانش را پیدا کند."
+      },
+      "summary": {
+        "en": "Christensen uses cases including disk drives and excavators to show why well-managed incumbents overlook emerging markets, and how to give a disruptive business room to discover its customers.",
+        "fa": "کریستنسن با نمونه‌هایی از صنعت دیسک سخت و ماشین‌آلات حفاری توضیح می‌دهد چرا شرکت‌های جاافتاده و خوش‌مدیریت بازارهای نوپا را نادیده می‌گیرند و چگونه می‌توان به یک کسب‌وکار برهم‌زننده فرصت داد تا مشتریانش را پیدا کند."
+      }
+    },
+    {
+      "slug": "thinking-in-systems",
+      "folder": "03 - Strategy",
+      "groupNum": 3,
+      "book": {
+        "en": "Thinking in Systems",
+        "fa": "تفکر سیستمی"
+      },
+      "group": {
+        "en": "Strategy",
+        "fa": "استراتژی"
+      },
+      "author": {
+        "en": "Donella H. Meadows",
+        "fa": "دونلا اچ. مدوز"
+      },
+      "published": {
+        "en": "2008",
+        "fa": "۲۰۰۸"
+      },
+      "core": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "coreLine": {
+        "en": "Meadows shows how stocks, flows, feedback, and delays produce recurring behavior, and how changes to information, rules, or goals can change what a system does.",
+        "fa": "مدوز نشان می‌دهد چطور انباشت‌ها، جریان‌ها، بازخوردها و تأخیرها رفتارهای تکرارشونده می‌سازند و تغییر اطلاعات، قواعد یا اهداف چگونه می‌تواند رفتار سیستم را عوض کند."
+      },
+      "summary": {
+        "en": "Meadows shows how stocks, flows, feedback, and delays produce recurring behavior, and how changes to information, rules, or goals can change what a system does.",
+        "fa": "مدوز نشان می‌دهد چطور انباشت‌ها، جریان‌ها، بازخوردها و تأخیرها رفتارهای تکرارشونده می‌سازند و تغییر اطلاعات، قواعد یا اهداف چگونه می‌تواند رفتار سیستم را عوض کند."
       }
     },
     {
@@ -575,6 +715,39 @@ window.ATLAS = {
       "summary": {
         "en": "A maker's diary of years of doubt — read it mid-project, when you need proof that finishing is a skill.",
         "fa": "دفترچهٔ خاطراتِ یک سازنده از سال‌ها تردید — وسطِ پروژه بخوانش، وقتی به مدرکی نیاز داری که تمام‌کردن هم یک مهارت است."
+      }
+    },
+    {
+      "slug": "high-growth-handbook",
+      "folder": "05 - Managing",
+      "groupNum": 5,
+      "book": {
+        "en": "High Growth Handbook",
+        "fa": "راهنمای رشد سریع"
+      },
+      "group": {
+        "en": "Managing",
+        "fa": "مدیریت"
+      },
+      "author": {
+        "en": "Elad Gil",
+        "fa": "الاد گیل"
+      },
+      "published": {
+        "en": "2018",
+        "fa": "۲۰۱۸"
+      },
+      "core": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "coreLine": {
+        "en": "Elad Gil’s playbook follows the shift from a founder-led startup to a large organization, covering executive hiring, boards, operating structure, product management, fundraising and acquisitions.",
+        "fa": "راهنمای الاد گیل گذار از استارتاپی با محوریت بنیان‌گذار به سازمانی بزرگ را دنبال می‌کند و به استخدام مدیران، هیئت‌مدیره، ساختار عملیاتی، مدیریت محصول، جذب سرمایه و خرید شرکت‌ها می‌پردازد."
+      },
+      "summary": {
+        "en": "Elad Gil’s playbook follows the shift from a founder-led startup to a large organization, covering executive hiring, boards, operating structure, product management, fundraising and acquisitions.",
+        "fa": "راهنمای الاد گیل گذار از استارتاپی با محوریت بنیان‌گذار به سازمانی بزرگ را دنبال می‌کند و به استخدام مدیران، هیئت‌مدیره، ساختار عملیاتی، مدیریت محصول، جذب سرمایه و خرید شرکت‌ها می‌پردازد."
       }
     },
     {
@@ -743,6 +916,105 @@ window.ATLAS = {
       }
     },
     {
+      "slug": "good-to-great",
+      "folder": "06 - Leadership",
+      "groupNum": 6,
+      "book": {
+        "en": "Good to Great",
+        "fa": "از خوب به عالی"
+      },
+      "group": {
+        "en": "Leadership",
+        "fa": "رهبری"
+      },
+      "author": {
+        "en": "Jim Collins",
+        "fa": "جیم کالینز"
+      },
+      "published": {
+        "en": "2001",
+        "fa": "۲۰۰۱"
+      },
+      "core": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "coreLine": {
+        "en": "Collins compares companies that made a sustained leap in performance with comparison firms and distills patterns of leadership, focus and disciplined execution.",
+        "fa": "کالینز شرکت‌هایی را که جهشی پایدار در عملکرد داشتند با شرکت‌های مشابه مقایسه می‌کند و الگوهای رهبری، تمرکز و اجرای منضبط را از دل آن بیرون می‌کشد."
+      },
+      "summary": {
+        "en": "Collins compares companies that made a sustained leap in performance with comparison firms and distills patterns of leadership, focus and disciplined execution.",
+        "fa": "کالینز شرکت‌هایی را که جهشی پایدار در عملکرد داشتند با شرکت‌های مشابه مقایسه می‌کند و الگوهای رهبری، تمرکز و اجرای منضبط را از دل آن بیرون می‌کشد."
+      }
+    },
+    {
+      "slug": "switch",
+      "folder": "06 - Leadership",
+      "groupNum": 6,
+      "book": {
+        "en": "Switch",
+        "fa": "کلید تغییر"
+      },
+      "group": {
+        "en": "Leadership",
+        "fa": "رهبری"
+      },
+      "author": {
+        "en": "Chip Heath and Dan Heath",
+        "fa": "چیپ هیث و دن هیث"
+      },
+      "published": {
+        "en": "2010",
+        "fa": "۲۰۱۰"
+      },
+      "core": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "coreLine": {
+        "en": "The Heath brothers explain how to make a difficult change easier by giving people clear direction, building motivation, and shaping the setting where the behavior happens.",
+        "fa": "برادران هیث توضیح می‌دهند چطور می‌شود با روشن‌کردن مسیر، تقویت انگیزه و تغییر شرایط انجام کار، یک تغییر دشوار را ساده‌تر کرد."
+      },
+      "summary": {
+        "en": "The Heath brothers explain how to make a difficult change easier by giving people clear direction, building motivation, and shaping the setting where the behavior happens.",
+        "fa": "برادران هیث توضیح می‌دهند چطور می‌شود با روشن‌کردن مسیر، تقویت انگیزه و تغییر شرایط انجام کار، یک تغییر دشوار را ساده‌تر کرد."
+      }
+    },
+    {
+      "slug": "the-hard-thing-about-hard-things",
+      "folder": "06 - Leadership",
+      "groupNum": 6,
+      "book": {
+        "en": "The Hard Thing About Hard Things",
+        "fa": "سختیِ کارهای سخت"
+      },
+      "group": {
+        "en": "Leadership",
+        "fa": "رهبری"
+      },
+      "author": {
+        "en": "Ben Horowitz",
+        "fa": "بن هوروویتز"
+      },
+      "published": {
+        "en": "2014",
+        "fa": "۲۰۱۴"
+      },
+      "core": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "coreLine": {
+        "en": "When a company is in trouble, leaders have to face the facts, make painful choices, and keep people equipped to do good work.",
+        "fa": "وقتی شرکت به مشکل می‌خورد، رهبر باید واقعیت را بپذیرد، تصمیم‌های دردناک بگیرد و به تیم امکان دهد کارش را خوب انجام دهد."
+      },
+      "summary": {
+        "en": "When a company is in trouble, leaders have to face the facts, make painful choices, and keep people equipped to do good work.",
+        "fa": "وقتی شرکت به مشکل می‌خورد، رهبر باید واقعیت را بپذیرد، تصمیم‌های دردناک بگیرد و به تیم امکان دهد کارش را خوب انجام دهد."
+      }
+    },
+    {
       "slug": "the-score-takes-care-of-itself",
       "folder": "06 - Leadership",
       "groupNum": 6,
@@ -773,6 +1045,39 @@ window.ATLAS = {
       "summary": {
         "en": "Obsess over a demanding standard for every detail — in victory and defeat — and the scoreboard quietly takes care of itself.",
         "fa": "روی یک استانداردِ سخت‌گیرانه برای هر جزئیات وسواس داشته باش — در برد و باخت — تا تابلوی امتیاز بی‌سروصدا خودش جور شود."
+      }
+    },
+    {
+      "slug": "competing-against-luck",
+      "folder": "07 - Product Success Rate",
+      "groupNum": 7,
+      "book": {
+        "en": "Competing Against Luck",
+        "fa": "رقابت با شانس"
+      },
+      "group": {
+        "en": "Product Success Rate",
+        "fa": "نرخِ موفقیتِ محصول"
+      },
+      "author": {
+        "en": "Clayton M. Christensen, Taddy Hall, Karen Dillon & David S. Duncan",
+        "fa": "کلیتون ام. کریستنسن، تدی هال، کارن دیلون و دیوید اس. دانکن"
+      },
+      "published": {
+        "en": "2016",
+        "fa": "۲۰۱۶"
+      },
+      "core": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "coreLine": {
+        "en": "Understand the progress customers seek in a specific situation, then design the whole experience around that job.",
+        "fa": "پیشرفتی را که مشتری در موقعیتی مشخص می‌خواهد بفهم، سپس کل تجربه را حول همان کار طراحی کن."
+      },
+      "summary": {
+        "en": "Understand the progress customers seek in a specific situation, then design the whole experience around that job.",
+        "fa": "پیشرفتی را که مشتری در موقعیتی مشخص می‌خواهد بفهم، سپس کل تجربه را حول همان کار طراحی کن."
       }
     },
     {
@@ -839,6 +1144,39 @@ window.ATLAS = {
       "summary": {
         "en": "Shipping features isn't success — value is: measure outcomes for customers and business, or drown in a factory of output.",
         "fa": "عرضهٔ ویژگی موفقیت نیست — ارزش است: نتیجه را برای مشتری و کسب‌وکار بسنج، وگرنه در کارخانهٔ خروجی غرق می‌شوی."
+      }
+    },
+    {
+      "slug": "hooked",
+      "folder": "07 - Product Success Rate",
+      "groupNum": 7,
+      "book": {
+        "en": "Hooked",
+        "fa": "قلاب"
+      },
+      "group": {
+        "en": "Product Success Rate",
+        "fa": "نرخِ موفقیتِ محصول"
+      },
+      "author": {
+        "en": "Nir Eyal with Ryan Hoover",
+        "fa": "نیر ایال با همکاری رایان هوور"
+      },
+      "published": {
+        "en": "2014",
+        "fa": "۲۰۱۴"
+      },
+      "core": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "coreLine": {
+        "en": "The Hook Model describes how a trigger, action, variable reward, and investment can make a useful behavior repeat.",
+        "fa": "مدل قلاب توضیح می‌دهد که محرک، اقدام، پاداش متغیر و سرمایه‌گذاری کاربر چگونه می‌توانند یک رفتار مفید را تکرارپذیر کنند."
+      },
+      "summary": {
+        "en": "The Hook Model describes how a trigger, action, variable reward, and investment can make a useful behavior repeat.",
+        "fa": "مدل قلاب توضیح می‌دهد که محرک، اقدام، پاداش متغیر و سرمایه‌گذاری کاربر چگونه می‌توانند یک رفتار مفید را تکرارپذیر کنند."
       }
     },
     {
@@ -941,6 +1279,39 @@ window.ATLAS = {
       }
     },
     {
+      "slug": "thinking-fast-and-slow",
+      "folder": "08 - Product Org",
+      "groupNum": 8,
+      "book": {
+        "en": "Thinking, Fast and Slow",
+        "fa": "تفکر، سریع و کند"
+      },
+      "group": {
+        "en": "Product Org",
+        "fa": "سازمانِ محصول"
+      },
+      "author": {
+        "en": "Daniel Kahneman",
+        "fa": "دنیل کانمن"
+      },
+      "published": {
+        "en": "2011",
+        "fa": "۲۰۱۱"
+      },
+      "core": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "coreLine": {
+        "en": "Kahneman describes how intuitive judgment and deliberate reasoning interact, where systematic errors arise, and how to structure decisions to catch them.",
+        "fa": "کانمن توضیح می‌دهد قضاوت شهودی و استدلال سنجیده چطور بر هم اثر می‌گذارند، خطاهای نظام‌مند کجا شکل می‌گیرند و چگونه می‌توان فرایند تصمیم‌گیری را طوری چید که این خطاها آشکار شوند."
+      },
+      "summary": {
+        "en": "Kahneman describes how intuitive judgment and deliberate reasoning interact, where systematic errors arise, and how to structure decisions to catch them.",
+        "fa": "کانمن توضیح می‌دهد قضاوت شهودی و استدلال سنجیده چطور بر هم اثر می‌گذارند، خطاهای نظام‌مند کجا شکل می‌گیرند و چگونه می‌توان فرایند تصمیم‌گیری را طوری چید که این خطاها آشکار شوند."
+      }
+    },
+    {
       "slug": "thinking-in-bets",
       "folder": "08 - Product Org",
       "groupNum": 8,
@@ -1004,6 +1375,39 @@ window.ATLAS = {
       "summary": {
         "en": "Founder with no sales experience? Learn to sell your own product yourself — the skill you must master before hiring salespeople.",
         "fa": "بنیان‌گذاری بدونِ تجربهٔ فروش؟ یاد بگیر محصولت را خودت بفروشی — مهارتی که پیش از استخدامِ هر فروشنده‌ای باید داشته باشی."
+      }
+    },
+    {
+      "slug": "monetizing-innovation",
+      "folder": "09 - Sales & Marketing",
+      "groupNum": 9,
+      "book": {
+        "en": "Monetizing Innovation",
+        "fa": "درآمدزایی از نوآوری"
+      },
+      "group": {
+        "en": "Sales & Marketing",
+        "fa": "فروش و بازاریابی"
+      },
+      "author": {
+        "en": "Madhavan Ramanujam and Georg Tacke",
+        "fa": "ماداوان رامانوجام و گئورگ تاکه"
+      },
+      "published": {
+        "en": "2016",
+        "fa": "۲۰۱۶"
+      },
+      "core": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "coreLine": {
+        "en": "Ramanujam and Tacke put willingness to pay at the start of product development and connect what customers value to segmentation, packaging, revenue models and launch decisions.",
+        "fa": "رامانوجام و تاکه بررسی تمایل به پرداخت را به آغاز توسعهٔ محصول می‌آورند و آنچه مشتری برایش ارزش قائل است به بخش‌بندی، بسته‌های محصول، مدل درآمدی و تصمیم‌های عرضه پیوند می‌زنند."
+      },
+      "summary": {
+        "en": "Ramanujam and Tacke put willingness to pay at the start of product development and connect what customers value to segmentation, packaging, revenue models and launch decisions.",
+        "fa": "رامانوجام و تاکه بررسی تمایل به پرداخت را به آغاز توسعهٔ محصول می‌آورند و آنچه مشتری برایش ارزش قائل است به بخش‌بندی، بسته‌های محصول، مدل درآمدی و تصمیم‌های عرضه پیوند می‌زنند."
       }
     },
     {
@@ -1136,6 +1540,39 @@ window.ATLAS = {
       "summary": {
         "en": "Design without talent: hierarchy, generous space, and small fixed systems of type and color make any interface look deliberately designed.",
         "fa": "طراحی بدونِ استعداد: سلسله‌مراتب، فضای دست‌ودل‌باز و نظام‌های کوچکِ ثابتِ نوشته و رنگ، هر رابطی را عمداً طراحی‌شده نشان می‌دهند."
+      }
+    },
+    {
+      "slug": "sprint",
+      "folder": "10 - Design",
+      "groupNum": 10,
+      "book": {
+        "en": "Sprint",
+        "fa": "اسپرینت"
+      },
+      "group": {
+        "en": "Design",
+        "fa": "طراحی"
+      },
+      "author": {
+        "en": "Jake Knapp, John Zeratsky & Braden Kowitz",
+        "fa": "جیک نپ، جان زراتسکی و بریدن کوویتز"
+      },
+      "published": {
+        "en": "2016",
+        "fa": "۲۰۱۶"
+      },
+      "core": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "coreLine": {
+        "en": "Use a five-day design sprint to turn an important uncertainty into a realistic prototype and learn from customer reactions.",
+        "fa": "با یک اسپرینت طراحی پنج‌روزه، ابهامی مهم را به نمونه‌ای واقع‌نما تبدیل کن و از واکنش مشتریان یاد بگیر."
+      },
+      "summary": {
+        "en": "Use a five-day design sprint to turn an important uncertainty into a realistic prototype and learn from customer reactions.",
+        "fa": "با یک اسپرینت طراحی پنج‌روزه، ابهامی مهم را به نمونه‌ای واقع‌نما تبدیل کن و از واکنش مشتریان یاد بگیر."
       }
     },
     {
@@ -1469,6 +1906,39 @@ window.ATLAS = {
       }
     },
     {
+      "slug": "zero-to-one",
+      "folder": "13 - Starting a Company",
+      "groupNum": 13,
+      "book": {
+        "en": "Zero to One",
+        "fa": "صفر تا یک"
+      },
+      "group": {
+        "en": "Starting a Company",
+        "fa": "راه‌اندازیِ شرکت"
+      },
+      "author": {
+        "en": "Peter Thiel with Blake Masters",
+        "fa": "پیتر تیل با همکاری بلیک مسترز"
+      },
+      "published": {
+        "en": "2014",
+        "fa": "۲۰۱۴"
+      },
+      "core": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "coreLine": {
+        "en": "Thiel and Masters argue that startups create durable value by discovering overlooked opportunities, winning a focused market and building capabilities that help the business keep its lead.",
+        "fa": "تیل و مسترز معتقدند استارتاپ‌ها با کشف فرصت‌های نادیده، تسلط بر بازاری متمرکز و ساختن توانمندی‌هایی برای حفظ پیشتازی، ارزش پایدار می‌سازند."
+      },
+      "summary": {
+        "en": "Thiel and Masters argue that startups create durable value by discovering overlooked opportunities, winning a focused market and building capabilities that help the business keep its lead.",
+        "fa": "تیل و مسترز معتقدند استارتاپ‌ها با کشف فرصت‌های نادیده، تسلط بر بازاری متمرکز و ساختن توانمندی‌هایی برای حفظ پیشتازی، ارزش پایدار می‌سازند."
+      }
+    },
+    {
       "slug": "7-rules-of-power",
       "folder": "14 - Career",
       "groupNum": 14,
@@ -1532,6 +2002,39 @@ window.ATLAS = {
       "summary": {
         "en": "Top performers don't add hours, they subtract tasks — do less, then obsess, and maximize value instead of effort.",
         "fa": "بهترین‌ها ساعت اضافه نمی‌کنند، کار کم می‌کنند — کمتر انجام بده، بعد وسواس بورز، و ارزش را بیشینه کن، نه تلاش را."
+      }
+    },
+    {
+      "slug": "range",
+      "folder": "14 - Career",
+      "groupNum": 14,
+      "book": {
+        "en": "Range",
+        "fa": "گستره"
+      },
+      "group": {
+        "en": "Career",
+        "fa": "مسیرِ شغلی"
+      },
+      "author": {
+        "en": "David Epstein",
+        "fa": "دیوید اپستین"
+      },
+      "published": {
+        "en": "2019",
+        "fa": "۲۰۱۹"
+      },
+      "core": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "coreLine": {
+        "en": "Epstein shows how varied experience, transferable thinking, and time to explore can help people navigate work where the rules and feedback are unpredictable.",
+        "fa": "اپستین توضیح می‌دهد چطور تجربه‌های متنوع، انتقال آموخته‌ها و فرصت آزمودن مسیرها در کارهایی کمک می‌کنند که قواعد و بازخوردهایشان پیش‌بینی‌پذیر نیست."
+      },
+      "summary": {
+        "en": "Epstein shows how varied experience, transferable thinking, and time to explore can help people navigate work where the rules and feedback are unpredictable.",
+        "fa": "اپستین توضیح می‌دهد چطور تجربه‌های متنوع، انتقال آموخته‌ها و فرصت آزمودن مسیرها در کارهایی کمک می‌کنند که قواعد و بازخوردهایشان پیش‌بینی‌پذیر نیست."
       }
     },
     {
@@ -1601,6 +2104,39 @@ window.ATLAS = {
       }
     },
     {
+      "slug": "mans-search-for-meaning",
+      "folder": "15 - Happiness",
+      "groupNum": 15,
+      "book": {
+        "en": "Man’s Search for Meaning",
+        "fa": "انسان در جست‌وجوی معنا"
+      },
+      "group": {
+        "en": "Happiness",
+        "fa": "شادکامی"
+      },
+      "author": {
+        "en": "Viktor E. Frankl",
+        "fa": "ویکتور ای. فرانکل"
+      },
+      "published": {
+        "en": "1946",
+        "fa": "۱۹۴۶"
+      },
+      "core": {
+        "en": "Reading lenses",
+        "fa": "زاویه‌های خواندن"
+      },
+      "coreLine": {
+        "en": "Viktor Frankl recounts his imprisonment in Nazi concentration camps and introduces logotherapy, his approach to the human search for meaning. His account moves between memories of individual lives under persecution and reflections on work, love, and responsibility.",
+        "fa": "ویکتور فرانکل از زندانی‌شدنش در اردوگاه‌های نازی‌ها می‌گوید و معنادرمانی، رویکردش به جست‌وجوی معنا، را معرفی می‌کند. کتاب میان خاطرهٔ زندگی افراد زیر آزار نازی‌ها و تأمل دربارهٔ کار، عشق و مسئولیت رفت‌وآمد می‌کند."
+      },
+      "summary": {
+        "en": "Viktor Frankl recounts his imprisonment in Nazi concentration camps and introduces logotherapy, his approach to the human search for meaning. His account moves between memories of individual lives under persecution and reflections on work, love, and responsibility.",
+        "fa": "ویکتور فرانکل از زندانی‌شدنش در اردوگاه‌های نازی‌ها می‌گوید و معنادرمانی، رویکردش به جست‌وجوی معنا، را معرفی می‌کند. کتاب میان خاطرهٔ زندگی افراد زیر آزار نازی‌ها و تأمل دربارهٔ کار، عشق و مسئولیت رفت‌وآمد می‌کند."
+      }
+    },
+    {
       "slug": "stumbling-on-happiness",
       "folder": "15 - Happiness",
       "groupNum": 15,
@@ -1664,6 +2200,72 @@ window.ATLAS = {
       "summary": {
         "en": "Caring is a scarce resource — spend it on few, better things chosen by good values, and accept struggle as the price.",
         "fa": "اهمیت‌دادن منبعی کمیاب است — خرجِ چیزهای کم و بهتر کن که با ارزش‌های خوب انتخاب شده‌اند، و سختی را بهایش بدان."
+      }
+    },
+    {
+      "slug": "atomic-habits",
+      "folder": "16 - Self Mastery",
+      "groupNum": 16,
+      "book": {
+        "en": "Atomic Habits",
+        "fa": "عادت‌های اتمی"
+      },
+      "group": {
+        "en": "Self Mastery",
+        "fa": "تسلط بر خود"
+      },
+      "author": {
+        "en": "James Clear",
+        "fa": "جیمز کلیر"
+      },
+      "published": {
+        "en": "2018",
+        "fa": "۲۰۱۸"
+      },
+      "core": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "coreLine": {
+        "en": "Build habits through small repetitions and design the cues, friction, and rewards that determine whether you repeat them.",
+        "fa": "با تکرارهای کوچک عادت بساز و نشانه‌ها، موانع و پاداش‌هایی را طراحی کن که بر تکرار رفتار اثر می‌گذارند."
+      },
+      "summary": {
+        "en": "Build habits through small repetitions and design the cues, friction, and rewards that determine whether you repeat them.",
+        "fa": "با تکرارهای کوچک عادت بساز و نشانه‌ها، موانع و پاداش‌هایی را طراحی کن که بر تکرار رفتار اثر می‌گذارند."
+      }
+    },
+    {
+      "slug": "mindset",
+      "folder": "16 - Self Mastery",
+      "groupNum": 16,
+      "book": {
+        "en": "Mindset",
+        "fa": "طرز فکر"
+      },
+      "group": {
+        "en": "Self Mastery",
+        "fa": "تسلط بر خود"
+      },
+      "author": {
+        "en": "Carol S. Dweck",
+        "fa": "کارول اس. دوک"
+      },
+      "published": {
+        "en": "2006",
+        "fa": "۲۰۰۶"
+      },
+      "core": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "coreLine": {
+        "en": "Dweck examines beliefs about whether ability is fixed or can develop. She explores how those beliefs shape responses to challenge, feedback, and mistakes.",
+        "fa": "دوک دو برداشت از توانایی را بررسی می‌کند. در یکی توانایی ثابت فرض می‌شود و در دیگری امکان رشد دارد. کتاب نشان می‌دهد این باورها چه اثری بر مواجهه با دشواری، بازخورد و اشتباه می‌گذارند."
+      },
+      "summary": {
+        "en": "Dweck examines beliefs about whether ability is fixed or can develop. She explores how those beliefs shape responses to challenge, feedback, and mistakes.",
+        "fa": "دوک دو برداشت از توانایی را بررسی می‌کند. در یکی توانایی ثابت فرض می‌شود و در دیگری امکان رشد دارد. کتاب نشان می‌دهد این باورها چه اثری بر مواجهه با دشواری، بازخورد و اشتباه می‌گذارند."
       }
     },
     {
@@ -2063,6 +2665,39 @@ window.ATLAS = {
       }
     },
     {
+      "slug": "shape-up",
+      "folder": "18 - Delivery & Projects",
+      "groupNum": 18,
+      "book": {
+        "en": "Shape Up",
+        "fa": "شکل دادن به کار"
+      },
+      "group": {
+        "en": "Delivery & Projects",
+        "fa": "تحویل و پروژه"
+      },
+      "author": {
+        "en": "Ryan Singer",
+        "fa": "رایان سینگر"
+      },
+      "published": {
+        "en": "2019",
+        "fa": "۲۰۱۹"
+      },
+      "core": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "coreLine": {
+        "en": "Shape a bounded problem, commit to a fixed appetite, and give the team room to finish by adjusting scope.",
+        "fa": "مسئله‌ای با مرز روشن شکل بده، برایش سقف زمانی بگذار و به تیم اختیار بده با تنظیم دامنه کار را به پایان برساند."
+      },
+      "summary": {
+        "en": "Shape a bounded problem, commit to a fixed appetite, and give the team room to finish by adjusting scope.",
+        "fa": "مسئله‌ای با مرز روشن شکل بده، برایش سقف زمانی بگذار و به تیم اختیار بده با تنظیم دامنه کار را به پایان برساند."
+      }
+    },
+    {
       "slug": "the-mythical-man-month",
       "folder": "18 - Delivery & Projects",
       "groupNum": 18,
@@ -2126,6 +2761,138 @@ window.ATLAS = {
       "summary": {
         "en": "IT work obeys the laws of the factory floor: see every kind of work, protect the one constraint, limit work in process.",
         "fa": "کارِ آی‌تی از قانون‌های کفِ کارخانه پیروی می‌کند: همهٔ انواعِ کار را ببین، از تنها گلوگاه محافظت کن، و کارِ در جریان را محدود نگه دار."
+      }
+    },
+    {
+      "slug": "anna-karenina",
+      "folder": "19 - Stories & Society",
+      "groupNum": 19,
+      "book": {
+        "en": "Anna Karenina",
+        "fa": "آنا کارنینا"
+      },
+      "group": {
+        "en": "Stories & Society",
+        "fa": "داستان و جامعه"
+      },
+      "author": {
+        "en": "Leo Tolstoy",
+        "fa": "لئو تولستوی"
+      },
+      "published": {
+        "en": "1878",
+        "fa": "۱۸۷۸"
+      },
+      "core": {
+        "en": "Reading lenses",
+        "fa": "زاویه‌های خواندن"
+      },
+      "coreLine": {
+        "en": "In imperial Russia, Anna’s relationship with Vronsky puts love, family, and public standing in conflict. Alongside her story, Levin looks for a way to live with purpose through work, marriage, and faith.",
+        "fa": "در روسیهٔ تزاری، رابطهٔ آنا و ورونسکی عشق، خانواده و آبروی اجتماعی را در برابر هم قرار می‌دهد. در کنار سرگذشت آنا، لوین در کار، زندگی مشترک و ایمان به دنبال معنایی برای زندگی می‌گردد."
+      },
+      "summary": {
+        "en": "In imperial Russia, Anna’s relationship with Vronsky puts love, family, and public standing in conflict. Alongside her story, Levin looks for a way to live with purpose through work, marriage, and faith.",
+        "fa": "در روسیهٔ تزاری، رابطهٔ آنا و ورونسکی عشق، خانواده و آبروی اجتماعی را در برابر هم قرار می‌دهد. در کنار سرگذشت آنا، لوین در کار، زندگی مشترک و ایمان به دنبال معنایی برای زندگی می‌گردد."
+      }
+    },
+    {
+      "slug": "pachinko",
+      "folder": "19 - Stories & Society",
+      "groupNum": 19,
+      "book": {
+        "en": "Pachinko",
+        "fa": "پاچینکو"
+      },
+      "group": {
+        "en": "Stories & Society",
+        "fa": "داستان و جامعه"
+      },
+      "author": {
+        "en": "Min Jin Lee",
+        "fa": "مین جین لی"
+      },
+      "published": {
+        "en": "2017",
+        "fa": "۲۰۱۷"
+      },
+      "core": {
+        "en": "Reading lenses",
+        "fa": "زاویه‌های خواندن"
+      },
+      "coreLine": {
+        "en": "Starting in Japanese-occupied Korea, Min Jin Lee follows four generations of Sunja’s family through migration, war, work, and discrimination. The novel asks what belonging can mean when a family’s home and its place in society keep shifting.",
+        "fa": "مین جین لی از کرهٔ تحت اشغال ژاپن آغاز می‌کند و چهار نسل از خانوادهٔ سانجا را در مهاجرت، جنگ، کار و تبعیض دنبال می‌کند. رمان می‌پرسد تعلق چه معنایی دارد وقتی خانه و جایگاه اجتماعی خانواده مدام تغییر می‌کند."
+      },
+      "summary": {
+        "en": "Starting in Japanese-occupied Korea, Min Jin Lee follows four generations of Sunja’s family through migration, war, work, and discrimination. The novel asks what belonging can mean when a family’s home and its place in society keep shifting.",
+        "fa": "مین جین لی از کرهٔ تحت اشغال ژاپن آغاز می‌کند و چهار نسل از خانوادهٔ سانجا را در مهاجرت، جنگ، کار و تبعیض دنبال می‌کند. رمان می‌پرسد تعلق چه معنایی دارد وقتی خانه و جایگاه اجتماعی خانواده مدام تغییر می‌کند."
+      }
+    },
+    {
+      "slug": "the-power-broker",
+      "folder": "19 - Stories & Society",
+      "groupNum": 19,
+      "book": {
+        "en": "The Power Broker",
+        "fa": "دلال قدرت"
+      },
+      "group": {
+        "en": "Stories & Society",
+        "fa": "داستان و جامعه"
+      },
+      "author": {
+        "en": "Robert A. Caro",
+        "fa": "رابرت اِی. کارو"
+      },
+      "published": {
+        "en": "1974",
+        "fa": "۱۹۷۴"
+      },
+      "core": {
+        "en": "Reading lenses",
+        "fa": "زاویه‌های خواندن"
+      },
+      "coreLine": {
+        "en": "Robert Caro follows Robert Moses from civil-service reformer to a builder who shaped New York through public authorities, financing, and political alliances. The biography traces how he gathered power and who lived with the consequences of his projects.",
+        "fa": "رابرت کارو مسیر رابرت موزس را از اصلاح نظام اداری تا ساخت‌وسازهایی دنبال می‌کند که با کمک نهادهای عمومی، منابع مالی و ائتلاف‌های سیاسی چهرهٔ نیویورک را عوض کردند. زندگی‌نامه نشان می‌دهد موزس چگونه قدرت گرفت و چه کسانی با پیامدهای طرح‌هایش زندگی کردند."
+      },
+      "summary": {
+        "en": "Robert Caro follows Robert Moses from civil-service reformer to a builder who shaped New York through public authorities, financing, and political alliances. The biography traces how he gathered power and who lived with the consequences of his projects.",
+        "fa": "رابرت کارو مسیر رابرت موزس را از اصلاح نظام اداری تا ساخت‌وسازهایی دنبال می‌کند که با کمک نهادهای عمومی، منابع مالی و ائتلاف‌های سیاسی چهرهٔ نیویورک را عوض کردند. زندگی‌نامه نشان می‌دهد موزس چگونه قدرت گرفت و چه کسانی با پیامدهای طرح‌هایش زندگی کردند."
+      }
+    },
+    {
+      "slug": "the-three-body-problem",
+      "folder": "19 - Stories & Society",
+      "groupNum": 19,
+      "book": {
+        "en": "The Three-Body Problem",
+        "fa": "مسئلهٔ سه جسم"
+      },
+      "group": {
+        "en": "Stories & Society",
+        "fa": "داستان و جامعه"
+      },
+      "author": {
+        "en": "Cixin Liu",
+        "fa": "لیو تسی‌شین"
+      },
+      "published": {
+        "en": "2008",
+        "fa": "۲۰۰۸"
+      },
+      "core": {
+        "en": "Reading lenses",
+        "fa": "زاویه‌های خواندن"
+      },
+      "coreLine": {
+        "en": "A nanomaterials researcher investigates a crisis in science and encounters a game about a world with three suns. His investigation leads back to a secret project from China’s Cultural Revolution and to a decision about contact beyond Earth.",
+        "fa": "پژوهشگری در حوزهٔ نانومواد دنبال علت بحرانی در علم می‌گردد و با بازی‌ای دربارهٔ جهانی با سه خورشید روبه‌رو می‌شود. جست‌وجویش به پروژه‌ای محرمانه در دوران انقلاب فرهنگی چین و تصمیمی دربارهٔ تماس با بیرون از زمین می‌رسد."
+      },
+      "summary": {
+        "en": "A nanomaterials researcher investigates a crisis in science and encounters a game about a world with three suns. His investigation leads back to a secret project from China’s Cultural Revolution and to a decision about contact beyond Earth.",
+        "fa": "پژوهشگری در حوزهٔ نانومواد دنبال علت بحرانی در علم می‌گردد و با بازی‌ای دربارهٔ جهانی با سه خورشید روبه‌رو می‌شود. جست‌وجویش به پروژه‌ای محرمانه در دوران انقلاب فرهنگی چین و تصمیمی دربارهٔ تماس با بیرون از زمین می‌رسد."
       }
     }
   ],
@@ -3080,6 +3847,190 @@ window.ATLAS = {
       "why": {
         "en": "Both start by defining the problem, not by gathering answers.",
         "fa": "هر دو با تعریفِ مسئله شروع می‌کنند، نه با جمع‌کردنِ جواب."
+      }
+    },
+    {
+      "a": "the-hard-thing-about-hard-things",
+      "b": "the-great-ceo-within",
+      "why": {
+        "en": "Pair operating routines for normal conditions with the judgment calls a founder faces in a crisis.",
+        "fa": "روال ادارهٔ شرکت در شرایط عادی را با تصمیم‌های دشوار بنیان‌گذار در بحران کنار هم بخوان."
+      }
+    },
+    {
+      "a": "hooked",
+      "b": "the-design-of-everyday-things",
+      "why": {
+        "en": "Both explain how cues and feedback shape behavior. Hooked follows the loop across repeat visits.",
+        "fa": "هر دو توضیح می‌دهند نشانه و بازخورد چگونه به رفتار شکل می‌دهند. قلاب این چرخه را در مراجعه‌های بعدی دنبال می‌کند."
+      }
+    },
+    {
+      "a": "atomic-habits",
+      "b": "the-war-of-art",
+      "why": {
+        "en": "Compare habit design with the practice of showing up for creative work when resistance arises.",
+        "fa": "طراحی عادت را با تمرین دست به کار شدن در برابر مقاومتِ کار خلاق مقایسه کن."
+      }
+    },
+    {
+      "a": "competing-against-luck",
+      "b": "obviously-awesome",
+      "why": {
+        "en": "Use the customer’s circumstances and alternatives to connect discovery with positioning.",
+        "fa": "با توجه به شرایط مشتری و گزینه‌های جایگزینش، کشف نیاز را به جایگاه‌یابی پیوند بزن."
+      }
+    },
+    {
+      "a": "shape-up",
+      "b": "inspired",
+      "why": {
+        "en": "Pair bounded delivery cycles with empowered product teams that solve customer problems.",
+        "fa": "چرخهٔ تحویل با زمان محدود را کنار تیم محصول توانمندی بگذار که مسئلهٔ مشتری را حل می‌کند."
+      }
+    },
+    {
+      "a": "sprint",
+      "b": "the-lean-startup",
+      "why": {
+        "en": "Design sprints put one risky idea in front of customers quickly. The Lean Startup follows learning across repeated experiments.",
+        "fa": "اسپرینت طراحی سریع یک ایدهٔ پرریسک را به مشتری نشان می‌دهد. نوپای ناب یادگیری را در آزمایش‌های پیاپی دنبال می‌کند."
+      }
+    },
+    {
+      "a": "the-innovators-dilemma",
+      "b": "crossing-the-chasm",
+      "why": {
+        "en": "Compare how entrants gain a foothold with what it takes to enter a mainstream market.",
+        "fa": "ورود اولیهٔ تازه‌واردها را با شرایط لازم برای ورود به بازار اصلی مقایسه کن."
+      }
+    },
+    {
+      "a": "7-powers",
+      "b": "obviously-awesome",
+      "why": {
+        "en": "Link a defensible business advantage to the alternatives and attributes customers actually recognize.",
+        "fa": "مزیتِ قابل دفاع کسب‌وکار را به گزینه‌ها و ویژگی‌هایی پیوند بزن که مشتری واقعاً تشخیص می‌دهد."
+      }
+    },
+    {
+      "a": "good-to-great",
+      "b": "the-effective-executive",
+      "why": {
+        "en": "Read personal discipline alongside the organizational disciplines Collins identified in his comparison companies.",
+        "fa": "انضباط فردی را کنار نظم‌های سازمانی‌ای بخوان که کالینز در مقایسهٔ شرکت‌ها شناسایی کرد."
+      }
+    },
+    {
+      "a": "high-growth-handbook",
+      "b": "scaling-people",
+      "why": {
+        "en": "Read guidance on executives, boards and high growth alongside the operating practices that make larger teams work.",
+        "fa": "راهنمای مدیران ارشد، هیئت‌مدیره و رشد سریع را کنار روش‌هایی بخوان که به کار تیم‌های بزرگ‌تر نظم می‌دهند."
+      }
+    },
+    {
+      "a": "monetizing-innovation",
+      "b": "the-lean-startup",
+      "why": {
+        "en": "Test willingness to pay alongside the assumptions about value and demand that a startup needs to validate.",
+        "fa": "تمایل به پرداخت را هم‌زمان با فرضیه‌های ارزش و تقاضایی بیازمای که شرکت نوپا باید اعتبارشان را بسنجد."
+      }
+    },
+    {
+      "a": "zero-to-one",
+      "b": "playing-to-win",
+      "why": {
+        "en": "Compare building a differentiated company with the linked choices about where to play and how to win.",
+        "fa": "ساخت شرکتی متمایز را با انتخاب‌های به‌هم‌پیوستهٔ میدان رقابت و شیوهٔ پیروزی مقایسه کن."
+      }
+    },
+    {
+      "a": "range",
+      "b": "the-war-of-art",
+      "why": {
+        "en": "Pair broad creative exploration with the repeated practice that lets a chosen craft develop.",
+        "fa": "جست‌وجوی گستردهٔ خلاق را کنار تمرین مداومی بگذار که به پرورش یک پیشه کمک می‌کند."
+      }
+    },
+    {
+      "a": "thinking-fast-and-slow",
+      "b": "good-strategy-bad-strategy",
+      "why": {
+        "en": "Bring base rates and bias checks to the work of diagnosing a strategic challenge.",
+        "fa": "در تشخیص چالش استراتژیک، نرخ‌های پایه و احتمال سوگیری را در نظر بگیر."
+      }
+    },
+    {
+      "a": "switch",
+      "b": "the-design-of-everyday-things",
+      "why": {
+        "en": "Both show how changing the environment can make a desired action easier to carry out.",
+        "fa": "هر دو نشان می‌دهند تغییر محیط چگونه می‌تواند انجام رفتار دلخواه را آسان‌تر کند."
+      }
+    },
+    {
+      "a": "thinking-in-systems",
+      "b": "the-goal",
+      "why": {
+        "en": "Use feedback loops and delays to deepen a bottleneck analysis.",
+        "fa": "برای دقیق‌تر کردن تحلیل گلوگاه، حلقه‌های بازخورد و تأخیرها را در نظر بگیر."
+      }
+    },
+    {
+      "a": "how-to-measure-anything",
+      "b": "thinking-in-bets",
+      "why": {
+        "en": "Use calibrated estimates and the value of information to improve decisions made under uncertainty.",
+        "fa": "برای بهتر کردن تصمیم‌ها در شرایط عدم قطعیت، از برآوردهای سنجیده و ارزش اطلاعات استفاده کن."
+      }
+    },
+    {
+      "a": "mindset",
+      "b": "radical-candor",
+      "why": {
+        "en": "Connect beliefs about learnable skills to how managers give and receive specific feedback.",
+        "fa": "باور به آموختنی بودن مهارت‌ها را به شیوهٔ دریافت و ارائهٔ بازخورد مشخص در مدیریت پیوند بزن."
+      }
+    },
+    {
+      "a": "anna-karenina",
+      "b": "the-art-of-seduction",
+      "why": {
+        "en": "Read the novel’s social codes alongside a very different account of desire, reputation, and influence.",
+        "fa": "آداب اجتماعی رمان را کنار روایتی متفاوت از میل، اعتبار و نفوذ بخوان."
+      }
+    },
+    {
+      "a": "the-three-body-problem",
+      "b": "thinking-in-bets",
+      "why": {
+        "en": "Compare responses to incomplete evidence with a decision framework that treats uncertainty as unavoidable.",
+        "fa": "واکنش‌ها به شواهد ناقص را با چارچوب تصمیم‌گیری‌ای مقایسه کن که عدم قطعیت را اجتناب‌ناپذیر می‌داند."
+      }
+    },
+    {
+      "a": "the-power-broker",
+      "b": "7-rules-of-power",
+      "why": {
+        "en": "Compare a historical biography of institutional power with a practical account of how people acquire influence.",
+        "fa": "زندگی‌نامه‌ای تاریخی دربارهٔ قدرت نهادی را با شرحی عملی از شکل‌گیری نفوذ فردی مقایسه کن."
+      }
+    },
+    {
+      "a": "pachinko",
+      "b": "storyworthy",
+      "why": {
+        "en": "Read a sweeping family saga alongside a guide to how individual moments reveal change and stakes.",
+        "fa": "این سرگذشت چندنسلی را کنار راهنمایی بخوان که نشان می‌دهد لحظه‌های فردی چگونه تغییر و اهمیت ماجرا را آشکار می‌کنند."
+      }
+    },
+    {
+      "a": "mans-search-for-meaning",
+      "b": "the-power-of-now",
+      "why": {
+        "en": "Compare Frankl’s account of purpose and responsibility with a different tradition centered on attention to the present.",
+        "fa": "نگاه فرانکل به معنا و مسئولیت را با سنتی متفاوت مقایسه کن که توجه به زمان حال را محور قرار می‌دهد."
       }
     }
   ]

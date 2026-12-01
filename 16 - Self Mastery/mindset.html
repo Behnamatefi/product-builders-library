@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mindset — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "mindset",
+    "folder": "16 - Self Mastery",
+    "groupNum": 16,
+    "group": {
+      "en": "Self Mastery",
+      "fa": "تسلط بر خود"
+    },
+    "author": {
+      "en": "Carol S. Dweck",
+      "fa": "کارول اس. دوک"
+    },
+    "eyebrow_author": {
+      "en": "Carol S. Dweck",
+      "fa": "کارول اس. دوک"
+    },
+    "book": {
+      "en": "Mindset",
+      "fa": "طرز فکر"
+    },
+    "hero_title": {
+      "en": "Mindset",
+      "fa": "طرز فکر"
+    },
+    "dek": {
+      "en": "Dweck examines beliefs about whether ability is fixed or can develop. She explores how those beliefs shape responses to challenge, feedback, and mistakes.",
+      "fa": "دوک دو برداشت از توانایی را بررسی می‌کند. در یکی توانایی ثابت فرض می‌شود و در دیگری امکان رشد دارد. کتاب نشان می‌دهد این باورها چه اثری بر مواجهه با دشواری، بازخورد و اشتباه می‌گذارند."
+    },
+    "published": {
+      "en": "2006",
+      "fa": "۲۰۰۶"
+    },
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "Dweck examines beliefs about whether ability is fixed or can develop. She explores how those beliefs shape responses to challenge, feedback, and mistakes.",
+      "fa": "دوک دو برداشت از توانایی را بررسی می‌کند. در یکی توانایی ثابت فرض می‌شود و در دیگری امکان رشد دارد. کتاب نشان می‌دهد این باورها چه اثری بر مواجهه با دشواری، بازخورد و اشتباه می‌گذارند."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Notice when an outcome becomes a sweeping judgment about your ability.",
+      "fa": "لحظه‌ای را پیدا کنید که نتیجه یک کار به حکم کلی درباره توانایی‌تان تبدیل می‌شود."
+    }
+  },
+  "tldr": [
+    {
+      "en": "Dweck examines beliefs about whether ability is fixed or can develop. She explores how those beliefs shape responses to challenge, feedback, and mistakes.",
+      "fa": "دوک دو برداشت از توانایی را بررسی می‌کند. در یکی توانایی ثابت فرض می‌شود و در دیگری امکان رشد دارد. کتاب نشان می‌دهد این باورها چه اثری بر مواجهه با دشواری، بازخورد و اشتباه می‌گذارند."
+    },
+    {
+      "en": "A fixed mindset treats ability as a trait that an outcome reveals. A hard task can then feel like a test of identity, making avoidance or concealment more appealing.",
+      "fa": "در ذهنیت ثابت، نتیجه کار نشانه توانایی ذاتی تلقی می‌شود. در نتیجه کار دشوار می‌تواند شبیه آزمون هویت به نظر برسد و فرد را به دوری از چالش یا پنهان‌کردن مشکل سوق دهد."
+    },
+    {
+      "en": "Effort helps when it draws on a strategy suited to the problem and improves with feedback. Dweck's account of growth includes looking for help and changing approaches.",
+      "fa": "تلاش وقتی مفید است که روش آن با مسئله تناسب داشته باشد و با بازخورد بهتر شود. دوک کمک‌گرفتن و عوض‌کردن روش را هم بخشی از رشد می‌داند."
+    },
+    {
+      "en": "A developmental approach pairs demanding expectations with instruction and resources people can use. The standard gives practice a destination.",
+      "fa": "رویکرد مبتنی بر رشد، انتظار بالا را با آموزش و منابعی همراه می‌کند که فرد بتواند از آن‌ها استفاده کند. معیار روشن به تمرین جهت می‌دهد."
+    },
+    {
+      "en": "Dweck uses leadership and business examples to show how status tied to being right can discourage people from surfacing problems. Rewarding learning changes what employees can afford to say.",
+      "fa": "دوک در نمونه‌های مدیریتی نشان می‌دهد وقتی اعتبار افراد به درست‌بودن نظرشان گره می‌خورد، بیان مشکل دشوارتر می‌شود. تشویق یادگیری فضای بیشتری برای بیان مسئله باز می‌کند."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "Notice beliefs about ability",
+        "fa": "باورها درباره توانایی را بشناسید"
+      },
+      "gist": {
+        "en": "A fixed mindset treats ability as a trait that an outcome reveals. A hard task can then feel like a test of identity, making avoidance or concealment more appealing.",
+        "fa": "در ذهنیت ثابت، نتیجه کار نشانه توانایی ذاتی تلقی می‌شود. در نتیجه کار دشوار می‌تواند شبیه آزمون هویت به نظر برسد و فرد را به دوری از چالش یا پنهان‌کردن مشکل سوق دهد."
+      },
+      "more": {
+        "en": "A growth mindset treats ability as developable through practice, strategies, and help. A current gap becomes something people can investigate and work on.",
+        "fa": "ذهنیت رشد توانایی را با تمرین، شیوه مناسب و کمک دیگران پرورش‌پذیر می‌داند. فاصله تا مهارت به چیزی تبدیل می‌شود که می‌توان بررسی کرد و روی آن کار کرد."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Respond to setbacks",
+        "fa": "به ناکامی واکنش نشان دهید"
+      },
+      "gist": {
+        "en": "A learning goal makes progress on a skill the object of the task. This can change how someone chooses challenge and interprets an imperfect result.",
+        "fa": "هدف یادگیری، پیشرفت در یک مهارت را محور کار قرار می‌دهد. این نگاه می‌تواند شیوه انتخاب چالش و برداشت از نتیجه ناقص را تغییر دهد."
+      },
+      "more": {
+        "en": "Effort helps when it draws on a strategy suited to the problem and improves with feedback. Dweck's account of growth includes looking for help and changing approaches.",
+        "fa": "تلاش وقتی مفید است که روش آن با مسئله تناسب داشته باشد و با بازخورد بهتر شود. دوک کمک‌گرفتن و عوض‌کردن روش را هم بخشی از رشد می‌داند."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Coach for development",
+        "fa": "به رشد دیگران کمک کنید"
+      },
+      "gist": {
+        "en": "Praising intelligence can make a good outcome seem like proof of a trait the learner must keep defending. That pressure can make difficult tasks less inviting.",
+        "fa": "تحسین هوش ممکن است نتیجه خوب را مدرک ویژگی ثابتی جلوه دهد که فرد باید مدام از آن دفاع کند. این فشار می‌تواند میل به انتخاب کار دشوار را کم کند."
+      },
+      "more": {
+        "en": "Process-focused feedback points to repeatable actions such as choosing a useful strategy or iterating after a mistake. It gives the learner something concrete to work with.",
+        "fa": "بازخورد فرایندی به کاری اشاره می‌کند که فرد می‌تواند تکرارش کند، مثل انتخاب روش مناسب یا اصلاح کار پس از اشتباه. در نتیجه فرد می‌داند در تمرین بعدی روی چه چیزی کار کند."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "Change the working culture",
+        "fa": "فرهنگ کار را تغییر دهید"
+      },
+      "gist": {
+        "en": "Dweck uses leadership and business examples to show how status tied to being right can discourage people from surfacing problems. Rewarding learning changes what employees can afford to say.",
+        "fa": "دوک در نمونه‌های مدیریتی نشان می‌دهد وقتی اعتبار افراد به درست‌بودن نظرشان گره می‌خورد، بیان مشکل دشوارتر می‌شود. تشویق یادگیری فضای بیشتری برای بیان مسئله باز می‌کند."
+      },
+      "more": {
+        "en": "In the updated edition, Dweck discusses false growth mindset, including praising effort indiscriminately or declaring a growth label without changing practice. Growth requires useful strategy, feedback, and opportunity.",
+        "fa": "دوک در ویرایش به‌روز به ذهنیت رشد ظاهری می‌پردازد، مثل تحسین هر تلاشی یا استفاده از برچسب رشد بدون تغییر رفتار. رشد به روش مناسب، بازخورد و فرصت تمرین نیاز دارد."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "Fixed mindset",
+        "fa": "ذهنیت ثابت"
+      },
+      "glabel": {
+        "en": "Fixed mindset",
+        "fa": "ذهنیت ثابت"
+      },
+      "principle": {
+        "en": "A fixed mindset treats ability as a trait that an outcome reveals. A hard task can then feel like a test of identity, making avoidance or concealment more appealing.",
+        "fa": "در ذهنیت ثابت، نتیجه کار نشانه توانایی ذاتی تلقی می‌شود. در نتیجه کار دشوار می‌تواند شبیه آزمون هویت به نظر برسد و فرد را به دوری از چالش یا پنهان‌کردن مشکل سوق دهد."
+      },
+      "tip": {
+        "en": "When a colleague avoids facilitating, ask which part of the task feels hardest for them to try in front of others.",
+        "fa": "اگر همکارتان از اداره جلسه طفره می‌رود، بپرسید امتحان‌کردن کدام بخش جلوی دیگران برایش دشوارتر است."
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "Growth mindset",
+        "fa": "ذهنیت رشد"
+      },
+      "glabel": {
+        "en": "Growth mindset",
+        "fa": "ذهنیت رشد"
+      },
+      "principle": {
+        "en": "A growth mindset treats ability as developable through practice, strategies, and help. A current gap becomes something people can investigate and work on.",
+        "fa": "ذهنیت رشد توانایی را با تمرین، شیوه مناسب و کمک دیگران پرورش‌پذیر می‌داند. فاصله تا مهارت به چیزی تبدیل می‌شود که می‌توان بررسی کرد و روی آن کار کرد."
+      },
+      "tip": {
+        "en": "Set a facilitation practice goal to ask a clear opening question and invite someone quiet to speak.",
+        "fa": "برای تمرین اداره جلسه هدفی مشخص بگذارید. یک سؤال آغازین روشن بپرسید و از کسی که کمتر حرف زده دعوت به صحبت کنید."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Mindset triggers",
+        "fa": "محرک‌های ذهنیت ثابت"
+      },
+      "glabel": {
+        "en": "Mindset triggers",
+        "fa": "محرک‌های ذهنیت ثابت"
+      },
+      "principle": {
+        "en": "Dweck describes people as capable of both mindsets. Stress, criticism, or comparison can make a fixed response more likely in a particular moment.",
+        "fa": "دوک می‌گوید هر فرد می‌تواند هر دو نوع ذهنیت را تجربه کند. فشار، انتقاد یا مقایسه احتمال واکنش مبتنی بر ذهنیت ثابت را در موقعیتی خاص بیشتر می‌کند."
+      },
+      "tip": {
+        "en": "After a tense critique, note which comment made you defensive and what evidence you could ask about next time.",
+        "fa": "پس از جلسه نقدی پرتنش، یادداشت کنید کدام نظر شما را به دفاع کشاند و دفعه بعد درباره چه شاهدی می‌توانید سؤال کنید."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Learning goals",
+        "fa": "هدف یادگیری"
+      },
+      "glabel": {
+        "en": "Learning goals",
+        "fa": "هدف یادگیری"
+      },
+      "principle": {
+        "en": "A learning goal makes progress on a skill the object of the task. This can change how someone chooses challenge and interprets an imperfect result.",
+        "fa": "هدف یادگیری، پیشرفت در یک مهارت را محور کار قرار می‌دهد. این نگاه می‌تواند شیوه انتخاب چالش و برداشت از نتیجه ناقص را تغییر دهد."
+      },
+      "tip": {
+        "en": "Before a research interview, set a target to ask two follow-up questions that reveal concrete behavior.",
+        "fa": "قبل از مصاحبه پژوهشی، هدف بگذارید دو سؤال پیگیرانه بپرسید که رفتار مشخصی را روشن کند."
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Productive effort",
+        "fa": "تلاش ثمربخش"
+      },
+      "glabel": {
+        "en": "Productive effort",
+        "fa": "تلاش ثمربخش"
+      },
+      "principle": {
+        "en": "Effort helps when it draws on a strategy suited to the problem and improves with feedback. Dweck's account of growth includes looking for help and changing approaches.",
+        "fa": "تلاش وقتی مفید است که روش آن با مسئله تناسب داشته باشد و با بازخورد بهتر شود. دوک کمک‌گرفتن و عوض‌کردن روش را هم بخشی از رشد می‌داند."
+      },
+      "tip": {
+        "en": "If repeated rehearsal keeps producing a rambling demo, ask a colleague to help reorder it and practice a shorter version.",
+        "fa": "اگر با تمرین دوباره هم ارائه پراکنده می‌ماند، از همکار بخواهید در تغییر ترتیب بخش‌ها کمک کند و نسخه کوتاه‌تر را تمرین کنید."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Feedback after failure",
+        "fa": "بازخورد پس از شکست"
+      },
+      "glabel": {
+        "en": "Feedback after failure",
+        "fa": "بازخورد پس از شکست"
+      },
+      "principle": {
+        "en": "A setback can trigger a judgment about talent or reveal a particular need for improvement. Specific evidence makes it easier to choose a next practice step.",
+        "fa": "ناکامی ممکن است به قضاوت درباره استعداد بینجامد یا نیاز مشخصی برای بهبود را روشن کند. شواهد دقیق انتخاب گام بعدی تمرین را آسان‌تر می‌کنند."
+      },
+      "tip": {
+        "en": "After a failed usability test, pick the screen where users first took the wrong step and change one cue.",
+        "fa": "پس از آزمون ناموفق کاربردپذیری، صفحه‌ای را پیدا کنید که کاربران اولین قدم اشتباه را در آن برداشته‌اند و یک نشانه را تغییر دهید."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Ability praise",
+        "fa": "تحسین توانایی"
+      },
+      "glabel": {
+        "en": "Ability praise",
+        "fa": "تحسین توانایی"
+      },
+      "principle": {
+        "en": "Praising intelligence can make a good outcome seem like proof of a trait the learner must keep defending. That pressure can make difficult tasks less inviting.",
+        "fa": "تحسین هوش ممکن است نتیجه خوب را مدرک ویژگی ثابتی جلوه دهد که فرد باید مدام از آن دفاع کند. این فشار می‌تواند میل به انتخاب کار دشوار را کم کند."
+      },
+      "tip": {
+        "en": "When someone delivers a strong critique, describe the evidence they gathered and how it improved the decision.",
+        "fa": "وقتی کسی نقد دقیقی ارائه می‌دهد، بگویید چه شواهدی جمع کرده و این شواهد چطور تصمیم را بهتر کرده‌اند."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Process feedback",
+        "fa": "بازخورد درباره فرایند"
+      },
+      "glabel": {
+        "en": "Process feedback",
+        "fa": "بازخورد درباره فرایند"
+      },
+      "principle": {
+        "en": "Process-focused feedback points to repeatable actions such as choosing a useful strategy or iterating after a mistake. It gives the learner something concrete to work with.",
+        "fa": "بازخورد فرایندی به کاری اشاره می‌کند که فرد می‌تواند تکرارش کند، مثل انتخاب روش مناسب یا اصلاح کار پس از اشتباه. در نتیجه فرد می‌داند در تمرین بعدی روی چه چیزی کار کند."
+      },
+      "tip": {
+        "en": "Show the analyst how checking one outlier changed the interpretation of the whole chart.",
+        "fa": "به تحلیلگر نشان دهید بررسی یکی از نقاط پرت چطور برداشت از کل نمودار را تغییر داد."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "High standards and support",
+        "fa": "معیار بالا همراه با پشتیبانی"
+      },
+      "glabel": {
+        "en": "High standards and…",
+        "fa": "معیار بالا همراه با…"
+      },
+      "principle": {
+        "en": "A developmental approach pairs demanding expectations with instruction and resources people can use. The standard gives practice a destination.",
+        "fa": "رویکرد مبتنی بر رشد، انتظار بالا را با آموزش و منابعی همراه می‌کند که فرد بتواند از آن‌ها استفاده کند. معیار روشن به تمرین جهت می‌دهد."
+      },
+      "tip": {
+        "en": "Set a clear standard for evidence in a decision memo, then share an example and offer time for a draft review.",
+        "fa": "معیار شواهد در یادداشت تصمیم را روشن کنید، نمونه‌ای بدهید و برای مرور پیش‌نویس وقت بگذارید."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "What leaders reward",
+        "fa": "رفتارهایی که مدیران تشویق می‌کنند"
+      },
+      "glabel": {
+        "en": "What leaders reward",
+        "fa": "رفتارهایی که مدیران…"
+      },
+      "principle": {
+        "en": "Dweck uses leadership and business examples to show how status tied to being right can discourage people from surfacing problems. Rewarding learning changes what employees can afford to say.",
+        "fa": "دوک در نمونه‌های مدیریتی نشان می‌دهد وقتی اعتبار افراد به درست‌بودن نظرشان گره می‌خورد، بیان مشکل دشوارتر می‌شود. تشویق یادگیری فضای بیشتری برای بیان مسئله باز می‌کند."
+      },
+      "tip": {
+        "en": "In a project review, credit the teammate who surfaced a failed assumption early enough to revise the plan.",
+        "fa": "در مرور پروژه، از همکاری قدردانی کنید که فرضیه نادرست را به‌موقع مطرح کرد تا بتوان طرح را اصلاح کرد."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "False growth mindset",
+        "fa": "ذهنیت رشد ظاهری"
+      },
+      "glabel": {
+        "en": "False growth mindset",
+        "fa": "ذهنیت رشد ظاهری"
+      },
+      "principle": {
+        "en": "In the updated edition, Dweck discusses false growth mindset, including praising effort indiscriminately or declaring a growth label without changing practice. Growth requires useful strategy, feedback, and opportunity.",
+        "fa": "دوک در ویرایش به‌روز به ذهنیت رشد ظاهری می‌پردازد، مثل تحسین هر تلاشی یا استفاده از برچسب رشد بدون تغییر رفتار. رشد به روش مناسب، بازخورد و فرصت تمرین نیاز دارد."
+      },
+      "tip": {
+        "en": "Check whether a team's learning pledge changed coaching and feedback or only the wording on its review form.",
+        "fa": "بررسی کنید تعهد تیم به یادگیری، شیوه مربی‌گری و بازخورد را هم تغییر داده یا فقط متن فرم ارزیابی را عوض کرده است."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Rehearse a new response",
+        "fa": "واکنش تازه را تمرین کنید"
+      },
+      "glabel": {
+        "en": "Rehearse a new response",
+        "fa": "واکنش تازه را تمرین…"
+      },
+      "principle": {
+        "en": "Dweck suggests noticing the situations that bring out a fixed response and preparing to respond differently. Repeated practice helps turn a belief into behavior.",
+        "fa": "دوک پیشنهاد می‌کند موقعیت‌هایی را بشناسیم که واکنش ذهنیت ثابت را فعال می‌کنند و برای پاسخ دیگری آماده شویم. تمرین مکرر کمک می‌کند باور در رفتار دیده شود."
+      },
+      "tip": {
+        "en": "Before a review, rehearse asking a critic for one example and one suggestion you can try.",
+        "fa": "پیش از جلسه بررسی، تمرین کنید از منتقد یک نمونه و یک پیشنهاد قابل‌آزمون بخواهید."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Main idea",
+      "fa": "ایدهٔ اصلی"
+    },
+    "principle": {
+      "en": "Dweck examines beliefs about whether ability is fixed or can develop. She explores how those beliefs shape responses to challenge, feedback, and mistakes.",
+      "fa": "دوک دو برداشت از توانایی را بررسی می‌کند. در یکی توانایی ثابت فرض می‌شود و در دیگری امکان رشد دارد. کتاب نشان می‌دهد این باورها چه اثری بر مواجهه با دشواری، بازخورد و اشتباه می‌گذارند."
+    },
+    "example": {
+      "en": "After a difficult presentation, name one specific part that caused trouble.",
+      "fa": "بعد از ارائه‌ای دشوار، یک بخش مشخص را نام ببرید که به مشکل خورده است."
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Catch the verdict",
+        "fa": "قضاوت کلی را تشخیص دهید"
+      },
+      "body": {
+        "en": "Notice when an outcome becomes a sweeping judgment about your ability.",
+        "fa": "لحظه‌ای را پیدا کنید که نتیجه یک کار به حکم کلی درباره توانایی‌تان تبدیل می‌شود."
+      },
+      "example": {
+        "en": "After a difficult presentation, name one specific part that caused trouble.",
+        "fa": "بعد از ارائه‌ای دشوار، یک بخش مشخص را نام ببرید که به مشکل خورده است."
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Make it a skill",
+        "fa": "آن را به مهارت تبدیل کنید"
+      },
+      "body": {
+        "en": "Translate the judgment into a skill you can practice and observe.",
+        "fa": "قضاوت کلی را به مهارتی تبدیل کنید که بتوانید تمرین و مشاهده‌اش کنید."
+      },
+      "example": {
+        "en": "Practice stating the decision and the trade-off in your first minute.",
+        "fa": "تمرین کنید در دقیقه اول، تصمیم و بده‌بستان اصلی را بیان کنید."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Try a different strategy",
+        "fa": "روش دیگری را امتحان کنید"
+      },
+      "body": {
+        "en": "Use feedback to choose a new practice method and compare the results.",
+        "fa": "از بازخورد برای انتخاب تمرینی متفاوت استفاده کنید و نتیجه‌ها را بسنجید."
+      },
+      "example": {
+        "en": "Rehearse for a colleague, ask what they understood, and compare it with your intended message.",
+        "fa": "برای یک همکار تمرین کنید، بپرسید چه برداشتی داشته و پاسخ را با پیام مدنظرتان مقایسه کنید."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Coach the process",
+        "fa": "درباره روش کار بازخورد بدهید"
+      },
+      "body": {
+        "en": "Name an effective action and offer targeted support for the next stretch of practice.",
+        "fa": "رفتار مؤثر را دقیق بیان کنید و برای بخش بعدی تمرین، کمک مشخصی پیشنهاد دهید."
+      },
+      "example": {
+        "en": "Show a teammate how splitting a broad interview prompt led to better examples, then practice the next question together.",
+        "fa": "به همکار نشان دهید شکستن سؤال کلی مصاحبه چطور نمونه‌های بهتری به دست داد، سپس سؤال بعدی را با هم تمرین کنید."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Align team incentives",
+        "fa": "مشوق‌های تیم را هم‌سو کنید"
+      },
+      "body": {
+        "en": "Adjust reviews to reward surfacing evidence and revising strategies. Check whether people actually have time and support to learn.",
+        "fa": "ارزیابی را طوری تغییر دهید که مطرح‌کردن شواهد و اصلاح روش ارزش پیدا کند. بررسی کنید افراد واقعاً برای یادگیری وقت و پشتیبانی دارند."
+      },
+      "example": {
+        "en": "In a review cycle, ask for one revised assumption and protect a regular practice block. Watch whether useful mistakes get discussed sooner.",
+        "fa": "در چرخه ارزیابی، یک فرض بازبینی‌شده بخواهید و زمان ثابتی برای تمرین کنار بگذارید. ببینید آیا اشتباه‌های آموزنده زودتر مطرح می‌شوند."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://www.penguinrandomhouse.com/books/44330/mindset-by-carol-s-dweck-phd/",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Mindset triggers",
+        "fa": "محرک‌های ذهنیت ثابت"
+      },
+      "d": {
+        "en": "After a tense critique, note which comment made you defensive and what evidence you could ask about next time.",
+        "fa": "پس از جلسه نقدی پرتنش، یادداشت کنید کدام نظر شما را به دفاع کشاند و دفعه بعد درباره چه شاهدی می‌توانید سؤال کنید."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Feedback after failure",
+        "fa": "بازخورد پس از شکست"
+      },
+      "d": {
+        "en": "After a failed usability test, pick the screen where users first took the wrong step and change one cue.",
+        "fa": "پس از آزمون ناموفق کاربردپذیری، صفحه‌ای را پیدا کنید که کاربران اولین قدم اشتباه را در آن برداشته‌اند و یک نشانه را تغییر دهید."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "High standards and support",
+        "fa": "معیار بالا همراه با پشتیبانی"
+      },
+      "d": {
+        "en": "Set a clear standard for evidence in a decision memo, then share an example and offer time for a draft review.",
+        "fa": "معیار شواهد در یادداشت تصمیم را روشن کنید، نمونه‌ای بدهید و برای مرور پیش‌نویس وقت بگذارید."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Rehearse a new response",
+        "fa": "واکنش تازه را تمرین کنید"
+      },
+      "d": {
+        "en": "Before a review, rehearse asking a critic for one example and one suggestion you can try.",
+        "fa": "پیش از جلسه بررسی، تمرین کنید از منتقد یک نمونه و یک پیشنهاد قابل‌آزمون بخواهید."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial guide to selected ideas. The applications and examples illustrate ways to use them.",
+    "fa": "این راهنما به ایده‌هایی منتخب از کتاب می‌پردازد. کاربردها و مثال‌ها راه‌هایی برای استفاده از آن‌ها نشان می‌دهند."
+  },
+  "flow": {
+    "en": [
+      "Notice beliefs about ability",
+      "Respond to setbacks",
+      "Coach for development",
+      "Change the working culture"
+    ],
+    "fa": [
+      "باورها درباره توانایی را بشناسید",
+      "به ناکامی واکنش نشان دهید",
+      "به رشد دیگران کمک کنید",
+      "فرهنگ کار را تغییر دهید"
+    ]
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<!-- Generated page. Edit CONTENT in the DATA object below; shared UI lives in ../assets/book.css + ../assets/book.js -->
+<html lang="en" dir="ltr" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sprint — نقشهٔ دانش و یادگیری ۵ مرحله‌ای</title>
+
+<!-- Boot theme + language BEFORE paint to avoid a flash (shared library-wide keys) -->
+<script>
+(function(){
+  try{
+    var th = localStorage.getItem('pbl-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark':'light');
+    document.documentElement.setAttribute('data-theme', th);
+  }catch(e){ document.documentElement.setAttribute('data-theme','light'); }
+  try{
+    var lg = localStorage.getItem('pbl-lang') || 'en';
+    document.documentElement.setAttribute('data-lang', lg);
+    document.documentElement.setAttribute('lang', lg);
+    document.documentElement.setAttribute('dir', lg==='fa' ? 'rtl' : 'ltr');
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/book.css">
+</head>
+<body>
+<div id="app"></div>
+
+<script src="../assets/library.js"></script>
+<script src="../assets/graph-camera.js"></script>
+<script src="../assets/book.js"></script>
+<script>
+/* ── CONTENT — everything unique to this book lives here ── */
+Book.mount({
+  "meta": {
+    "slug": "sprint",
+    "folder": "10 - Design",
+    "groupNum": 10,
+    "group": {
+      "en": "Design",
+      "fa": "طراحی"
+    },
+    "author": {
+      "en": "Jake Knapp, John Zeratsky & Braden Kowitz",
+      "fa": "جیک نپ، جان زراتسکی و بریدن کوویتز"
+    },
+    "eyebrow_author": {
+      "en": "Jake Knapp, John Zeratsky & Braden Kowitz",
+      "fa": "جیک نپ، جان زراتسکی و بریدن کوویتز"
+    },
+    "book": {
+      "en": "Sprint",
+      "fa": "اسپرینت"
+    },
+    "hero_title": {
+      "en": "Sprint",
+      "fa": "اسپرینت"
+    },
+    "dek": {
+      "en": "Use a five-day design sprint to turn an important uncertainty into a realistic prototype and learn from customer reactions.",
+      "fa": "با یک اسپرینت طراحی پنج‌روزه، ابهامی مهم را به نمونه‌ای واقع‌نما تبدیل کن و از واکنش مشتریان یاد بگیر."
+    },
+    "published": {
+      "en": "2016",
+      "fa": "۲۰۱۶"
+    },
+    "chips": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      }
+    ],
+    "kboxes": [
+      {
+        "v": {
+          "en": "4",
+          "fa": "۴"
+        },
+        "l": {
+          "en": "Themes",
+          "fa": "درون‌مایه"
+        }
+      },
+      {
+        "v": {
+          "en": "12",
+          "fa": "۱۲"
+        },
+        "l": {
+          "en": "Ideas",
+          "fa": "ایده"
+        }
+      },
+      {
+        "v": {
+          "en": "5",
+          "fa": "۵"
+        },
+        "l": {
+          "en": "Learning stages",
+          "fa": "مرحلهٔ یادگیری"
+        }
+      },
+      {
+        "v": {
+          "en": "+1",
+          "fa": "+۱"
+        },
+        "l": {
+          "en": "Related book in the Atlas",
+          "fa": "کتاب مرتبط در اطلس"
+        }
+      }
+    ],
+    "core_callout": {
+      "label": {
+        "en": "Main idea",
+        "fa": "ایدهٔ اصلی"
+      },
+      "en": "Use a five-day design sprint to turn an important uncertainty into a realistic prototype and learn from customer reactions.",
+      "fa": "با یک اسپرینت طراحی پنج‌روزه، ابهامی مهم را به نمونه‌ای واقع‌نما تبدیل کن و از واکنش مشتریان یاد بگیر."
+    },
+    "flow_callout": {
+      "label": {
+        "en": "Start here",
+        "fa": "از اینجا شروع کن"
+      },
+      "en": "Identify a consequential question the team can observe with a prototype.",
+      "fa": "یک سؤال اثرگذار پیدا کن که تیم بتواند با نمونه آن را بررسی کند."
+    }
+  },
+  "tldr": [
+    {
+      "en": "Use a five-day design sprint to turn an important uncertainty into a realistic prototype and learn from customer reactions.",
+      "fa": "با یک اسپرینت طراحی پنج‌روزه، ابهامی مهم را به نمونه‌ای واقع‌نما تبدیل کن و از واکنش مشتریان یاد بگیر."
+    },
+    {
+      "en": "A shared long-term goal gives the team a direction for the week.",
+      "fa": "هدف بلندمدت مشترک به کار تیم در طول هفته جهت می‌دهد."
+    },
+    {
+      "en": "Participants sketch concrete alternatives independently so each idea gets a chance to take shape.",
+      "fa": "هر شرکت‌کننده به‌تنهایی گزینه‌ای ملموس می‌کشد تا هر ایده فرصت پیدا کند شکل بگیرد."
+    },
+    {
+      "en": "Walk through the test before Friday to find missing links and contradictions that might distract a participant.",
+      "fa": "پیش از روز آزمون، مسیر را مرور کن تا مسیرهای ناقص و تناقض‌هایی را پیدا کنی که حواس شرکت‌کننده را پرت می‌کنند."
+    },
+    {
+      "en": "Recruit people who face the target situation and start arranging interviews early in the week.",
+      "fa": "کسانی را پیدا کن که واقعاً در موقعیت هدف قرار می‌گیرند و هماهنگی مصاحبه‌ها را از اول هفته شروع کن."
+    }
+  ],
+  "parts": [
+    {
+      "key": "theme1",
+      "varc": "--c-teal",
+      "name": {
+        "en": "Frame the challenge",
+        "fa": "مسئله را صورت‌بندی کن"
+      },
+      "gist": {
+        "en": "A shared long-term goal gives the team a direction for the week.",
+        "fa": "هدف بلندمدت مشترک به کار تیم در طول هفته جهت می‌دهد."
+      },
+      "more": {
+        "en": "Turn the things that might prevent success into questions the sprint can investigate.",
+        "fa": "چیزهایی را که ممکن است مانع موفقیت شوند به سؤال‌هایی تبدیل کن که در اسپرینت بتوان بررسی کرد."
+      },
+      "chapters": [
+        "idea1",
+        "idea2",
+        "idea3"
+      ]
+    },
+    {
+      "key": "theme2",
+      "varc": "--c-blue",
+      "name": {
+        "en": "Find and choose a solution",
+        "fa": "راه‌حل پیدا کن و انتخاب کن"
+      },
+      "gist": {
+        "en": "Look at existing solutions for useful patterns, including examples outside your category.",
+        "fa": "برای کشف الگوهای مفید، راه‌حل‌های موجود را از دستهٔ خودت و بیرون از آن ببین."
+      },
+      "more": {
+        "en": "Participants sketch concrete alternatives independently so each idea gets a chance to take shape.",
+        "fa": "هر شرکت‌کننده به‌تنهایی گزینه‌ای ملموس می‌کشد تا هر ایده فرصت پیدا کند شکل بگیرد."
+      },
+      "chapters": [
+        "idea4",
+        "idea5",
+        "idea6"
+      ]
+    },
+    {
+      "key": "theme3",
+      "varc": "--c-violet",
+      "name": {
+        "en": "Make a realistic prototype",
+        "fa": "نمونه‌ای واقع‌نما بساز"
+      },
+      "gist": {
+        "en": "A storyboard turns a winning sketch into the frames and transitions each test participant will see.",
+        "fa": "داستان‌تصویری، طرح منتخب را به صحنه‌ها و گذارهایی تبدیل می‌کند که شرکت‌کننده در آزمون خواهد دید."
+      },
+      "more": {
+        "en": "The prototype needs to feel real enough for the target interaction. Simulate the rest so the team can build it in a day.",
+        "fa": "نمونه برای تعامل مورد بررسی باید به اندازهٔ کافی واقعی به نظر برسد. باقی را شبیه‌سازی کن تا ساختش در یک روز شدنی باشد."
+      },
+      "chapters": [
+        "idea7",
+        "idea8",
+        "idea9"
+      ]
+    },
+    {
+      "key": "theme4",
+      "varc": "--c-amber",
+      "name": {
+        "en": "Learn from the test",
+        "fa": "از آزمون یاد بگیر"
+      },
+      "gist": {
+        "en": "Recruit people who face the target situation and start arranging interviews early in the week.",
+        "fa": "کسانی را پیدا کن که واقعاً در موقعیت هدف قرار می‌گیرند و هماهنگی مصاحبه‌ها را از اول هفته شروع کن."
+      },
+      "more": {
+        "en": "The interviewer gives a realistic task and watches the participant react while the team records evidence.",
+        "fa": "مصاحبه‌گر کاری واقع‌بینانه می‌دهد و واکنش شرکت‌کننده را می‌بیند. تیم هم شواهد را ثبت می‌کند."
+      },
+      "chapters": [
+        "idea10",
+        "idea11",
+        "idea12"
+      ]
+    }
+  ],
+  "chapters": {
+    "idea1": {
+      "n": 1,
+      "part": "theme1",
+      "name": {
+        "en": "Long-term goal",
+        "fa": "هدف بلندمدت"
+      },
+      "glabel": {
+        "en": "Long-term goal",
+        "fa": "هدف بلندمدت"
+      },
+      "principle": {
+        "en": "A shared long-term goal gives the team a direction for the week.",
+        "fa": "هدف بلندمدت مشترک به کار تیم در طول هفته جهت می‌دهد."
+      },
+      "tip": {
+        "en": "State what successful first use would look like after a year of improving onboarding.",
+        "fa": "توضیح بده پس از یک سال بهبود راه‌اندازی، تجربهٔ موفق اولین استفاده چه شکلی خواهد داشت."
+      }
+    },
+    "idea2": {
+      "n": 2,
+      "part": "theme1",
+      "name": {
+        "en": "Sprint questions",
+        "fa": "پرسش‌های اسپرینت"
+      },
+      "glabel": {
+        "en": "Sprint questions",
+        "fa": "پرسش‌های اسپرینت"
+      },
+      "principle": {
+        "en": "Turn the things that might prevent success into questions the sprint can investigate.",
+        "fa": "چیزهایی را که ممکن است مانع موفقیت شوند به سؤال‌هایی تبدیل کن که در اسپرینت بتوان بررسی کرد."
+      },
+      "tip": {
+        "en": "Ask whether customers can tell what they will get before linking an account.",
+        "fa": "بپرس آیا مشتری پیش از اتصال حساب می‌فهمد چه چیزی به دست می‌آورد."
+      }
+    },
+    "idea3": {
+      "n": 3,
+      "part": "theme1",
+      "name": {
+        "en": "Map and target",
+        "fa": "نقشه و نقطهٔ تمرکز"
+      },
+      "glabel": {
+        "en": "Map and target",
+        "fa": "نقشه و نقطهٔ تمرکز"
+      },
+      "principle": {
+        "en": "Map the customer’s path in broad steps and pick the moment that matters most for the experiment.",
+        "fa": "مسیر مشتری را در چند گام کلی ترسیم کن و مهم‌ترین لحظه برای آزمایش را انتخاب کن."
+      },
+      "tip": {
+        "en": "Target the moment between previewing a report and choosing to import records.",
+        "fa": "روی لحظهٔ بین دیدن پیش‌نمایش گزارش و تصمیم به ورود سوابق تمرکز کن."
+      }
+    },
+    "idea4": {
+      "n": 4,
+      "part": "theme2",
+      "name": {
+        "en": "Lightning demos",
+        "fa": "نمایش‌های سریع"
+      },
+      "glabel": {
+        "en": "Lightning demos",
+        "fa": "نمایش‌های سریع"
+      },
+      "principle": {
+        "en": "Look at existing solutions for useful patterns, including examples outside your category.",
+        "fa": "برای کشف الگوهای مفید، راه‌حل‌های موجود را از دستهٔ خودت و بیرون از آن ببین."
+      },
+      "tip": {
+        "en": "Collect examples of how other tools explain a permission request.",
+        "fa": "نمونه‌هایی از توضیح درخواست مجوز در ابزارهای دیگر جمع کن."
+      }
+    },
+    "idea5": {
+      "n": 5,
+      "part": "theme2",
+      "name": {
+        "en": "Individual sketching",
+        "fa": "طرح‌زنی فردی"
+      },
+      "glabel": {
+        "en": "Individual sketching",
+        "fa": "طرح‌زنی فردی"
+      },
+      "principle": {
+        "en": "Participants sketch concrete alternatives independently so each idea gets a chance to take shape.",
+        "fa": "هر شرکت‌کننده به‌تنهایی گزینه‌ای ملموس می‌کشد تا هر ایده فرصت پیدا کند شکل بگیرد."
+      },
+      "tip": {
+        "en": "Ask each person to draw the three screens they would put before import.",
+        "fa": "از هر نفر بخواه سه صفحه‌ای را بکشد که پیش از ورود داده نمایش می‌دهد."
+      }
+    },
+    "idea6": {
+      "n": 6,
+      "part": "theme2",
+      "name": {
+        "en": "Decider",
+        "fa": "تصمیم‌گیرنده"
+      },
+      "glabel": {
+        "en": "Decider",
+        "fa": "تصمیم‌گیرنده"
+      },
+      "principle": {
+        "en": "The team examines sketches, surfaces promising details, and gives a designated decider responsibility for the choice.",
+        "fa": "تیم طرح‌ها را بررسی می‌کند و جزئیات امیدبخش را بیرون می‌کشد. مسئولیت انتخاب با یک تصمیم‌گیرندهٔ مشخص است."
+      },
+      "tip": {
+        "en": "Give each participant votes to mark useful details, then have the decider pick the concept to test.",
+        "fa": "به هر نفر رأی بده تا جزئیات مفید را علامت بزند. بعد تصمیم‌گیرنده طرح آزمایشی را انتخاب کند."
+      }
+    },
+    "idea7": {
+      "n": 7,
+      "part": "theme3",
+      "name": {
+        "en": "Storyboard",
+        "fa": "داستان‌تصویری"
+      },
+      "glabel": {
+        "en": "Storyboard",
+        "fa": "داستان‌تصویری"
+      },
+      "principle": {
+        "en": "A storyboard turns a winning sketch into the frames and transitions each test participant will see.",
+        "fa": "داستان‌تصویری، طرح منتخب را به صحنه‌ها و گذارهایی تبدیل می‌کند که شرکت‌کننده در آزمون خواهد دید."
+      },
+      "tip": {
+        "en": "Draw what happens from the first invite through seeing the imported report.",
+        "fa": "از اولین دعوت تا دیدن گزارش واردشده را صحنه‌به‌صحنه بکش."
+      }
+    },
+    "idea8": {
+      "n": 8,
+      "part": "theme3",
+      "name": {
+        "en": "Prototype fidelity",
+        "fa": "باورپذیری نمونه"
+      },
+      "glabel": {
+        "en": "Prototype fidelity",
+        "fa": "باورپذیری نمونه"
+      },
+      "principle": {
+        "en": "The prototype needs to feel real enough for the target interaction. Simulate the rest so the team can build it in a day.",
+        "fa": "نمونه برای تعامل مورد بررسی باید به اندازهٔ کافی واقعی به نظر برسد. باقی را شبیه‌سازی کن تا ساختش در یک روز شدنی باشد."
+      },
+      "tip": {
+        "en": "Use realistic sample transactions behind a clickable prototype.",
+        "fa": "در نمونهٔ قابل کلیک از تراکنش‌های ساختگیِ واقع‌نما استفاده کن."
+      }
+    },
+    "idea9": {
+      "n": 9,
+      "part": "theme3",
+      "name": {
+        "en": "Dry run",
+        "fa": "اجرای آزمایشی"
+      },
+      "glabel": {
+        "en": "Dry run",
+        "fa": "اجرای آزمایشی"
+      },
+      "principle": {
+        "en": "Walk through the test before Friday to find missing links and contradictions that might distract a participant.",
+        "fa": "پیش از روز آزمون، مسیر را مرور کن تا مسیرهای ناقص و تناقض‌هایی را پیدا کنی که حواس شرکت‌کننده را پرت می‌کنند."
+      },
+      "tip": {
+        "en": "Have a teammate use the prototype with the actual interview prompts.",
+        "fa": "از همکار بخواه نمونه را دقیقاً با پرسش‌های مصاحبه امتحان کند."
+      }
+    },
+    "idea10": {
+      "n": 10,
+      "part": "theme4",
+      "name": {
+        "en": "Recruit for the question",
+        "fa": "جذب متناسب با سؤال"
+      },
+      "glabel": {
+        "en": "Recruit for the…",
+        "fa": "جذب متناسب با سؤال"
+      },
+      "principle": {
+        "en": "Recruit people who face the target situation and start arranging interviews early in the week.",
+        "fa": "کسانی را پیدا کن که واقعاً در موقعیت هدف قرار می‌گیرند و هماهنگی مصاحبه‌ها را از اول هفته شروع کن."
+      },
+      "tip": {
+        "en": "Invite shop owners who recently switched their accounting tool.",
+        "fa": "از صاحبان فروشگاه‌هایی دعوت کن که تازه ابزار حسابداری‌شان را عوض کرده‌اند."
+      }
+    },
+    "idea11": {
+      "n": 11,
+      "part": "theme4",
+      "name": {
+        "en": "Observe decisions",
+        "fa": "تصمیم‌ها را مشاهده کن"
+      },
+      "glabel": {
+        "en": "Observe decisions",
+        "fa": "تصمیم‌ها را مشاهده کن"
+      },
+      "principle": {
+        "en": "The interviewer gives a realistic task and watches the participant react while the team records evidence.",
+        "fa": "مصاحبه‌گر کاری واقع‌بینانه می‌دهد و واکنش شرکت‌کننده را می‌بیند. تیم هم شواهد را ثبت می‌کند."
+      },
+      "tip": {
+        "en": "Ask people to decide for themselves whether to link an account and explain their reasoning aloud.",
+        "fa": "بخواه افراد خودشان تصمیم بگیرند حسابی را وصل کنند یا نه و دلیلشان را با صدای بلند بگویند."
+      }
+    },
+    "idea12": {
+      "n": 12,
+      "part": "theme4",
+      "name": {
+        "en": "Patterns over anecdotes",
+        "fa": "الگوهای تکرارشونده"
+      },
+      "glabel": {
+        "en": "Patterns over anecdotes",
+        "fa": "الگوهای تکرارشونده"
+      },
+      "principle": {
+        "en": "Several interviews can reveal recurring usability or comprehension problems worth following up.",
+        "fa": "چند مصاحبه می‌تواند مشکلات تکرارشوندهٔ کاربردپذیری یا فهم را نشان دهد که ارزش پیگیری دارند."
+      },
+      "tip": {
+        "en": "Compare how many participants missed the same data-use explanation.",
+        "fa": "مقایسه کن چند شرکت‌کننده توضیح یکسانی را دربارهٔ استفاده از داده ندیدند."
+      }
+    }
+  },
+  "core": {
+    "name": {
+      "en": "Main idea",
+      "fa": "ایدهٔ اصلی"
+    },
+    "principle": {
+      "en": "Use a five-day design sprint to turn an important uncertainty into a realistic prototype and learn from customer reactions.",
+      "fa": "با یک اسپرینت طراحی پنج‌روزه، ابهامی مهم را به نمونه‌ای واقع‌نما تبدیل کن و از واکنش مشتریان یاد بگیر."
+    },
+    "example": {
+      "en": "Will a buyer trust the preview enough to start setup?",
+      "fa": "آیا خریدار آن‌قدر به پیش‌نمایش اعتماد می‌کند که راه‌اندازی را شروع کند؟"
+    }
+  },
+  "stages": [
+    {
+      "level": 1,
+      "badge": {
+        "en": "The gist",
+        "fa": "خلاصه"
+      },
+      "title": {
+        "en": "Pick an uncertainty",
+        "fa": "یک ابهام انتخاب کن"
+      },
+      "body": {
+        "en": "Identify a consequential question the team can observe with a prototype.",
+        "fa": "یک سؤال اثرگذار پیدا کن که تیم بتواند با نمونه آن را بررسی کند."
+      },
+      "example": {
+        "en": "Will a buyer trust the preview enough to start setup?",
+        "fa": "آیا خریدار آن‌قدر به پیش‌نمایش اعتماد می‌کند که راه‌اندازی را شروع کند؟"
+      }
+    },
+    {
+      "level": 2,
+      "badge": {
+        "en": "Key ideas",
+        "fa": "ایده‌های اصلی"
+      },
+      "title": {
+        "en": "Map a narrow slice",
+        "fa": "بخشی محدود را ترسیم کن"
+      },
+      "body": {
+        "en": "Scope the sprint to a short segment of the customer journey.",
+        "fa": "اسپرینت را به بخش کوتاهی از مسیر مشتری محدود کن."
+      },
+      "example": {
+        "en": "Start when the customer opens the invitation and stop after the first report appears.",
+        "fa": "از باز شدن دعوت‌نامه شروع کن و با نمایش اولین گزارش تمام کن."
+      }
+    },
+    {
+      "level": 3,
+      "badge": {
+        "en": "Work through it",
+        "fa": "تمرین و بررسی"
+      },
+      "title": {
+        "en": "Generate and commit",
+        "fa": "گزینه بساز و انتخاب کن"
+      },
+      "body": {
+        "en": "Give the team time to sketch separately, then make an explicit choice and storyboard it.",
+        "fa": "به اعضای تیم فرصت بده جداگانه طرح بکشند. بعد انتخابی روشن کن و داستان‌تصویری آن را بساز."
+      },
+      "example": {
+        "en": "Choose the version where the preview appears before the import request.",
+        "fa": "نسخه‌ای را انتخاب کن که پیش‌نمایش قبل از درخواست ورود داده نشان داده می‌شود."
+      }
+    },
+    {
+      "level": 4,
+      "badge": {
+        "en": "The details",
+        "fa": "جزئیات"
+      },
+      "title": {
+        "en": "Prototype and observe",
+        "fa": "نمونه بساز و مشاهده کن"
+      },
+      "body": {
+        "en": "Prototype the key interactions and let participants work through them in a neutral interview.",
+        "fa": "تعامل‌های اصلی را نمونه‌سازی کن و بگذار شرکت‌کنندگان در مصاحبه‌ای بی‌طرفانه آن‌ها را انجام دهند."
+      },
+      "example": {
+        "en": "Observe whether the sample report answers the buyer’s first question unaided.",
+        "fa": "ببین گزارش نمونه بدون توضیح اضافه به اولین پرسش خریدار جواب می‌دهد یا نه."
+      }
+    },
+    {
+      "level": 5,
+      "badge": {
+        "en": "Advanced",
+        "fa": "پیشرفته"
+      },
+      "title": {
+        "en": "Decide the next investment",
+        "fa": "دربارهٔ سرمایه‌گذاری بعدی تصمیم بگیر"
+      },
+      "body": {
+        "en": "Separate what the sprint actually tested from questions that require a live or larger experiment.",
+        "fa": "روشن کن اسپرینت دقیقاً چه چیزی را آزموده و کدام پرسش‌ها به آزمایش زنده یا بزرگ‌تر نیاز دارند."
+      },
+      "example": {
+        "en": "Use the interviews to revise the preview, then measure setup completion in the live product.",
+        "fa": "برای بازبینی پیش‌نمایش از مصاحبه‌ها استفاده کن و سپس تکمیل راه‌اندازی را در محصول واقعی بسنج."
+      }
+    }
+  ],
+  "quotes": [],
+  "media": [],
+  "go": [
+    {
+      "url": "https://www.character.vc/sprint",
+      "label": {
+        "en": "Book information ↗",
+        "fa": "معرفی کتاب ↗"
+      }
+    }
+  ],
+  "recs": [
+    {
+      "pri": "b",
+      "t": {
+        "en": "Map and target",
+        "fa": "نقشه و نقطهٔ تمرکز"
+      },
+      "d": {
+        "en": "Target the moment between previewing a report and choosing to import records.",
+        "fa": "روی لحظهٔ بین دیدن پیش‌نمایش گزارش و تصمیم به ورود سوابق تمرکز کن."
+      }
+    },
+    {
+      "pri": "b",
+      "t": {
+        "en": "Decider",
+        "fa": "تصمیم‌گیرنده"
+      },
+      "d": {
+        "en": "Give each participant votes to mark useful details, then have the decider pick the concept to test.",
+        "fa": "به هر نفر رأی بده تا جزئیات مفید را علامت بزند. بعد تصمیم‌گیرنده طرح آزمایشی را انتخاب کند."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Dry run",
+        "fa": "اجرای آزمایشی"
+      },
+      "d": {
+        "en": "Have a teammate use the prototype with the actual interview prompts.",
+        "fa": "از همکار بخواه نمونه را دقیقاً با پرسش‌های مصاحبه امتحان کند."
+      }
+    },
+    {
+      "pri": "n",
+      "t": {
+        "en": "Patterns over anecdotes",
+        "fa": "الگوهای تکرارشونده"
+      },
+      "d": {
+        "en": "Compare how many participants missed the same data-use explanation.",
+        "fa": "مقایسه کن چند شرکت‌کننده توضیح یکسانی را دربارهٔ استفاده از داده ندیدند."
+      }
+    }
+  ],
+  "method": {
+    "en": "An editorial guide to selected ideas. The applications and examples illustrate ways to use them.",
+    "fa": "این راهنما به ایده‌هایی منتخب از کتاب می‌پردازد. کاربردها و مثال‌ها راه‌هایی برای استفاده از آن‌ها نشان می‌دهند."
+  },
+  "flow": {
+    "en": [
+      "Frame the challenge",
+      "Find and choose a solution",
+      "Make a realistic prototype",
+      "Learn from the test"
+    ],
+    "fa": [
+      "مسئله را صورت‌بندی کن",
+      "راه‌حل پیدا کن و انتخاب کن",
+      "نمونه‌ای واقع‌نما بساز",
+      "از آزمون یاد بگیر"
+    ]
+  }
+});
+</script>
+</body>
+</html>
