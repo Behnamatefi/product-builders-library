@@ -30,79 +30,121 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,200..700;1,6..72,200..700&family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/book.css">
 <style>
-/* atlas-only chrome: the graph owns the whole viewport under the bars */
-.atlas-head{max-width:1200px;margin:0 auto;padding:40px 24px 8px}
-.atlas-head h1{margin:0 0 10px;font-size:clamp(28px,4vw,44px);font-weight:300;letter-spacing:-.02em;line-height:1.08;color:var(--ink)}
-html[data-lang="en"] .atlas-head h1{font-family:Newsreader,"Times New Roman",serif;font-weight:300}
-.atlas-head .dek{margin:0 0 8px;font-size:15px;color:var(--mut);max-width:60ch}
-.atlas-hud{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut-soft);margin:0 0 4px}
+/* The map and its inspector have separate space at every viewport. */
+.atlas-head,.atlas-stage{width:min(100%,1440px);margin-inline:auto;padding-inline:clamp(16px,3vw,40px)}
+.atlas-head{padding-block:32px 16px}
+.atlas-head h1{margin:0 0 7px;font-size:clamp(29px,4vw,48px);font-weight:300;letter-spacing:-.02em;line-height:1.08;color:var(--ink)}
+html[data-lang="en"] .atlas-head h1{font-family:Newsreader,"Times New Roman",serif}
+.atlas-head .dek{margin:0;font-size:15px;color:var(--mut);max-width:65ch}
+.atlas-hud{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut-soft);margin:0 0 6px}
 html[data-lang="en"] .atlas-hud{font-family:var(--f-mono,'JetBrains Mono',monospace)}
-.atlas-stage{padding:8px clamp(16px,3vw,40px) 40px}
-/* pan-y, not none: one finger belongs to the page, so the map is no longer a
-   scroll trap. Node drags still work — .node sets touch-action:none. */
-#atlassvg{position:relative;display:block;width:100%;height:min(78vh,860px);min-height:480px;touch-action:pan-y;cursor:grab}
-#atlassvg:active{cursor:grabbing}
-#atlassvg text{pointer-events:none;user-select:none}
-/* cross-book relation hairlines. The map now opens undimmed, so 115 of these
-   are visible at once — they sit low enough to read as resting texture rather
-   than noise, and .hl still lifts the selected book's kin clear of it. */
-.xlink{fill:none;stroke:var(--line-strong);stroke-width:1;stroke-dasharray:2 5;opacity:.22}
-.xlink.hl{stroke:var(--sig);stroke-dasharray:none;opacity:.95;stroke-width:1.6}
-.xlink.dim{opacity:.07}
-/* an empty card would still paint a glass rectangle over the map */
-.detail:empty{display:none}
-
-/* ── SEARCH ─────────────────────────────────────────────────────────────────
-   Top-start, the slot the hint used to hold (the hint moves to bottom-start);
-   the camera cluster owns bottom-start's opposite corner and .greset the top
-   end. Sizing follows the existing control system — 40px pill, hairline. */
-.asearch{position:absolute;inset-inline-start:16px;top:16px;z-index:6;width:min(320px,46%)}
-.asearch .afield{display:flex;align-items:center;gap:8px;height:40px;padding:0 6px 0 12px;
-  background:var(--card);border:1px solid var(--line-strong);border-radius:9999px}
-html[dir="rtl"] .asearch .afield{padding:0 12px 0 6px}
-.asearch .afield:focus-within{border-color:var(--sig)}
-.asearch .aicon{width:15px;height:15px;flex:0 0 auto;color:var(--mut);stroke:currentColor;fill:none;stroke-width:2}
-.asearch input{flex:1 1 auto;min-width:0;border:0;background:transparent;color:var(--ink);font:inherit;font-size:14px;outline:0}
-.asearch input::-webkit-search-cancel-button{display:none}
-.asearch input::placeholder{color:var(--mut-soft)}
-.aclear{flex:0 0 auto;width:26px;height:26px;display:grid;place-items:center;border:0;border-radius:50%;
-  background:transparent;color:var(--mut);cursor:pointer;font:inherit;font-size:16px;line-height:1}
-.aclear:hover{background:var(--card2);color:var(--ink)}
-.alist{list-style:none;margin:6px 0 0;padding:6px;max-height:min(46vh,360px);overflow:auto;
-  background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-lg)}
-.alist li{display:flex;align-items:center;gap:9px;padding:8px 10px;border-radius:9px;cursor:pointer;font-size:13.5px;color:var(--ink)}
+.atlas-stage{padding-bottom:32px;--atlas-map-height:clamp(410px,calc(100svh - 380px),720px)}
+.atlas-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(264px,320px);gap:14px;align-items:start}
+.atlas-tools{display:flex;align-items:end;gap:12px;margin-bottom:12px}
+.atlas-tool{display:grid;gap:5px;flex:0 1 310px;min-width:0}
+.atlas-tool label{font-size:13px;font-weight:600;color:var(--mut)}
+.atlas-tool select,.afield{height:44px;background:var(--card);border:1px solid var(--line-strong);border-radius:10px}
+.atlas-tool select{width:100%;padding-inline:10px;font:inherit;font-size:14px;color:var(--ink);accent-color:var(--accent)}
+.asearch{position:relative;z-index:6}
+.afield{display:flex;align-items:center;gap:8px;padding-inline:11px 6px}
+.afield:focus-within{border-color:var(--sig)}
+.aicon{width:15px;height:15px;flex:0 0 auto;color:var(--mut);stroke:currentColor;stroke-width:2}
+.afield input{width:100%;min-width:0;border:0;background:transparent;color:var(--ink);font:inherit;font-size:14px;outline:0}
+.afield input::-webkit-search-cancel-button{display:none}
+.afield input::placeholder{color:var(--mut-soft)}
+.aclear{width:32px;height:32px;flex:none;border:0;border-radius:8px;background:transparent;color:var(--mut);cursor:pointer;font:inherit;font-size:20px}
+.aclear:hover{background:var(--card2)}
+.alist{position:absolute;inset-inline:0;top:100%;list-style:none;margin:6px 0 0;padding:5px;max-height:min(42vh,340px);overflow:auto;
+  background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow-lg)}
+.alist li{display:flex;align-items:center;gap:9px;min-height:44px;padding:6px 9px;border-radius:8px;cursor:pointer;font-size:13.5px;color:var(--ink)}
 .alist li[aria-selected="true"],.alist li:hover{background:var(--card2)}
-.alist li i{width:8px;height:8px;border-radius:2px;flex:0 0 auto}
-.alist .atxt{flex:1 1 auto;min-width:0}
-.alist .att{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.alist .asub{display:block;font-size:11.5px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em;text-transform:uppercase;font-size:10.5px}
-.alist .abadge{flex:0 0 auto;font-size:10px;color:var(--mut-soft);border:1px solid var(--line);border-radius:5px;padding:2px 5px}
-.alist .aempty{color:var(--mut);cursor:default;display:block}
-.alist .aempty:hover{background:transparent}
-/* the hint yields the top-start slot to search */
-.svgwrap .ghint{top:auto;bottom:16px}
-/* search emphasis is stroke + opacity, never a transform: the reduced-motion
-   block keeps those and suppresses transforms, so this reads the same in both */
-#atlassvg.searching .node:not(.qhit){opacity:.26}
-#atlassvg.searching .node.qhit circle{stroke:var(--sig);stroke-width:2.5}
-#atlassvg.searching .glink:not(.qhit){opacity:.08}
-#atlassvg.searching .xlink:not(.qhit){opacity:.05}
+.alist li i,.atlas-dot{width:8px;height:8px;border-radius:50%;flex:none;background:var(--category-color,var(--sig))}
+.alist .atxt{flex:1;min-width:0}
+.alist .att,.alist .asub{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.alist .asub,.alist .abadge{font-size:11px;color:var(--mut)}
+.alist .aempty{color:var(--mut);cursor:default}
 .vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-@media(max-width:720px){ .asearch{inset-inline:16px;width:auto} }
-/* atlas detail card: close control + "open the book" pill */
-.detail{padding-top:18px}
-.dclose{position:absolute;top:10px;inset-inline-end:10px;width:28px;height:28px;display:grid;place-items:center;
-  border:0;border-radius:50%;background:transparent;color:var(--mut);font:inherit;font-size:18px;line-height:1;cursor:pointer;
-  transition:background var(--d1) var(--ease),color var(--d1) var(--ease)}
-.dclose:hover{background:var(--card2);color:var(--ink)}
-.detail .dgo{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-size:14px;font-weight:500;
-  text-decoration:none;background:var(--accent);color:var(--accent-ink);border-radius:9999px;padding:9px 18px;
-  transition:transform var(--d1) var(--ease-out),background var(--d1) var(--ease)}
-.detail .dgo:active{transform:scale(.97)}
-.detail .dglist{display:flex;flex-direction:column;gap:2px;margin-top:8px}
-.detail .dglist a{font-size:14px;color:var(--ink);text-decoration:none;padding:7px 10px;border-radius:8px}
-.detail .dglist a:hover{background:var(--card2)}
+
+#atlassvg{display:block;width:100%;height:var(--atlas-map-height);touch-action:pan-y;cursor:grab}
+#atlassvg:active{cursor:grabbing}
+#atlassvg text{user-select:none;pointer-events:none}
+#atlassvg .nlab{text-anchor:middle}
+#atlassvg .ncore .nlab{font-weight:600}
+#atlassvg .node{transition:opacity 180ms ease-out;-webkit-tap-highlight-color:transparent}
+#atlassvg .node.dim{opacity:.12}
+#atlassvg .node.dim .nlab{opacity:0}
+#atlassvg .node .hit{fill:transparent;stroke:none;pointer-events:all}
+#atlassvg .node:focus-visible .dot,#atlassvg .node.sel .dot{stroke:var(--ink);stroke-width:3}
+#atlassvg .node:not(.ncore):not(.in-category):not(.qhit) .nlab{opacity:0}
+#atlassvg .node:not(.dim):is(.ncore,.in-category,.qhit) .nlab{pointer-events:visiblePainted;cursor:pointer}
+#atlassvg .node:not(.dim):is(.hover,:focus-visible,.sel) .nlab{opacity:1!important}
+#atlassvg.searching .node:not(.qhit){opacity:.22}
+#atlassvg.searching .node.qhit{opacity:1}
+#atlassvg.searching .node.qhit .dot{stroke:var(--sig);stroke-width:2.5}
+#atlassvg.searching .node.qhit .nlab{opacity:1}
+.xlink{fill:none;stroke:var(--line-strong);stroke-width:1;stroke-dasharray:2 5;opacity:.15}
+.xlink.hl{stroke:var(--sig);opacity:.65;stroke-width:1.4}
+.xlink.dim,#atlassvg.searching :is(.xlink,.glink):not(.qhit){opacity:.05}
+.glink.dim{opacity:.1}
+.atlas-map .gzoom{flex-direction:row;bottom:12px;inset-inline-start:12px}
+.atlas-map .gzoom button{width:44px;height:44px}
+.atlas-map .greset{inset-inline-end:12px;top:12px;min-height:36px;font-size:12px}
+.atlas-map .ghint{inset:auto 12px 12px auto;inset-inline-start:auto;inset-inline-end:12px;text-align:end;max-width:calc(100% - 194px)}
+
+.atlas-side{min-width:0;display:grid;gap:10px;align-content:start}
+.atlas-inspector,.atlas-shelf{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:16px}
+.atlas-side h2{display:block;border:0;background:transparent;color:var(--ink);padding:0}
+.atlas-side h2::after{content:none}
+.atlas-inspector h2{margin:4px 0 0;font-size:clamp(19px,2vw,24px);line-height:1.24;overflow-wrap:anywhere}
+.atlas-inspector p{margin:10px 0 0;color:var(--mut);font-size:14px;line-height:1.5}
+.atlas-inspector .atlas-meta{margin-top:5px;font-size:12px}
+.atlas-kicker{display:flex;align-items:center;gap:7px;color:var(--mut);font-size:12px}
+.atlas-actions{display:flex;align-items:start;gap:9px;flex-wrap:wrap;margin-top:12px}
+.atlas-open{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 15px;
+  border-radius:8px;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-size:14px;font-weight:600}
+.atlas-open:hover{filter:brightness(.94)}
+.atlas-open:active{transform:translateY(1px)}
+.atlas-open .atlas-arrow{font-size:17px}
+[dir="rtl"] .atlas-arrow{transform:scaleX(-1)}
+.atlas-shelf h2{margin:0 0 6px;font-size:14px}
+.atlas-booklist{list-style:none;padding:0;margin:0}
+.atlas-booklist button{display:block;width:100%;min-height:44px;text-align:start;padding:7px 8px;border:0;
+  border-radius:7px;background:transparent;color:var(--ink);font:inherit;font-size:13.5px;cursor:pointer}
+.atlas-booklist button:hover,.atlas-booklist button[aria-pressed="true"]{background:var(--card2)}
+.atlas-booklist button[aria-pressed="true"]{box-shadow:inset 2px 0 var(--category-color,var(--sig));font-weight:600}
+[dir="rtl"] .atlas-booklist button[aria-pressed="true"]{box-shadow:inset -2px 0 var(--category-color,var(--sig))}
+.atlas-booklist button span{display:block;color:var(--mut);font-size:11.5px;font-weight:400}
+.atlas-booklist .category-row{display:grid;grid-template-columns:8px minmax(0,1fr) auto;align-items:center;gap:8px}
+.atlas-booklist .category-row .category-name{font:inherit;color:inherit}
+.atlas-booklist .category-row .category-count{font-variant-numeric:tabular-nums}
+.atlas-side.is-empty .atlas-shelf{max-height:var(--atlas-map-height);overflow:auto}
+.atlas-stage :focus-visible{outline:2px solid var(--sig);outline-offset:2px}
+.atlas-map,.atlas-open{scroll-margin-block:72px 16px}
+.atlas-map.expanded{display:grid;grid-template-columns:minmax(0,1fr) minmax(264px,320px);background:var(--bg)}
+.atlas-map.expanded .atlas-surface{min-height:0}
+.atlas-map.expanded .atlas-side{overflow:auto;align-content:start;padding:12px}
+.atlas-surface{position:relative;min-width:0}
+@media(max-width:840px){
+  .atlas-layout,.atlas-map.expanded{grid-template-columns:minmax(0,1fr)}
+  .atlas-map.expanded{grid-template-rows:minmax(0,1fr) auto}
+  .atlas-map.expanded #atlassvg{height:100%;min-height:0}
+  .atlas-map.expanded .atlas-side{max-height:38dvh}
+  .atlas-map.expanded .atlas-side.is-empty{display:none}
+  .atlas-head{padding-top:22px}
+  #atlassvg{height:clamp(300px,48svh,490px)}
+  .atlas-side.is-empty{display:none}
+  .asearch .alist{width:max(100%,min(280px,86vw))}
+}
+@media(max-width:460px){
+  .atlas-tools{gap:8px}
+  .atlas-tool:first-child{flex:1.05}
+  .atlas-tool:last-child{flex:1}
+  .atlas-map .ghint{display:none}
+  .atlas-inspector,.atlas-shelf{padding:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  #atlassvg .node,.atlas-open{transition:none}
+}
 </style>
 </head>
 <body>
@@ -136,27 +178,46 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
   <div class="atlas-head">
     <p class="atlas-hud" id="atlasCounts" aria-hidden="true"></p>
     <h1><span data-only="en">Every book, one map.</span><span data-only="fa">همهٔ کتاب‌ها، یک نقشه.</span></h1>
-    <p class="dek"><span data-only="en">Search for a title, select a book to explore it, or follow a dashed line to a related book in another group.</span><span data-only="fa">عنوانی را جست‌وجو کن، کتابی را برای مرور انتخاب کن یا خط‌چین را تا کتابی مرتبط در گروهی دیگر دنبال کن.</span></p>
+    <p class="dek"><span data-only="en">Choose a category or search by title. Select a book to see where it fits and open its reading guide.</span><span data-only="fa">دسته‌ای را انتخاب کن یا نام کتاب را جست‌وجو کن. با انتخاب کتاب، جای آن را روی نقشه ببین و راهنمای خواندنش را باز کن.</span></p>
   </div>
 
-  <div class="atlas-stage">
-    <div class="svgwrap">
-      <svg id="atlassvg" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Atlas of all books"></svg>
-      <div class="asearch" id="asearch">
+  <main class="atlas-stage">
+    <div class="atlas-tools">
+      <div class="atlas-tool asearch" id="asearch">
+        <label for="qin" id="searchLabel"><span data-only="en">Search the Atlas</span><span data-only="fa">جست‌وجو در اطلس</span></label>
         <div class="afield">
-          <svg class="aicon" viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+          <svg class="aicon" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
           <input id="qin" type="search" dir="auto" autocomplete="off" spellcheck="false" enterkeyhint="go"
                  role="combobox" aria-expanded="false" aria-controls="qlist" aria-autocomplete="list">
           <button class="aclear" id="qclear" type="button" hidden>×</button>
         </div>
-        <ul class="alist" id="qlist" role="listbox" hidden></ul>
+        <ul class="alist" id="qlist" role="listbox" aria-labelledby="searchLabel" hidden></ul>
+        <p class="vh" id="qstatus" aria-live="polite" aria-atomic="true"></p>
       </div>
-      <p class="vh" id="qstatus" aria-live="polite" aria-atomic="true"></p>
-      <div class="ghint" id="ghint"></div>
-      <button class="greset" id="greset"></button>
-      <aside class="detail" id="detailHost" aria-live="polite"></aside>
+      <div class="atlas-tool">
+        <label for="category"><span data-only="en">Category</span><span data-only="fa">دسته‌بندی</span></label>
+        <select id="category"></select>
+      </div>
     </div>
-  </div>
+
+    <div class="atlas-layout" id="atlasLayout">
+      <div class="svgwrap atlas-map" id="atlasMap">
+        <div class="atlas-surface">
+          <p class="vh" id="mapHelp"><span data-only="en">Use the arrow keys to move through nodes. Press Enter to select a category or book.</span><span data-only="fa">با کلیدهای جهت‌نما بین گره‌ها حرکت کن و با اینتر دسته یا کتاب را انتخاب کن.</span></p>
+          <svg id="atlassvg" preserveAspectRatio="xMidYMid meet" role="group" aria-describedby="mapHelp"></svg>
+          <div class="ghint" id="ghint"></div>
+          <button class="greset" id="greset" type="button"></button>
+        </div>
+      </div>
+      <aside class="atlas-side is-empty" id="atlasSide">
+        <section class="atlas-inspector" id="detailHost" aria-live="polite" hidden></section>
+        <section class="atlas-shelf" aria-labelledby="shelfTitle">
+          <h2 id="shelfTitle"></h2>
+          <ul class="atlas-booklist" id="atlasBooks"></ul>
+        </section>
+      </aside>
+    </div>
+  </main>
 </div>
 
 <script src="assets/atlas.js"></script>
@@ -173,12 +234,24 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
 
   var A = window.ATLAS || { groups: [], books: [], relations: [] };
   document.getElementById('atlasCounts').innerHTML =
-    '<span data-only="en">Atlas // ' + A.books.length + ' books // ' + A.groups.length + ' groups</span>'
+    '<span data-only="en">Atlas // ' + A.books.length + ' books // ' + A.groups.length + ' categories</span>'
     + '<span data-only="fa">اطلس // ' + faDigits(A.books.length) + ' کتاب // '
-    + faDigits(A.groups.length) + ' گروه</span>';
+    + faDigits(A.groups.length) + ' دسته</span>';
   var svg = document.getElementById('atlassvg');
-  var wrap = svg.parentNode;
-  var nodes = [], links = [], xlinks = [], sel = null;
+  var wrap = document.getElementById('atlasMap');
+  var layout = document.getElementById('atlasLayout');
+  var side = document.getElementById('atlasSide');
+  var categoryControl = document.getElementById('category');
+  var inspector = document.getElementById('detailHost');
+  var shelfTitle = document.getElementById('shelfTitle');
+  var bookList = document.getElementById('atlasBooks');
+  var categories = new Map(A.groups.map(function(group){ return [group.num, { group:group, books:[] }]; }));
+  A.books.forEach(function(book){ categories.get(book.groupNum).books.push(book); });
+
+  var nodes = [], links = [], xlinks = [], sel = null, activeGroup = null;
+  var shelfGroup = null, shelfLanguage = null;
+  var graphFocus = null;
+  var mobile = matchMedia('(max-width: 840px)');
 
   /* physics + drag + camera all live in assets/graph-camera.js, shared with the
      per-book graphs. Only the layout, the markup and the selection logic below
@@ -186,12 +259,18 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
   var G = GraphCamera.create({
     svg: svg, host: wrap,
     physics: { K_LINK:0.026, K_HOME:0.014, K_REPEL:190, VMAX:10, PAD:38 },
-    camera:  { minK:1, maxK:8 },
+    camera:  { minK:1, maxK:8, animateFit:true },
     curv:    { glink:0.10, rel:0.14, xlink:0.22 },
     onTap:   function(id){ selectNode(id); },
-    onBgTap: function(){ deselect(); },
     onEngage: chrome,
-    onExpand: chrome
+    onExpand: function(expanded){
+      if(expanded) wrap.appendChild(side);
+      else layout.appendChild(side);
+      chrome();
+    },
+    onResize: function(){
+      if(activeGroup !== null) fitCategory(true);
+    }
   });
 
   function byId(id){ return G.byId(id); }
@@ -208,7 +287,7 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
       var gx = cx + Math.cos(a)*Rx, gy = cy + Math.sin(a)*Ry;
       nodes.push({ id:'g_'+g.num, kind:'hub', varc:g.varc, r:26, x:gx, y:gy, label:g.name, g:g });
       seen['g_'+g.num] = 1;
-      var mine = A.books.filter(function(b){ return b.groupNum===g.num; });
+      var mine = categories.get(g.num).books;
       var span = Math.PI * (mine.length > 3 ? Math.min(1, 0.62 * (mine.length - 1) / 3) : 0.44);
       var radius = 130 + Math.max(0, mine.length - 5) * 18;
       mine.forEach(function(b, j){
@@ -226,7 +305,7 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
        independently of it; the viewBox is derived from this by the module. */
     var mnX=1e9,mnY=1e9,mxX=-1e9,mxY=-1e9;
     nodes.forEach(function(n){
-      var hw = n.kind==='hub' ? 84 : 66, below = n.r + 22;
+      var hw = 100, below = n.r + 38;
       mnX=Math.min(mnX,n.x-Math.max(n.r,hw)); mxX=Math.max(mxX,n.x+Math.max(n.r,hw));
       mnY=Math.min(mnY,n.y-n.r); mxY=Math.max(mxY,n.y+below);
     });
@@ -235,37 +314,80 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
     draw();
   }
 
-  function shortTitle(n){
-    var t = TX(n.label);
-    return t.length > 26 ? t.slice(0, 24) + '…' : t;
+  function labelLines(title){
+    var words = title.split(/\s+/);
+    var lines = [''];
+    words.forEach(function(word){
+      var last = lines.length - 1;
+      if(lines[last] && lines[last].length+word.length>22) lines.push(word);
+      else lines[last] += (lines[last] ? ' ' : '') + word;
+    });
+    if(lines.length>2) lines[1] += '…';
+    return lines.slice(0,2);
+  }
+  function mapLabels(n){
+    var hub = n.kind==='hub';
+    var font = hub ? 18 : 12;
+    var lines = labelLines(TX(n.label));
+    return '<text class="nlab" font-size="'+font+'" font-weight="'+(hub?'600':'500')+'" fill="var(--ink)">'
+      + lines.map(function(line,i){ return '<tspan x="0" y="'+(n.r+font+3+i*(font+3))+'">'+esc(line)+'</tspan>'; }).join('')
+      + '</text>';
   }
   function draw(){
     var xl='', ln='', nd='';
     xlinks.forEach(function(l,i){ xl += '<path class="xlink" data-i="'+i+'" data-s="'+l.s+'" data-t="'+l.t+'"/>'; });
     links.forEach(function(l){ ln += '<path class="glink" data-s="'+l.s+'" data-t="'+l.t+'" stroke="var(--line)" stroke-width="1.4"/>'; });
     nodes.forEach(function(n){
-      var fs = n.kind==='hub' ? 15 : 11.5;
-      /* the halo lives in book.css so it can be divided by the camera scale */
-      var lab = '<text class="nlab" text-anchor="middle" y="'+(n.r+(n.kind==='hub'?20:15))+'" font-size="'+fs+'" font-weight="'+(n.kind==='hub'?'500':'400')+'" fill="var(--ink)">'+esc(shortTitle(n))+'</text>';
-      var inside = n.kind==='hub'
+      var hub = n.kind==='hub';
+      var inside = hub
         ? '<text text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="600" fill="var(--cink-'+String(n.varc).replace('--c-','')+', var(--bg))">'+(LANG==='fa'?faDigits(n.g.num):n.g.num)+'</text>'
         : '';
-      nd += '<g class="node'+(n.kind==='hub'?' ncore':'')+'" data-id="'+n.id+'" tabindex="0" role="button" aria-label="'+esc(TX(n.label))+'"><g class="ns">'
-        + '<circle r="'+n.r+'" fill="var('+n.varc+')" fill-opacity="'+(n.kind==='book'?0.9:1)+'" stroke="var(--bg2)" stroke-width="2"/>'
-        + inside + lab + '</g></g>';
+      var label = hub ? (LANG==='fa'?'دسته‌بندی ':'Category ') + TX(n.label) : TX(n.label);
+      nd += '<g class="node'+(hub?' ncore':'')+'" data-id="'+n.id+'" tabindex="-1" role="button" aria-pressed="false" aria-label="'+esc(label)+'"><g class="ns">'
+        + '<circle class="hit" r="'+(n.r+9)+'"/>'
+        + '<circle class="dot" r="'+n.r+'" fill="var('+n.varc+')" fill-opacity="'+(hub?1:0.9)+'" stroke="var(--bg2)" stroke-width="2"/>'
+        + inside + mapLabels(n) + '</g></g>';
     });
     /* G.layer, never svg.innerHTML — the latter would delete the camera group */
-    G.layer.innerHTML = '<g id="gx">'+xl+'</g><g id="glinks">'+ln+'</g><g id="grel"></g><g id="gnodes">'+nd+'</g>';
+    G.layer.innerHTML = '<g id="gx">'+xl+'</g><g id="glinks">'+ln+'</g><g id="gnodes">'+nd+'</g>';
     G.indexElements();
     G.paint();
   }
 
-  /* node affordances the camera module does not own. Delegated rather than
-     bound per node: at 77 nodes the old code attached 385 listeners and
-     re-attached them on every redraw. */
+  function categoryIds(number){
+    return ['g_'+number].concat(categories.get(number).books.map(function(b){ return 'b_'+b.slug; }));
+  }
+
+  function focusFrame(){
+    return activeGroup === null
+      ? A.groups.map(function(group){ return 'g_'+group.num; })
+      : categoryIds(activeGroup);
+  }
+
+  function focusGraph(id, moveFocus){
+    var frame = focusFrame();
+    graphFocus = frame.indexOf(id)>=0 ? id : frame[0];
+    svg.querySelectorAll('.node').forEach(function(el){
+      var on = el.dataset.id===graphFocus;
+      el.setAttribute('tabindex',on?'0':'-1');
+      if(on && moveFocus) el.focus({preventScroll:true});
+    });
+  }
+
   svg.addEventListener('keydown', function(e){
-    var el = e.target.closest && e.target.closest('.node'); if(!el) return;
-    if(e.key==='Enter'||e.key===' '){ e.preventDefault(); selectNode(el.getAttribute('data-id')); }
+    var el = e.target.closest('.node'); if(!el) return;
+    if(e.key==='Enter'||e.key===' '){
+      e.preventDefault();
+      selectNode(el.dataset.id);
+      return;
+    }
+    var direction = {ArrowUp:-1, ArrowDown:1, ArrowLeft:LANG==='fa'?1:-1, ArrowRight:LANG==='fa'?-1:1}[e.key];
+    if(!direction) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    var frame = focusFrame();
+    var index = frame.indexOf(el.dataset.id);
+    focusGraph(frame[(index+direction+frame.length)%frame.length],true);
   });
   svg.addEventListener('pointerover', function(e){
     var el = e.target.closest && e.target.closest('.node'); if(!el) return;
@@ -278,92 +400,146 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
     el.classList.remove('hover');
   });
 
-  /* ── selection: highlight kin, show the reading card ── */
-  function relatedOf(n){
-    var ids=[];
-    if(n.kind==='hub'){
-      nodes.forEach(function(o){ if(o.kind==='book'&&o.b.groupNum===n.g.num) ids.push(o.id); });
-    } else {
-      ids.push('g_'+n.b.groupNum);
-      xlinks.forEach(function(l){
-        if(l.s===n.id) ids.push(l.t);
-        if(l.t===n.id) ids.push(l.s);
-      });
-    }
-    return ids;
+  function fitCategory(instant){
+    var ids = categoryIds(activeGroup);
+    var left = Infinity, top = Infinity, right = -Infinity, bottom = -Infinity;
+    ids.forEach(function(id){
+      var node = byId(id);
+      var box = svg.querySelector('[data-id="'+id+'"] .ns').getBBox();
+      left = Math.min(left,node.x+box.x);
+      top = Math.min(top,node.y+box.y);
+      right = Math.max(right,node.x+box.x+box.width);
+      bottom = Math.max(bottom,node.y+box.y+box.height);
+    });
+    G.fitBounds({x:left,y:top,w:right-left,h:bottom-top}, {padding:40,instant:instant});
   }
+
+  function renderSelection(n){
+    var ids = new Set(n ? categoryIds(activeGroup) : []);
+    svg.querySelectorAll('.node').forEach(function(el){
+      var id = el.dataset.id;
+      el.classList.toggle('sel',id===sel);
+      el.classList.toggle('in-category',ids.has(id));
+      el.classList.toggle('dim',!!n && !ids.has(id));
+      el.setAttribute('aria-pressed',String(id===sel));
+    });
+    svg.querySelectorAll('.xlink').forEach(function(el){
+      var linked = el.dataset.s===sel || el.dataset.t===sel;
+      el.classList.toggle('hl',linked);
+      el.classList.toggle('dim',!!n && !linked);
+    });
+    svg.querySelectorAll('.glink').forEach(function(el){
+      el.classList.toggle('dim',!!n && !ids.has(el.dataset.s));
+    });
+  }
+
   function selectNode(id, instant){
-    var n=byId(id); if(!n) return; sel=id;
-    svg.querySelectorAll('.node').forEach(function(g){ g.classList.toggle('sel', g.getAttribute('data-id')===id); });
-    var el=svg.querySelector('.node[data-id="'+id+'"]'); if(el&&el.parentNode) el.parentNode.appendChild(el);
-    var rel=relatedOf(n), keep={}; keep[id]=1; rel.forEach(function(r){ keep[r]=1; });
-    svg.querySelectorAll('.node').forEach(function(g){
-      var nid=g.getAttribute('data-id');
-      g.classList.toggle('dim', !keep[nid]);
-      g.classList.toggle('hl', !!keep[nid] && nid!==id);
-    });
-    svg.querySelectorAll('.xlink').forEach(function(l){
-      var on = l.getAttribute('data-s')===id || l.getAttribute('data-t')===id;
-      l.classList.toggle('hl', on);
-      l.classList.toggle('dim', !on);
-    });
-    svg.querySelectorAll('.glink').forEach(function(l){
-      var on = keep[l.getAttribute('data-s')] && keep[l.getAttribute('data-t')];
-      l.classList.toggle('dim', !on);
-    });
-    /* relation connectors draw from the selection */
-    var g=svg.querySelector('#grel'), html='';
-    rel.forEach(function(rid){
-      var b=byId(rid); if(!b) return;
-      var d=G.linkPath(n,b,0.14), len=Math.hypot(b.x-n.x,b.y-n.y)*1.5;
-      html+='<path class="rel'+(instant?'':' draw')+'" data-s="'+n.id+'" data-t="'+rid+'" style="--len:'+len.toFixed(0)+'" stroke-width="1.8" d="'+d+'"/>';
-    });
-    g.innerHTML=html;
-    G.indexElements();          /* the new .rel paths must follow the sim too */
-    renderDetail(n);
-  }
-  /* clearing the selection was impossible before: the background click
-     re-selected, and there was no Escape handler on this page at all */
-  function deselect(){
-    sel=null;
-    svg.querySelectorAll('.node').forEach(function(g){ g.classList.remove('sel','dim','hl'); });
-    svg.querySelectorAll('.xlink,.glink').forEach(function(l){ l.classList.remove('dim','hl'); });
-    var g=svg.querySelector('#grel'); if(g) g.innerHTML='';
-    G.indexElements();
-    renderDetail(null);
-  }
-  function renderDetail(n){
-    var host=document.getElementById('detailHost'), html='';
-    /* no selection = no card. The empty card would otherwise still paint a
-       glass rectangle over the map (border + padding + background). */
-    if(!n){ host.innerHTML=''; host.classList.remove('pop'); return; }
-    if(n.kind==='hub'){
-      var mine=A.books.filter(function(b){ return b.groupNum===n.g.num; });
-      html='<div class="dkick"><i style="background:var('+n.varc+')"></i>'
-        +(LANG==='fa'?'گروهِ '+faDigits(n.g.num):'Group '+('0'+n.g.num).slice(-2))+'</div>'
-        +'<h4>'+esc(TX(n.g.name))+'</h4>'
-        +'<div class="drow"><div class="dlab">'+(LANG==='fa'?faDigits(mine.length)+' کتاب':mine.length+' books')+'</div>'
-        +'<div class="dglist">'+mine.map(function(b){
-          return '<a href="'+encodeURI(b.folder+'/'+b.slug+'.html')+'">'+esc(TX(b.book))+'</a>';
-        }).join('')+'</div></div>';
-    } else {
-      var b=n.b;
-      html='<div class="dkick"><i style="background:var('+n.varc+')"></i>'
-        +esc(TX(b.group))+' · '+esc(TX(b.published))+'</div>'
-        +'<h4>'+esc(TX(b.book))+'</h4>'
-        +'<div class="drow"><div class="dlab">'+(LANG==='fa'?'ایدهٔ مرکزی':'Core idea')+'</div>'
-        +'<div class="dtxt">'+esc(TX(b.summary||b.coreLine))+'</div></div>'
-        +'<a class="dgo" href="'+encodeURI(b.folder+'/'+b.slug+'.html')+'">'
-        +(LANG==='fa'?'بازکردنِ کتاب':'Open the book')+'</a>';
+    var n = byId(id); if(!n) return;
+    if(!instant && qin.value) clearSearch();
+    sel = id;
+    activeGroup = n.kind==='hub' ? n.g.num : n.b.groupNum;
+    categoryControl.value = String(activeGroup);
+    renderSelection(n);
+    focusGraph(id,false);
+    renderInspector(n);
+    if(G.isExpanded()) G.syncStage();
+    fitCategory(instant);
+    if(!instant && n.kind==='book' && mobile.matches && !G.isExpanded()){
+      var open = inspector.querySelector('.atlas-open');
+      var bounds = open.getBoundingClientRect();
+      if(bounds.top<72) wrap.scrollIntoView({block:'start'});
+      else if(bounds.bottom>window.innerHeight) open.scrollIntoView({block:'nearest'});
     }
-    /* the card floats over ~42% of the map with nothing to move it aside, so it
-       needs its own dismissal, not just Escape */
-    html += '<button type="button" class="dclose" id="dclose" aria-label="'
-      + (LANG==='fa'?'بستن':'Close') + '" title="' + (LANG==='fa'?'بستن':'Close') + '">×</button>';
-    host.innerHTML=html;
-    document.getElementById('dclose').addEventListener('click', deselect);
-    host.classList.remove('pop'); void host.offsetWidth; host.classList.add('pop');
   }
+
+  function showOverview(){
+    if(qin.value) clearSearch();
+    sel = null;
+    activeGroup = null;
+    categoryControl.value = '';
+    renderSelection(null);
+    focusGraph(graphFocus,false);
+    renderInspector(null);
+    if(G.isExpanded()) G.syncStage();
+    G.fit();
+  }
+
+  function countBooks(n){
+    return LANG==='fa' ? faDigits(n)+' کتاب' : n+(n===1?' book':' books');
+  }
+
+  function renderCategoryOptions(){
+    categoryControl.innerHTML = '<option value="">'+(LANG==='fa'?'همهٔ دسته‌ها':'All categories')+'</option>'
+      + A.groups.map(function(g){
+        return '<option value="'+g.num+'">'+esc(TX(g.name))+'</option>';
+      }).join('');
+    categoryControl.value = activeGroup===null ? '' : String(activeGroup);
+  }
+
+  function renderInspector(n){
+    var category = n && categories.get(activeGroup);
+    side.classList.toggle('is-empty',!n);
+    inspector.hidden = !n;
+    if(!n){
+      inspector.innerHTML = '';
+      if(shelfGroup===null && shelfLanguage===LANG) return;
+      shelfGroup = null;
+      shelfLanguage = LANG;
+      shelfTitle.textContent = LANG==='fa' ? 'دسته‌بندی کتاب‌ها' : 'Categories';
+      bookList.innerHTML = A.groups.map(function(group){
+        return '<li><button type="button" class="category-row" data-category="'+group.num+'">'
+          + '<span class="atlas-dot" style="--category-color:var('+group.varc+')" aria-hidden="true"></span>'
+          + '<span class="category-name">'+esc(TX(group.name))+'</span>'
+          + '<span class="category-count">'+countBooks(categories.get(group.num).books.length)+'</span>'
+          + '</button></li>';
+      }).join('');
+      return;
+    }
+
+    var groupName = esc(TX(category.group.name));
+    side.style.setProperty('--category-color','var('+category.group.varc+')');
+    var marker = '<div class="atlas-kicker"><span class="atlas-dot" aria-hidden="true"></span>';
+    if(n.kind==='hub'){
+      inspector.innerHTML = marker+countBooks(category.books.length)+'</div><h2>'+groupName+'</h2>';
+    } else {
+      var book = n.b;
+      var authorYear = [TX(book.author),TX(book.published)].filter(Boolean).map(esc).join(' · ');
+      inspector.innerHTML = marker+groupName+'</div><h2>'+esc(TX(book.book))+'</h2>'
+        + (authorYear ? '<p class="atlas-meta">'+authorYear+'</p>' : '')
+        + '<div class="atlas-actions"><a class="atlas-open" href="'+esc(encodeURI(book.folder+'/'+book.slug+'.html'))+'">'
+        + (LANG==='fa'?'باز کردن صفحهٔ کتاب':'Open book')
+        + '<span class="atlas-arrow" aria-hidden="true">→</span></a></div>'
+        + '<p class="atlas-summary">'+esc(TX(book.summary||book.coreLine))+'</p>';
+    }
+    if(shelfGroup!==activeGroup || shelfLanguage!==LANG){
+      shelfGroup = activeGroup;
+      shelfLanguage = LANG;
+      shelfTitle.textContent = (LANG==='fa' ? 'کتاب‌های این دسته' : 'Books in this category') + ' · ' + countBooks(category.books.length);
+      bookList.innerHTML = category.books.map(function(book){
+        return '<li><button type="button" data-book="'+book.slug+'" aria-pressed="false">'
+          + esc(TX(book.book)) + (book.author?'<span>'+esc(TX(book.author))+'</span>':'') + '</button></li>';
+      }).join('');
+    }
+    bookList.querySelectorAll('button').forEach(function(button){
+      button.setAttribute('aria-pressed',String(sel==='b_'+button.dataset.book));
+    });
+  }
+
+  categoryControl.addEventListener('change',function(){
+    if(categoryControl.value) selectNode('g_'+categoryControl.value);
+    else showOverview();
+  });
+
+  bookList.addEventListener('click',function(e){
+    var button = e.target.closest('button');
+    if(!button) return;
+    if(button.dataset.book) selectNode('b_'+button.dataset.book);
+    else {
+      var id = 'g_'+button.dataset.category;
+      selectNode(id);
+      if(e.detail===0) focusGraph(id,true);
+    }
+  });
 
   /* ── SEARCH ───────────────────────────────────────────────────────────────
      59 books had no findability at all. Both languages are indexed at once, so
@@ -398,14 +574,15 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
   function buildIndex(){
     INDEX = [];
     A.groups.forEach(function(g){
-      INDEX.push({ id:'g_'+g.num, kind:'hub', varc:g.varc, title:g.name,
-        sub:{ en:'Group '+('0'+g.num).slice(-2), fa:'گروهِ '+faDigits(g.num) },
+      INDEX.push({ id:'g_'+g.num, varc:g.varc, title:g.name, titles:[norm(g.name.en),norm(g.name.fa)],
+        sub:{ en:categories.get(g.num).books.length+' books', fa:faDigits(categories.get(g.num).books.length)+' کتاب' },
         t: keys(g.name.en)+' '+keys(g.name.fa), m:'', d:'' });
     });
     A.books.forEach(function(b){
       var au = b.author || {en:'',fa:''};
-      INDEX.push({ id:'b_'+b.slug, kind:'book', varc:(A.groups.filter(function(g){return g.num===b.groupNum;})[0]||{}).varc,
-        title:b.book, sub:{ en:TXof(b.group,'en')+' · '+TXof(b.published,'en'), fa:TXof(b.group,'fa')+' · '+TXof(b.published,'fa') },
+      INDEX.push({ id:'b_'+b.slug, varc:categories.get(b.groupNum).group.varc,
+        title:b.book, titles:[norm(b.book.en),norm(b.book.fa)],
+        sub:{ en:TXof(b.group,'en')+' · '+TXof(b.published,'en'), fa:TXof(b.group,'fa')+' · '+TXof(b.published,'fa') },
         t: keys(b.book.en)+' '+keys(b.book.fa),
         /* the slug sits with the title-adjacent fields, not the summary: it is
            the title in URL form, and it carries what a censored title cannot —
@@ -418,7 +595,8 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
   function TXof(o,l){ return o==null?'':(typeof o==='string'?o:o[l]); }
 
   function search(q){
-    var toks = norm(q).split(' ').filter(Boolean);
+    var query = norm(q);
+    var toks = query.split(' ').filter(Boolean);
     if(!toks.length) return [];
     var out = [];
     INDEX.forEach(function(e){
@@ -427,7 +605,8 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
       var t0 = toks[0], rank;
       /* a title word starting with the first token beats one that merely
          contains it, which beats an author/group hit, which beats a summary hit */
-      if(e.t.indexOf(t0)===0 || e.t.indexOf(' '+t0)>=0) rank = 0;
+      if(e.titles.includes(query)) rank = -1;
+      else if(e.t.indexOf(t0)===0 || e.t.indexOf(' '+t0)>=0) rank = 0;
       else if(e.t.indexOf(t0)>=0) rank = 1;
       else if(e.m.indexOf(t0)>=0) rank = 2;
       else rank = 3;
@@ -437,7 +616,7 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
     return out;
   }
 
-  var qin=document.getElementById('qin'), qlist=document.getElementById('qlist'),
+  var searchBox=document.getElementById('asearch'), qin=document.getElementById('qin'), qlist=document.getElementById('qlist'),
       qclear=document.getElementById('qclear'), qstatus=document.getElementById('qstatus');
   var results=[], active=-1, statusTimer=null;
 
@@ -445,13 +624,8 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
     var q = qin.value;
     qclear.hidden = !q;
     results = search(q); active = -1;
-    if(!q){
-      svg.classList.remove('searching');
-      svg.querySelectorAll('.qhit').forEach(function(el){ el.classList.remove('qhit'); });
-      qlist.hidden = true; qlist.innerHTML=''; qin.setAttribute('aria-expanded','false');
-      say('');
-      return;
-    }
+    qin.removeAttribute('aria-activedescendant');
+    if(!q){ dismissSearch(); return; }
     var hit = {}; results.forEach(function(r){ hit[r.e.id]=1; });
     svg.classList.add('searching');
     svg.querySelectorAll('.node').forEach(function(g){ g.classList.toggle('qhit', !!hit[g.getAttribute('data-id')]); });
@@ -474,8 +648,8 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
     } else {
       for(var i=0;i<max;i++){
         var r=results[i], e=r.e;
-        html += '<li role="option" data-id="'+e.id+'" data-i="'+i+'" aria-selected="'+(i===active)+'">'
-          + '<i style="background:var('+e.varc+')"></i>'
+        html += '<li role="option" id="result_'+e.id+'" data-id="'+e.id+'" data-i="'+i+'" aria-selected="'+(i===active)+'">'
+          + '<i style="--category-color:var('+e.varc+')"></i>'
           + '<span class="atxt"><span class="att">'+esc(TX(e.title))+'</span>'
           + '<span class="asub">'+esc(TX(e.sub))+'</span></span>'
           + (r.rank===3 ? '<span class="abadge">'+(LANG==='fa'?'در خلاصه':'in summary')+'</span>' : '')
@@ -499,31 +673,47 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
     qlist.querySelectorAll('li[role="option"]').forEach(function(li){
       var on = +li.getAttribute('data-i')===active;
       li.setAttribute('aria-selected', on);
-      if(on){ qin.setAttribute('aria-activedescendant', li.getAttribute('data-id')); li.scrollIntoView({block:'nearest'}); }
+      if(on){ qin.setAttribute('aria-activedescendant', li.id); li.scrollIntoView({block:'nearest'}); }
     });
   }
+  function dismissSearch(){
+    svg.classList.remove('searching');
+    svg.querySelectorAll('.qhit').forEach(function(el){ el.classList.remove('qhit'); });
+    qlist.hidden = true;
+    qin.setAttribute('aria-expanded','false');
+    qin.removeAttribute('aria-activedescendant');
+    say('');
+  }
+
+  function clearSearch(){
+    qin.value = '';
+    qclear.hidden = true;
+    results = [];
+    active = -1;
+    dismissSearch();
+  }
+
   function commit(i){
-    var r = results[i==null?Math.max(active,0):i]; if(!r) return;
-    selectNode(r.e.id);
-    /* centre, never zoom-to-fit a single node: yanking the scale on every
-       arrow-key press is nauseating. Only lift the scale if it is below what
-       a label needs to be legible. */
-    var n = byId(r.e.id);
-    if(n) G.centerOn(n.x, n.y, Math.max(G.getCamera().k, 1.6));
-    qin.blur();
+    var result = results[i==null?Math.max(active,0):i];
+    if(!result) return;
+    if(mobile.matches) qin.blur();
+    selectNode(result.e.id);
   }
   qin.addEventListener('input', applyQuery);
-  qclear.addEventListener('click', function(){ qin.value=''; applyQuery(); qin.focus(); });
+  qin.addEventListener('focus', function(){ if(qin.value) applyQuery(); });
+  qclear.addEventListener('click', function(){ clearSearch(); qin.focus(); });
   qin.addEventListener('keydown', function(e){
-    if(e.key==='ArrowDown'){ e.preventDefault(); setActive(active+1); }
+    if(e.key==='Tab'){ dismissSearch(); }
+    else if(e.key==='ArrowDown'){ e.preventDefault(); if(qlist.hidden) applyQuery(); setActive(active+1); }
     else if(e.key==='ArrowUp'){ e.preventDefault(); setActive(active-1); }
     else if(e.key==='Enter'){ e.preventDefault(); commit(); }
-    else if(e.key==='Escape'){
-      /* first Escape clears, second blurs — and it must not also reach the
-         graph's Escape-deselects */
+    else if(e.key==='Escape' && qin.value){
       e.stopPropagation();
-      if(qin.value){ qin.value=''; applyQuery(); } else qin.blur();
+      clearSearch();
     }
+  });
+  document.addEventListener('pointerdown',function(e){
+    if(!qlist.hidden && !searchBox.contains(e.target)) dismissSearch();
   });
   qlist.addEventListener('click', function(e){
     var li = e.target.closest('li[data-id]'); if(!li) return;
@@ -547,29 +737,34 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
                  : 'روی هر گره کلیک کن · بکش تا نقشه جا باز کند')
       : (engaged ? 'Scroll to zoom · drag to pan · Esc to release'
                  : 'Click any node to read · drag and the map gives way');
-    document.getElementById('greset').textContent = LANG==='fa' ? '↺ چیدمان' : '↺ Reset';
-    qin.placeholder = LANG==='fa' ? 'جست‌وجوی کتاب، نویسنده، گروه' : 'Search books, authors, groups';
-    qin.setAttribute('aria-label', LANG==='fa' ? 'جست‌وجو در اطلس' : 'Search the atlas');
+    document.getElementById('greset').textContent = LANG==='fa' ? 'نمای کلی' : 'Overview';
+    qin.placeholder = LANG==='fa' ? 'نام کتاب یا نویسنده' : 'Title or author';
+    svg.setAttribute('aria-label', LANG==='fa'?'نقشهٔ دسته‌بندی کتاب‌ها':'Book category map');
     qclear.setAttribute('aria-label', LANG==='fa' ? 'پاک‌کردن جست‌وجو' : 'Clear search');
     G.setStrings(LANG==='fa'
       ? { zoomIn:'بزرگ‌نمایی', zoomOut:'کوچک‌نمایی', fit:'نمای کامل', expand:'تمام‌صفحه', collapse:'خروج از تمام‌صفحه' }
       : { zoomIn:'Zoom in', zoomOut:'Zoom out', fit:'Fit the whole map', expand:'Expand to full screen', collapse:'Exit full screen' });
   }
-  document.getElementById('greset').addEventListener('click', function(){ G.reset(); });
+  document.getElementById('greset').addEventListener('click', showOverview);
   document.addEventListener('keydown', function(e){
-    if(e.key==='Escape' && sel && !G.isExpanded()) deselect();
+    if(e.key==='Escape' && sel && !G.isExpanded() && e.target!==categoryControl) showOverview();
   });
 
   document.getElementById('langBtn').addEventListener('click', function(){
     LANG = LANG==='fa' ? 'en' : 'fa';
-    DL.setAttribute('data-lang',LANG); DL.setAttribute('lang',LANG);
+    DL.setAttribute('data-lang',LANG);
+    DL.setAttribute('lang',LANG);
     DL.setAttribute('dir', LANG==='fa'?'rtl':'ltr');
     try{ localStorage.setItem('pbl-lang',LANG); }catch(e){}
-    /* the index covers both languages, so the result set is identical across
-       the toggle — only the row labels swap. Keep the query. */
-    var keepSel = sel; build(); buildIndex(); chrome();
-    if(keepSel) selectNode(keepSel, true);
-    applyQuery();
+    draw();
+    renderCategoryOptions();
+    chrome();
+    if(sel) selectNode(sel, true);
+    else {
+      focusGraph(graphFocus,false);
+      renderInspector(null);
+    }
+    if(!qlist.hidden) applyQuery();
   });
   document.getElementById('themeBtn').addEventListener('click', function(){
     var t = DL.getAttribute('data-theme')==='dark' ? 'light' : 'dark';
@@ -578,7 +773,16 @@ html[data-lang="en"] .alist .asub{font-family:var(--f-mono);letter-spacing:.03em
   });
 
   G.bind();
-  build(); buildIndex(); chrome();
+  wrap.querySelector('.atlas-surface').appendChild(wrap.querySelector('.gzoom'));
+  build();
+  buildIndex();
+  renderCategoryOptions();
+  renderInspector(null);
+  focusGraph(null,false);
+  chrome();
+  if(document.fonts) document.fonts.ready.then(function(){
+    if(activeGroup!==null) fitCategory(true);
+  });
 })();
 </script>
 </body>

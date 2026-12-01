@@ -96,6 +96,8 @@
     var k = 1, tx = 0, ty = 0;
     var layer = null, engaged = false, expanded = false;
     var kPub = null, kTimer = null;
+    var fitFrame = null, panBounds = null;
+    var stageWidth = 0, stageHeight = 0;
 
     /* ── the camera group ─────────────────────────────────────────────────── */
     /* Created once and never replaced. draw() must assign G.layer.innerHTML,
@@ -133,14 +135,36 @@
        only live for discrete zooms (buttons, keyboard, double-click). */
     function live(on) { ensureLayer().classList.toggle('live', !!on); }
 
+    function stopFit() {
+      if (fitFrame == null) return;
+      cancelAnimationFrame(fitFrame);
+      fitFrame = null;
+    }
+
+    /* A discrete control may have left its destination in the attribute
+       while CSS is still showing an intermediate transform. Pick up there. */
+    function freezeCamera() {
+      stopFit();
+      var g = ensureLayer();
+      if (!g.classList.contains('live')) return;
+      var transform = getComputedStyle(g).transform;
+      live(false);
+      if (transform === 'none' || !window.DOMMatrix) return;
+      var matrix = new DOMMatrix(transform);
+      k = matrix.a; tx = matrix.e; ty = matrix.f;
+      applyCam();
+    }
+
     /* ── stage: keep the viewBox at the element's aspect ratio ────────────── */
     /* Expanding the world box symmetrically on the letterboxed axis is
        pixel-identical at rest — if height constrains, s = clientH/vbH and the
        expanded width gives min(clientW/stageW', clientH/vbH) = the same s —
        but it makes "meet" a no-op, so stage == the visible rect and the camera
        clamp can be exact. */
-    function syncStage() {
-      var r = svg.getBoundingClientRect();
+    function syncStage(r) {
+      r = r || svg.getBoundingClientRect();
+      if (panBounds && (r.width !== stageWidth || r.height !== stageHeight)) stopFit();
+      stageWidth = r.width; stageHeight = r.height;
       var cx = world.x + world.w / 2, cy = world.y + world.h / 2;
       var w, h;
       if (!r.width || !r.height) {
@@ -161,23 +185,37 @@
       clampCam(); applyCam();
     }
 
+    function resizeStage(force) {
+      var r = svg.getBoundingClientRect();
+      if (!r.width || !r.height || (r.width === stageWidth && r.height === stageHeight)) return;
+      var lastAspect = stageWidth / stageHeight;
+      /* Per-book maps keep the existing tolerance for small aspect changes.
+         A bounds fit depends on actual pixels even at a constant aspect. */
+      if (!force && !opts.onResize && lastAspect && Math.abs(r.width / r.height / lastAspect - 1) < 0.01) return;
+      syncStage(r);
+      if (opts.onResize) opts.onResize();
+    }
+
     /* ── camera math ──────────────────────────────────────────────────────── */
+    function clampAxis(offset, scale, stageStart, stageSize, worldStart, worldSize) {
+      var lo = stageStart + stageSize - scale * (worldStart + worldSize);
+      var hi = stageStart - scale * worldStart;
+      return lo > hi ? (hi + lo) / 2 : clamp(offset, lo, hi);
+    }
     function clampCam() {
       /* A world point wx lands at k*wx + tx in stage space. Solve for the two
          edge-aligned translations; when the world is smaller than the view
          those cross over and we centre instead. */
-      var loX = stage.x + stage.w - k * (world.x + world.w);
-      var hiX = stage.x - k * world.x;
-      tx = (loX > hiX) ? (hiX + loX) / 2 : clamp(tx, loX, hiX);
-      var loY = stage.y + stage.h - k * (world.y + world.h);
-      var hiY = stage.y - k * world.y;
-      ty = (loY > hiY) ? (hiY + loY) / 2 : clamp(ty, loY, hiY);
+      var box = panBounds || world;
+      tx = clampAxis(tx, k, stage.x, stage.w, box.x, box.w);
+      ty = clampAxis(ty, k, stage.y, stage.h, box.y, box.h);
     }
 
     /* Zoom about a point in STAGE space so that point stays put. Using k2/k
        rather than re-deriving the world point keeps this stable across long
        wheel streams. */
     function zoomAt(sx, sy, factor) {
+      stopFit();
       var k2 = clamp(k * factor, MIN_K, MAX_K);
       if (k2 === k) return false;
       tx = sx - (k2 / k) * (sx - tx);
@@ -192,6 +230,7 @@
       setTimeout(function () { live(false); }, 320);
     }
     function panBy(dxPx, dyPx) {
+      freezeCamera();
       /* argument is in CSS pixels; convert through the current render scale */
       var r = svg.getBoundingClientRect();
       var s = r.width ? (stage.w / r.width) : 1;
@@ -199,18 +238,77 @@
       clampCam(); applyCam();
     }
     function fit() {
+      stopFit();
+      panBounds = null;
+      if (C.animateFit) {
+        freezeCamera();
+        animateTo(MIN_K, clampAxis(0, MIN_K, stage.x, stage.w, world.x, world.w),
+          clampAxis(0, MIN_K, stage.y, stage.h, world.y, world.h));
+        return;
+      }
       live(true);
       k = MIN_K; tx = 0; ty = 0;
       clampCam(); applyCam();
       setTimeout(function () { live(false); }, 320);
     }
     function centerOn(wx, wy, wantK) {
+      stopFit();
+      panBounds = null;
       live(true);
       if (wantK) k = clamp(wantK, MIN_K, MAX_K);
       tx = stage.x + stage.w / 2 - k * wx;
       ty = stage.y + stage.h / 2 - k * wy;
       clampCam(); applyCam();
       setTimeout(function () { live(false); }, 420);
+    }
+
+    function fitBounds(bounds, options) {
+      if (!bounds || ![bounds.x, bounds.y, bounds.w, bounds.h].every(Number.isFinite)
+          || bounds.w < 0 || bounds.h < 0) return;
+      options = options || {};
+      var r = svg.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      freezeCamera();
+      if (r.width !== stageWidth || r.height !== stageHeight) syncStage(r);
+      var padding = Math.max(0, options.padding || 0);
+      var padX = Math.min(padding, r.width / 2) * stage.w / r.width;
+      var padY = Math.min(padding, r.height / 2) * stage.h / r.height;
+      /* Point bounds permit maximum zoom on that axis even in a tiny stage. */
+      var scaleX = bounds.w ? (stage.w - padX * 2) / bounds.w : MAX_K;
+      var scaleY = bounds.h ? (stage.h - padY * 2) / bounds.h : MAX_K;
+      var endK = clamp(Math.min(scaleX, scaleY), MIN_K, MAX_K);
+
+      var endX = stage.x + stage.w / 2 - endK * (bounds.x + bounds.w / 2);
+      var endY = stage.y + stage.h / 2 - endK * (bounds.y + bounds.h / 2);
+      /* Include the centered viewport in the pan limits where it extends
+         beyond the world, so the first manual gesture starts from this pose. */
+      var viewX = (stage.x - endX) / endK, viewY = (stage.y - endY) / endK;
+      var left = Math.min(world.x, viewX), top = Math.min(world.y, viewY);
+      var right = Math.max(world.x + world.w, viewX + stage.w / endK);
+      var bottom = Math.max(world.y + world.h, viewY + stage.h / endK);
+      panBounds = { x: left, y: top, w: right - left, h: bottom - top };
+      animateTo(endK, endX, endY, options.instant);
+    }
+
+    function animateTo(endK, endX, endY, instant) {
+      if (instant || reduced || (k === endK && tx === endX && ty === endY)) {
+        k = endK; tx = endX; ty = endY; applyCam();
+        return;
+      }
+
+      var startK = k, startX = tx, startY = ty, startTime = null;
+      function frame(now) {
+        if (startTime == null) startTime = now;
+        var progress = Math.min(1, (now - startTime) / 440);
+        var eased = 1 - Math.pow(1 - progress, 3);
+        k = startK + (endK - startK) * eased;
+        tx = startX + (endX - startX) * eased;
+        ty = startY + (endY - startY) * eased;
+        if (progress === 1 && !panBounds) clampCam();
+        applyCam();
+        fitFrame = progress < 1 ? requestAnimationFrame(frame) : null;
+      }
+      fitFrame = requestAnimationFrame(frame);
     }
 
     /* ── coordinate conversion ────────────────────────────────────────────── */
@@ -231,6 +329,8 @@
 
     /* ── graph wiring ─────────────────────────────────────────────────────── */
     function setGraph(ns, ls, w) {
+      stopFit();
+      panBounds = null;
       nodes = ns; links = ls;
       if (w) { world.x = w.x; world.y = w.y; world.w = w.w; world.h = w.h; }
       idx = {};
@@ -390,6 +490,7 @@
       /* second finger promotes to pinch and releases whatever the first was
          doing — without the flick, since the gesture changed meaning */
       if (nPts === 2) {
+        freezeCamera();
         if (dragNode) endDrag(false);
         panId = null;
         var l = pointerList();
@@ -408,6 +509,7 @@
       if (nodeEl) {
         var n = idx[nodeEl.getAttribute('data-id')];
         if (!n) return;
+        freezeCamera();
         e.preventDefault();
         try { host.setPointerCapture(e.pointerId); } catch (err) {}
         dragId = e.pointerId; dragNode = n; dragEl = nodeEl;
@@ -423,6 +525,7 @@
          keeps the graph from being a scroll trap. In expand mode there is no
          page behind it, so one finger pans. */
       if (e.pointerType === 'touch' && !expanded) return;
+      freezeCamera();
       e.preventDefault();
       try { host.setPointerCapture(e.pointerId); } catch (err2) {}
       panId = e.pointerId;
@@ -440,6 +543,7 @@
       }
 
       if (dragId === e.pointerId && dragNode) {
+        stopFit();
         var p = toWorld(e);
         lastPrev = lastPt; lastPt = { x: p.x, y: p.y };
         dragNode.x = p.x; dragNode.y = p.y; clampNode(dragNode);
@@ -452,6 +556,7 @@
         return;
       }
       if (panId === e.pointerId) {
+        stopFit();
         var r = svg.getBoundingClientRect();
         var s = r.width ? (stage.w / r.width) : 1;
         tx += e.movementX != null ? e.movementX * s : 0;
@@ -524,6 +629,7 @@
     function movePinch() {
       var p1 = pts[pinch.i1], p2 = pts[pinch.i2];
       if (!p1 || !p2) { pinch = null; return; }
+      stopFit();
       var d = Math.max(1, Math.hypot(p2.x - p1.x, p2.y - p1.y));
       var mid = { clientX: (p1.x + p2.x) / 2, clientY: (p1.y + p2.y) / 2 };
       var s = toStage(mid);
@@ -547,14 +653,14 @@
       if (e.deltaMode === 1) dy *= 16;            /* Firefox reports lines */
       else if (e.deltaMode === 2) dy *= 400;      /* pages */
       dy = clamp(dy, -60, 60);                    /* one flick must not blow the range */
-      live(false);
+      freezeCamera();
       var s = toStage(e);
       zoomAt(s.x, s.y, Math.exp(-dy * WHEEL_RATE));
     }
 
     /* Safari reports trackpad pinch as gesture events rather than ctrl+wheel */
     var gK0 = 1;
-    function onGestureStart(e) { e.preventDefault(); gK0 = k; live(false); }
+    function onGestureStart(e) { e.preventDefault(); freezeCamera(); gK0 = k; }
     function onGestureChange(e) {
       e.preventDefault();
       var s = toStage(e);
@@ -638,7 +744,10 @@
       document.documentElement.classList.toggle('graph-expanded', expanded);
       setStrings(S);
       /* the element changed size, so the stage aspect has to follow */
-      setTimeout(function () { syncStage(); if (opts.onExpand) opts.onExpand(expanded); }, 0);
+      setTimeout(function () {
+        if (opts.onExpand) opts.onExpand(expanded);
+        resizeStage(true);
+      }, 0);
     }
 
     /* ── binding ──────────────────────────────────────────────────────────── */
@@ -668,20 +777,10 @@
       buildControls();
       setStrings(S);
       if (window.ResizeObserver) {
-        var lastA = 0;
-        ro = new ResizeObserver(function () {
-          var r = svg.getBoundingClientRect();
-          if (!r.width || !r.height) return;
-          var a = r.width / r.height;
-          /* only when the aspect actually moves — an iOS URL-bar collapse
-             mid-scroll would otherwise jolt the map */
-          if (Math.abs(a - lastA) / (lastA || 1) < 0.01) return;
-          lastA = a;
-          syncStage();
-        });
+        ro = new ResizeObserver(function () { resizeStage(); });
         ro.observe(svg);
       } else {
-        window.addEventListener('resize', syncStage);
+        window.addEventListener('resize', function () { resizeStage(true); });
       }
     }
 
@@ -696,6 +795,7 @@
       wake: simWake,
       reset: reset,
       fit: fit,
+      fitBounds: fitBounds,
       zoomBy: zoomBy,
       panBy: panBy,
       centerOn: centerOn,
